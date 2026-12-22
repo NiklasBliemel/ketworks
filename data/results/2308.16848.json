@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2308.16848v3",
     "title": "Accurate Computation of Quantum Excited States with Neural Networks",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-li-isolated-atom-s1",
       "system_description": "Li atom, all electrons, clamped point nucleus, 2 up and 1 down electrons",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "N_up = 2, N_down = 1: the only sector of the 2S ground term with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-li-isolated-atom-s1",
       "system_description": "Li atom, all electrons, clamped point nucleus, 2 up and 1 down electrons",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "N_up = 2, N_down = 1: the only sector of the 2S ground term with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-li-isolated-atom-s1",
       "system_description": "Li atom, all electrons, clamped point nucleus, 2 up and 1 down electrons",
       "method": "Psiformer",
@@ -76,6 +79,7 @@
       "notes": "N_up = 2, N_down = 1: the only sector of the 2S ground term with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "FermiNet",
@@ -97,6 +101,7 @@
       "notes": "N_up = N_down = 2: the only sector of the 1S ground term; not printed (the table also finds the 1P and 1D singlets, which exist only at M_S = 0). Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "FermiNet",
@@ -118,6 +123,7 @@
       "notes": "N_up = N_down = 2: the only sector of the 1S ground term; not printed (the table also finds the 1P and 1D singlets, which exist only at M_S = 0). Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "Psiformer",
@@ -139,6 +145,7 @@
       "notes": "N_up = N_down = 2: the only sector of the 1S ground term; not printed (the table also finds the 1P and 1D singlets, which exist only at M_S = 0). Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "FermiNet",
@@ -160,6 +167,7 @@
       "notes": "N_up = 3, N_down = 2: the M_S = 1/2 sector of the 2P ground term, the only one with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "FermiNet",
@@ -181,6 +189,7 @@
       "notes": "N_up = 3, N_down = 2: the M_S = 1/2 sector of the 2P ground term, the only one with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "Psiformer",
@@ -202,6 +211,7 @@
       "notes": "N_up = 3, N_down = 2: the M_S = 1/2 sector of the 2P ground term, the only one with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-c-isolated-atom-s0",
       "system_description": "C atom, all electrons, clamped point nucleus, 3 up and 3 down electrons",
       "method": "FermiNet",
@@ -223,6 +233,7 @@
       "notes": "N_up = N_down = 3, M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term (P6): not printed, but the table finds the five 1D states (and at K = 10 the 1S state), singlets that exist only in the M_S = 0 sector, so the calculation is in that sector. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-c-isolated-atom-s0",
       "system_description": "C atom, all electrons, clamped point nucleus, 3 up and 3 down electrons",
       "method": "FermiNet",
@@ -244,6 +255,7 @@
       "notes": "N_up = N_down = 3, M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term (P6): not printed, but the table finds the five 1D states (and at K = 10 the 1S state), singlets that exist only in the M_S = 0 sector, so the calculation is in that sector. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-c-isolated-atom-s0",
       "system_description": "C atom, all electrons, clamped point nucleus, 3 up and 3 down electrons",
       "method": "Psiformer",
@@ -265,6 +277,7 @@
       "notes": "N_up = N_down = 3, M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term (P6): not printed, but the table finds the five 1D states (and at K = 10 the 1S state), singlets that exist only in the M_S = 0 sector, so the calculation is in that sector. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-n-isolated-atom-s1",
       "system_description": "N atom, all electrons, clamped point nucleus, 4 up and 3 down electrons",
       "method": "FermiNet",
@@ -286,6 +299,7 @@
       "notes": "N_up = 4, N_down = 3, M_S = 1/2, a lower sector than the maximal M_S = 3/2 of the 4S ground term (P6): not printed, but the table finds the 2D and 2P doublets, which exist only at M_S = 1/2. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-n-isolated-atom-s1",
       "system_description": "N atom, all electrons, clamped point nucleus, 4 up and 3 down electrons",
       "method": "FermiNet",
@@ -307,6 +321,7 @@
       "notes": "N_up = 4, N_down = 3, M_S = 1/2, a lower sector than the maximal M_S = 3/2 of the 4S ground term (P6): not printed, but the table finds the 2D and 2P doublets, which exist only at M_S = 1/2. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-n-isolated-atom-s1",
       "system_description": "N atom, all electrons, clamped point nucleus, 4 up and 3 down electrons",
       "method": "Psiformer",
@@ -328,6 +343,7 @@
       "notes": "N_up = 4, N_down = 3, M_S = 1/2, a lower sector than the maximal M_S = 3/2 of the 4S ground term (P6): not printed, but the table finds the 2D and 2P doublets, which exist only at M_S = 1/2. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r16",
       "benchmark_id": "mol-o-isolated-atom-s0",
       "system_description": "O atom, all electrons, clamped point nucleus, 4 up and 4 down electrons",
       "method": "FermiNet",
@@ -349,6 +365,7 @@
       "notes": "N_up = N_down = 4, M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term (P6): not printed, but the table finds the five 1D states (and the 1S state), singlets that exist only at M_S = 0. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r17",
       "benchmark_id": "mol-o-isolated-atom-s0",
       "system_description": "O atom, all electrons, clamped point nucleus, 4 up and 4 down electrons",
       "method": "FermiNet",
@@ -370,6 +387,7 @@
       "notes": "N_up = N_down = 4, M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term (P6): not printed, but the table finds the five 1D states (and the 1S state), singlets that exist only at M_S = 0. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r18",
       "benchmark_id": "mol-o-isolated-atom-s0",
       "system_description": "O atom, all electrons, clamped point nucleus, 4 up and 4 down electrons",
       "method": "Psiformer",
@@ -391,6 +409,7 @@
       "notes": "N_up = N_down = 4, M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term (P6): not printed, but the table finds the five 1D states (and the 1S state), singlets that exist only at M_S = 0. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r19",
       "benchmark_id": "mol-f-isolated-atom-s1",
       "system_description": "F atom, all electrons, clamped point nucleus, 5 up and 4 down electrons",
       "method": "FermiNet",
@@ -412,6 +431,7 @@
       "notes": "N_up = 5, N_down = 4: the M_S = 1/2 sector of the 2P ground term, the only one with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r20",
       "benchmark_id": "mol-f-isolated-atom-s1",
       "system_description": "F atom, all electrons, clamped point nucleus, 5 up and 4 down electrons",
       "method": "FermiNet",
@@ -433,6 +453,7 @@
       "notes": "N_up = 5, N_down = 4: the M_S = 1/2 sector of the 2P ground term, the only one with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r21",
       "benchmark_id": "mol-f-isolated-atom-s1",
       "system_description": "F atom, all electrons, clamped point nucleus, 5 up and 4 down electrons",
       "method": "Psiformer",
@@ -454,6 +475,7 @@
       "notes": "N_up = 5, N_down = 4: the M_S = 1/2 sector of the 2P ground term, the only one with N_up >= N_down; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r22",
       "benchmark_id": "mol-ne-isolated-atom-s0",
       "system_description": "Ne atom, all electrons, clamped point nucleus, 5 up and 5 down electrons",
       "method": "FermiNet",
@@ -475,6 +497,7 @@
       "notes": "N_up = N_down = 5: the only sector of the 1S ground term; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r23",
       "benchmark_id": "mol-ne-isolated-atom-s0",
       "system_description": "Ne atom, all electrons, clamped point nucleus, 5 up and 5 down electrons",
       "method": "FermiNet",
@@ -496,6 +519,7 @@
       "notes": "N_up = N_down = 5: the only sector of the 1S ground term; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r24",
       "benchmark_id": "mol-ne-isolated-atom-s0",
       "system_description": "Ne atom, all electrons, clamped point nucleus, 5 up and 5 down electrons",
       "method": "Psiformer",
@@ -517,6 +541,7 @@
       "notes": "N_up = N_down = 5: the only sector of the 1S ground term; not printed. Atom at the origin, all electrons. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. The excited-state rows and the experimental columns are not entries."
     },
     {
+      "id": "r25",
       "benchmark_id": "mol-ethene-barbatti-torsion-0-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 0 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -538,6 +563,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. At tau = 0 the table gives both a K = 5 and a K = 3 run; both are recorded."
     },
     {
+      "id": "r26",
       "benchmark_id": "mol-ethene-barbatti-torsion-0-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 0 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -559,6 +585,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. At tau = 0 the table gives both a K = 5 and a K = 3 run; both are recorded."
     },
     {
+      "id": "r27",
       "benchmark_id": "mol-ethene-barbatti-torsion-0-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 0 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -580,6 +607,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. At tau = 0 the table gives both a K = 5 and a K = 3 run; both are recorded."
     },
     {
+      "id": "r28",
       "benchmark_id": "mol-ethene-barbatti-torsion-0-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 0 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -601,6 +629,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further. At tau = 0 the table gives both a K = 5 and a K = 3 run; both are recorded."
     },
     {
+      "id": "r29",
       "benchmark_id": "mol-ethene-barbatti-torsion-15-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 15 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -622,6 +651,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r30",
       "benchmark_id": "mol-ethene-barbatti-torsion-15-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 15 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -643,6 +673,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r31",
       "benchmark_id": "mol-ethene-barbatti-torsion-30-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 30 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -664,6 +695,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r32",
       "benchmark_id": "mol-ethene-barbatti-torsion-30-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 30 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -685,6 +717,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r33",
       "benchmark_id": "mol-ethene-barbatti-torsion-45-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 45 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -706,6 +739,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r34",
       "benchmark_id": "mol-ethene-barbatti-torsion-45-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 45 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -727,6 +761,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r35",
       "benchmark_id": "mol-ethene-barbatti-torsion-60-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 60 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -748,6 +783,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r36",
       "benchmark_id": "mol-ethene-barbatti-torsion-60-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 60 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -769,6 +805,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r37",
       "benchmark_id": "mol-ethene-barbatti-torsion-70-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 70 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -790,6 +827,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r38",
       "benchmark_id": "mol-ethene-barbatti-torsion-70-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 70 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -811,6 +849,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r39",
       "benchmark_id": "mol-ethene-barbatti-torsion-80-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 80 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -832,6 +871,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r40",
       "benchmark_id": "mol-ethene-barbatti-torsion-80-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 80 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -853,6 +893,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r41",
       "benchmark_id": "mol-ethene-barbatti-torsion-85-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 85 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -874,6 +915,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r42",
       "benchmark_id": "mol-ethene-barbatti-torsion-85-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 85 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -895,6 +937,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r43",
       "benchmark_id": "mol-ethene-barbatti-torsion-90-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 90 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "FermiNet",
@@ -916,6 +959,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     },
     {
+      "id": "r44",
       "benchmark_id": "mol-ethene-barbatti-torsion-90-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 90 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "Psiformer",
@@ -936,5 +980,6 @@
       "parameter_count": null,
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The paper uses 'the geometry from previous studies' (Barbatti 2004) and its code release builds exactly this rotation (electrons (8, 8)). The same table prints <S^2> between 0.001 and 0.003 for the ground state. The error of each state is propagated from the covariance of the local-energy matrix (appendix, 'Variance Estimation'); its meaning is not stated further."
     }
-  ]
+  ],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2104.14869v2",
     "title": "Many-Body Quantum States with Exact Conservation of Non-Abelian and Lattice Symmetries through Variational Monte Carlo",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-square-8x8-pbc-sz0",
       "system_description": "Heisenberg, 8 × 8 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "ClebschTree",
@@ -33,6 +34,7 @@
       "notes": "Total energy of the 8 x 8 lattice with periodic boundaries (divide by 64 for the energy per site), spin-1/2 operators, J1 = 1 (Sec. J1-J2 model). The state is an exact SU(2) singlet (S = 0, hence Sz = 0) with lattice symmetries. The error is printed as +-."
     },
     {
+      "id": "r2",
       "benchmark_id": "j1j2-square-8x8-pbc-j2-0p45-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.45 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.45; no constant shift",
       "method": "ClebschTree",
@@ -54,6 +56,7 @@
       "notes": "Total energy of the 8 x 8 lattice with periodic boundaries (divide by 64 for the energy per site), spin-1/2 operators, J1 = 1 (Sec. J1-J2 model). The state is an exact SU(2) singlet (S = 0, hence Sz = 0) with lattice symmetries. The error is printed as +-."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-8x8-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "ClebschTree",
@@ -75,6 +78,7 @@
       "notes": "Total energy of the 8 x 8 lattice with periodic boundaries (divide by 64 for the energy per site), spin-1/2 operators, J1 = 1 (Sec. J1-J2 model). The state is an exact SU(2) singlet (S = 0, hence Sz = 0) with lattice symmetries. The error is printed as +-."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-8x8-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "ClebschTree",
@@ -96,6 +100,7 @@
       "notes": "Total energy of the 8 x 8 lattice with periodic boundaries (divide by 64 for the energy per site), spin-1/2 operators, J1 = 1 (Sec. J1-J2 model). The state is an exact SU(2) singlet (S = 0, hence Sz = 0) with lattice symmetries. The error is printed as +-."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-8x8-pbc-j2-1-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 1 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 1; no constant shift",
       "method": "ClebschTree",
@@ -117,5 +122,6 @@
       "notes": "Total energy of the 8 x 8 lattice with periodic boundaries (divide by 64 for the energy per site), spin-1/2 operators, J1 = 1 (Sec. J1-J2 model). The state is an exact SU(2) singlet (S = 0, hence Sz = 0) with lattice symmetries. The error is printed as +-."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

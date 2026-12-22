@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2604.25775v1",
     "title": "Pareto Frontier of Neural Quantum States: Scalable, Affordable, and Accurate Convolutional Backflow for Strongly Correlated Lattice Fermions",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -33,6 +34,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' Recorded as an upper bound of one unit in the last printed digit. The table states that omitted statistical errors are smaller than the last displayed digit. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -54,6 +56,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' Recorded as an upper bound of one unit in the last printed digit. Statistical error smaller than the last displayed digit per the table caption. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -75,6 +78,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' Recorded as an upper bound of one unit in the last printed digit. Statistical error smaller than the last displayed digit per the table caption. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -96,6 +100,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' Recorded as an upper bound of one unit in the last printed digit. Statistical error smaller than the last displayed digit per the table caption. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice, periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -117,6 +122,7 @@
       "notes": "The ACE+GFMC energy -0.76647(2) in the same paragraph is a projected estimate and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice, periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -138,6 +144,7 @@
       "notes": "The -0.766073(6) quoted in the same paragraph for Loehr and Clark is not an entry of this paper. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-16x16-obc-u8-n224-sz0",
       "system_description": "16x16 square lattice, open in all directions; U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -159,6 +166,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' Recorded as an upper bound of one unit in the last printed digit. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-16x16-obc-u8-n224-sz0",
       "system_description": "16x16 square lattice, open in all directions; U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -180,6 +188,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' Recorded as an upper bound of one unit in the last printed digit. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "32x32 square lattice, periodic in both directions; U/t = 8, t' = 0; 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -201,6 +210,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. The SCALE-XL hyperparameters (Appendix E, table tab:model) are used for the 32 × 32 system only; the state is a filled stripe (Appendix D). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-rectangular-32x16-pbc-u8-n448-sz0",
       "system_description": "32x16 rectangular lattice, periodic in both directions; U/t = 8, t' = 0; 448 electrons (224 up, 224 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -222,6 +232,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Horizontal: the rivers of holes run along the longer x direction (32 sites); vertical: along the shorter y direction (16 sites), as defined in the text after Table II. The stripe is selected by a temporary pinning field that is removed for the final optimization (Appendix C), so both rows are variational states of the same Hamiltonian. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r11",
       "benchmark_id": "hubbard-rectangular-32x16-pbc-u8-n448-sz0",
       "system_description": "32x16 rectangular lattice, periodic in both directions; U/t = 8, t' = 0; 448 electrons (224 up, 224 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -243,6 +254,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Horizontal: the rivers of holes run along the longer x direction (32 sites); vertical: along the shorter y direction (16 sites), as defined in the text after Table II. The stripe is selected by a temporary pinning field that is removed for the final optimization (Appendix C), so both rows are variational states of the same Hamiltonian. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r12",
       "benchmark_id": "hubbard-rectangular-32x16-pbc-u8-tp-0p2-n448-sz0",
       "system_description": "32x16 rectangular lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 448 electrons (224 up, 224 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -264,6 +276,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Horizontal: the rivers of holes run along the longer x direction (32 sites); vertical: along the shorter y direction (16 sites), as defined in the text after Table II. The stripe is selected by a temporary pinning field that is removed for the final optimization (Appendix C), so both rows are variational states of the same Hamiltonian. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r13",
       "benchmark_id": "hubbard-rectangular-32x16-pbc-u8-tp-0p2-n448-sz0",
       "system_description": "32x16 rectangular lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 448 electrons (224 up, 224 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -285,6 +298,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Horizontal: the rivers of holes run along the longer x direction (32 sites); vertical: along the shorter y direction (16 sites), as defined in the text after Table II. The stripe is selected by a temporary pinning field that is removed for the final optimization (Appendix C), so both rows are variational states of the same Hamiltonian. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r14",
       "benchmark_id": "hubbard-square-8x8-pbc-u-2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = -2 (attractive), t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -306,6 +320,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r15",
       "benchmark_id": "hubbard-square-8x8-pbc-u-2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = -2 (attractive), t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -327,6 +342,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r16",
       "benchmark_id": "hubbard-square-8x8-pbc-u-8-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = -8 (attractive), t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -348,6 +364,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r17",
       "benchmark_id": "hubbard-square-8x8-pbc-u-8-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = -8 (attractive), t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -369,6 +386,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r18",
       "benchmark_id": "hubbard-square-12x12-pbc-u-2-n126-sz0",
       "system_description": "12x12 square lattice, periodic in both directions; U/t = -2 (attractive), t' = 0; 126 electrons (63 up, 63 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -390,6 +408,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r19",
       "benchmark_id": "hubbard-square-12x12-pbc-u-2-n126-sz0",
       "system_description": "12x12 square lattice, periodic in both directions; U/t = -2 (attractive), t' = 0; 126 electrons (63 up, 63 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -411,6 +430,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r20",
       "benchmark_id": "hubbard-square-12x12-pbc-u-8-n126-sz0",
       "system_description": "12x12 square lattice, periodic in both directions; U/t = -8 (attractive), t' = 0; 126 electrons (63 up, 63 down), 1/8 hole doping",
       "method": "Scalable convolutional backflow (SCALE)",
@@ -432,6 +452,7 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r21",
       "benchmark_id": "hubbard-square-12x12-pbc-u-8-n126-sz0",
       "system_description": "12x12 square lattice, periodic in both directions; U/t = -8 (attractive), t' = 0; 126 electrons (63 up, 63 down), 1/8 hole doping",
       "method": "Attention-based convolutional backflow (ACE)",
@@ -453,5 +474,6 @@
       "notes": "Table I caption: 'For results where statistical errors are not shown, they are one or several orders of magnitude smaller than the last displayed significant digit.' The statement is phrased for all results, so it also covers this value, printed without an error bar outside Table I. Recorded as an upper bound of one unit in the last printed digit. Sec. \"Optimization and Ground State Projection\" adds that, unless denoted with parentheses, the statistical error bars are one or several orders of magnitude smaller than the precision of the reported numbers in all tables. Energy per site of the attractive Hamiltonian itself (spin-balanced, 1/8 hole doping, t' = 0; Sec. \"Attractive Hubbard model\"). The particle-hole transformation of Appendix A is unitary and maps U n_up n_down to U n_up (1 - n_down) with no constant, so no shift is applied (unlike the half-filled repulsive mapping E_att/N + |U|/2 of 2507.10705). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

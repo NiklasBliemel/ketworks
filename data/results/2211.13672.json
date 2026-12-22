@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2211.13672v2",
     "title": "A Self-Attention Ansatz for Ab-initio Quantum Chemistry",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2 at bond length 2.068 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2 at bond length 2.068 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2 at bond length 2.068 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "Psiformer",
@@ -76,6 +79,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2 at bond length 2.068 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "Psiformer",
@@ -97,6 +101,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-ozone-g3-s0",
       "system_description": "Ozone at the G3 geometry (FermiNet Table XI), all electrons, singlet (12 up, 12 down)",
       "method": "FermiNet",
@@ -118,6 +123,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-ozone-g3-s0",
       "system_description": "Ozone at the G3 geometry (FermiNet Table XI), all electrons, singlet (12 up, 12 down)",
       "method": "FermiNet",
@@ -139,6 +145,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-ozone-g3-s0",
       "system_description": "Ozone at the G3 geometry (FermiNet Table XI), all electrons, singlet (12 up, 12 down)",
       "method": "Psiformer",
@@ -160,6 +167,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-ozone-g3-s0",
       "system_description": "Ozone at the G3 geometry (FermiNet Table XI), all electrons, singlet (12 up, 12 down)",
       "method": "Psiformer",
@@ -181,6 +189,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-bicyclobutane-g3-s0",
       "system_description": "Bicyclobutane at the G3 geometry (FermiNet Table XIII), all electrons, singlet (15 up, 15 down)",
       "method": "FermiNet",
@@ -202,6 +211,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-bicyclobutane-g3-s0",
       "system_description": "Bicyclobutane at the G3 geometry (FermiNet Table XIII), all electrons, singlet (15 up, 15 down)",
       "method": "FermiNet",
@@ -223,6 +233,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-bicyclobutane-g3-s0",
       "system_description": "Bicyclobutane at the G3 geometry (FermiNet Table XIII), all electrons, singlet (15 up, 15 down)",
       "method": "Psiformer",
@@ -244,6 +255,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-bicyclobutane-g3-s0",
       "system_description": "Bicyclobutane at the G3 geometry (FermiNet Table XIII), all electrons, singlet (15 up, 15 down)",
       "method": "Psiformer",
@@ -265,6 +277,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates are in that paper's Appendix G (bond length 2.068 a0 for N2). The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-benzene-g3-s0",
       "system_description": "Benzene at the G3 geometry (Psiformer Table VIII), all electrons, singlet (21 up, 21 down)",
       "method": "FermiNet",
@@ -286,6 +299,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule, and half of the electrons are moved in each MCMC step."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-benzene-g3-s0",
       "system_description": "Benzene at the G3 geometry (Psiformer Table VIII), all electrons, singlet (21 up, 21 down)",
       "method": "Psiformer",
@@ -307,6 +321,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule, and half of the electrons are moved in each MCMC step."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-benzene-g3-s0",
       "system_description": "Benzene at the G3 geometry (Psiformer Table VIII), all electrons, singlet (21 up, 21 down)",
       "method": "Psiformer",
@@ -328,6 +343,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule, and half of the electrons are moved in each MCMC step."
     },
     {
+      "id": "r16",
       "benchmark_id": "mol-k-isolated-atom-s1",
       "system_description": "K atom, all electrons, clamped point nucleus, 10 up and 9 down electrons",
       "method": "FermiNet",
@@ -349,6 +365,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 10, N_down = 9: not printed, but the 2S ground term of K lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r17",
       "benchmark_id": "mol-k-isolated-atom-s1",
       "system_description": "K atom, all electrons, clamped point nucleus, 10 up and 9 down electrons",
       "method": "FermiNet",
@@ -370,6 +387,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 10, N_down = 9: not printed, but the 2S ground term of K lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r18",
       "benchmark_id": "mol-k-isolated-atom-s1",
       "system_description": "K atom, all electrons, clamped point nucleus, 10 up and 9 down electrons",
       "method": "FermiNet+SchNet",
@@ -391,6 +409,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 10, N_down = 9: not printed, but the 2S ground term of K lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r19",
       "benchmark_id": "mol-k-isolated-atom-s1",
       "system_description": "K atom, all electrons, clamped point nucleus, 10 up and 9 down electrons",
       "method": "FermiNet+SchNet",
@@ -412,6 +431,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 10, N_down = 9: not printed, but the 2S ground term of K lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r20",
       "benchmark_id": "mol-k-isolated-atom-s1",
       "system_description": "K atom, all electrons, clamped point nucleus, 10 up and 9 down electrons",
       "method": "Psiformer",
@@ -433,6 +453,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 10, N_down = 9: not printed, but the 2S ground term of K lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r21",
       "benchmark_id": "mol-k-isolated-atom-s1",
       "system_description": "K atom, all electrons, clamped point nucleus, 10 up and 9 down electrons",
       "method": "Psiformer",
@@ -454,6 +475,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 10, N_down = 9: not printed, but the 2S ground term of K lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r22",
       "benchmark_id": "mol-k-isolated-atom-q1-s0",
       "system_description": "K+ cation, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet",
@@ -475,6 +497,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 9, N_down = 9: not printed, but the 1S ground term of K+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r23",
       "benchmark_id": "mol-k-isolated-atom-q1-s0",
       "system_description": "K+ cation, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet",
@@ -496,6 +519,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 9, N_down = 9: not printed, but the 1S ground term of K+ lies only in this sector (up to the mirror N_up <-> N_down). The paper notes run-to-run variability of up to 10 mHa for atoms this heavy; this value (the cation from the large FermiNet) is an outlier of the row and is recorded as printed."
     },
     {
+      "id": "r24",
       "benchmark_id": "mol-k-isolated-atom-q1-s0",
       "system_description": "K+ cation, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet+SchNet",
@@ -517,6 +541,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 9, N_down = 9: not printed, but the 1S ground term of K+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r25",
       "benchmark_id": "mol-k-isolated-atom-q1-s0",
       "system_description": "K+ cation, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet+SchNet",
@@ -538,6 +563,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 9, N_down = 9: not printed, but the 1S ground term of K+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r26",
       "benchmark_id": "mol-k-isolated-atom-q1-s0",
       "system_description": "K+ cation, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "Psiformer",
@@ -559,6 +585,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 9, N_down = 9: not printed, but the 1S ground term of K+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r27",
       "benchmark_id": "mol-k-isolated-atom-q1-s0",
       "system_description": "K+ cation, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "Psiformer",
@@ -580,6 +607,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 9, N_down = 9: not printed, but the 1S ground term of K+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r28",
       "benchmark_id": "mol-fe-isolated-atom-s4",
       "system_description": "Fe atom, all electrons, clamped point nucleus, 15 up and 11 down electrons",
       "method": "FermiNet",
@@ -601,6 +629,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 11 (M_S = S of the 5D ground term of Fe): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r29",
       "benchmark_id": "mol-fe-isolated-atom-s4",
       "system_description": "Fe atom, all electrons, clamped point nucleus, 15 up and 11 down electrons",
       "method": "FermiNet",
@@ -622,6 +651,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 11 (M_S = S of the 5D ground term of Fe): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r30",
       "benchmark_id": "mol-fe-isolated-atom-s4",
       "system_description": "Fe atom, all electrons, clamped point nucleus, 15 up and 11 down electrons",
       "method": "FermiNet+SchNet",
@@ -643,6 +673,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 11 (M_S = S of the 5D ground term of Fe): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r31",
       "benchmark_id": "mol-fe-isolated-atom-s4",
       "system_description": "Fe atom, all electrons, clamped point nucleus, 15 up and 11 down electrons",
       "method": "FermiNet+SchNet",
@@ -664,6 +695,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 11 (M_S = S of the 5D ground term of Fe): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r32",
       "benchmark_id": "mol-fe-isolated-atom-s4",
       "system_description": "Fe atom, all electrons, clamped point nucleus, 15 up and 11 down electrons",
       "method": "Psiformer",
@@ -685,6 +717,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 11 (M_S = S of the 5D ground term of Fe): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r33",
       "benchmark_id": "mol-fe-isolated-atom-s4",
       "system_description": "Fe atom, all electrons, clamped point nucleus, 15 up and 11 down electrons",
       "method": "Psiformer",
@@ -706,6 +739,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 11 (M_S = S of the 5D ground term of Fe): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r34",
       "benchmark_id": "mol-fe-isolated-atom-q1-s5",
       "system_description": "Fe+ cation, all electrons, clamped point nucleus, 15 up and 10 down electrons",
       "method": "FermiNet",
@@ -727,6 +761,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 10 (M_S = S of the 6D ground term of Fe+): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. For a cation the code takes the spin of the isoelectronic neutral atom (Mn for Fe+), which here is that of the ground term of the cation. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r35",
       "benchmark_id": "mol-fe-isolated-atom-q1-s5",
       "system_description": "Fe+ cation, all electrons, clamped point nucleus, 15 up and 10 down electrons",
       "method": "FermiNet",
@@ -748,6 +783,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 10 (M_S = S of the 6D ground term of Fe+): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. For a cation the code takes the spin of the isoelectronic neutral atom (Mn for Fe+), which here is that of the ground term of the cation. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r36",
       "benchmark_id": "mol-fe-isolated-atom-q1-s5",
       "system_description": "Fe+ cation, all electrons, clamped point nucleus, 15 up and 10 down electrons",
       "method": "FermiNet+SchNet",
@@ -769,6 +805,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 10 (M_S = S of the 6D ground term of Fe+): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. For a cation the code takes the spin of the isoelectronic neutral atom (Mn for Fe+), which here is that of the ground term of the cation. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r37",
       "benchmark_id": "mol-fe-isolated-atom-q1-s5",
       "system_description": "Fe+ cation, all electrons, clamped point nucleus, 15 up and 10 down electrons",
       "method": "FermiNet+SchNet",
@@ -790,6 +827,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 10 (M_S = S of the 6D ground term of Fe+): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. For a cation the code takes the spin of the isoelectronic neutral atom (Mn for Fe+), which here is that of the ground term of the cation. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r38",
       "benchmark_id": "mol-fe-isolated-atom-q1-s5",
       "system_description": "Fe+ cation, all electrons, clamped point nucleus, 15 up and 10 down electrons",
       "method": "Psiformer",
@@ -811,6 +849,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 10 (M_S = S of the 6D ground term of Fe+): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. For a cation the code takes the spin of the isoelectronic neutral atom (Mn for Fe+), which here is that of the ground term of the cation. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r39",
       "benchmark_id": "mol-fe-isolated-atom-q1-s5",
       "system_description": "Fe+ cation, all electrons, clamped point nucleus, 15 up and 10 down electrons",
       "method": "Psiformer",
@@ -832,6 +871,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 10 (M_S = S of the 6D ground term of Fe+): not printed; inferred as the high-spin sector that the FermiNet JAX code used by the paper assigns by Hund's rule. For a cation the code takes the spin of the isoelectronic neutral atom (Mn for Fe+), which here is that of the ground term of the cation. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r40",
       "benchmark_id": "mol-zn-isolated-atom-s0",
       "system_description": "Zn atom, all electrons, clamped point nucleus, 15 up and 15 down electrons",
       "method": "FermiNet",
@@ -853,6 +893,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 15: not printed, but the 1S ground term of Zn lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r41",
       "benchmark_id": "mol-zn-isolated-atom-s0",
       "system_description": "Zn atom, all electrons, clamped point nucleus, 15 up and 15 down electrons",
       "method": "FermiNet",
@@ -874,6 +915,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 15: not printed, but the 1S ground term of Zn lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r42",
       "benchmark_id": "mol-zn-isolated-atom-s0",
       "system_description": "Zn atom, all electrons, clamped point nucleus, 15 up and 15 down electrons",
       "method": "FermiNet+SchNet",
@@ -895,6 +937,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 15: not printed, but the 1S ground term of Zn lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r43",
       "benchmark_id": "mol-zn-isolated-atom-s0",
       "system_description": "Zn atom, all electrons, clamped point nucleus, 15 up and 15 down electrons",
       "method": "FermiNet+SchNet",
@@ -916,6 +959,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 15: not printed, but the 1S ground term of Zn lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r44",
       "benchmark_id": "mol-zn-isolated-atom-s0",
       "system_description": "Zn atom, all electrons, clamped point nucleus, 15 up and 15 down electrons",
       "method": "Psiformer",
@@ -937,6 +981,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 15: not printed, but the 1S ground term of Zn lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r45",
       "benchmark_id": "mol-zn-isolated-atom-s0",
       "system_description": "Zn atom, all electrons, clamped point nucleus, 15 up and 15 down electrons",
       "method": "Psiformer",
@@ -958,6 +1003,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 15: not printed, but the 1S ground term of Zn lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r46",
       "benchmark_id": "mol-zn-isolated-atom-q1-s1",
       "system_description": "Zn+ cation, all electrons, clamped point nucleus, 15 up and 14 down electrons",
       "method": "FermiNet",
@@ -979,6 +1025,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 14: not printed, but the 2S ground term of Zn+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r47",
       "benchmark_id": "mol-zn-isolated-atom-q1-s1",
       "system_description": "Zn+ cation, all electrons, clamped point nucleus, 15 up and 14 down electrons",
       "method": "FermiNet",
@@ -1000,6 +1047,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 14: not printed, but the 2S ground term of Zn+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r48",
       "benchmark_id": "mol-zn-isolated-atom-q1-s1",
       "system_description": "Zn+ cation, all electrons, clamped point nucleus, 15 up and 14 down electrons",
       "method": "FermiNet+SchNet",
@@ -1021,6 +1069,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 14: not printed, but the 2S ground term of Zn+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r49",
       "benchmark_id": "mol-zn-isolated-atom-q1-s1",
       "system_description": "Zn+ cation, all electrons, clamped point nucleus, 15 up and 14 down electrons",
       "method": "FermiNet+SchNet",
@@ -1042,6 +1091,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 14: not printed, but the 2S ground term of Zn+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r50",
       "benchmark_id": "mol-zn-isolated-atom-q1-s1",
       "system_description": "Zn+ cation, all electrons, clamped point nucleus, 15 up and 14 down electrons",
       "method": "Psiformer",
@@ -1063,6 +1113,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 14: not printed, but the 2S ground term of Zn+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r51",
       "benchmark_id": "mol-zn-isolated-atom-q1-s1",
       "system_description": "Zn+ cation, all electrons, clamped point nucleus, 15 up and 14 down electrons",
       "method": "Psiformer",
@@ -1084,6 +1135,7 @@
       "notes": "Isolated atom or cation, Table I. N_up = 15, N_down = 14: not printed, but the 2S ground term of Zn+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r52",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH at R = 3.015 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -1105,6 +1157,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r53",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH at R = 3.015 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -1126,6 +1179,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r54",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH at R = 3.015 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Psiformer",
@@ -1147,6 +1201,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r55",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH at R = 3.015 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Psiformer",
@@ -1168,6 +1223,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r56",
       "benchmark_id": "mol-li2-r-5p051-bohr-s0",
       "system_description": "Li₂ at R = 5.051 bohr, all electrons, singlet (3 up, 3 down), clamped nuclei",
       "method": "FermiNet",
@@ -1189,6 +1245,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r57",
       "benchmark_id": "mol-li2-r-5p051-bohr-s0",
       "system_description": "Li₂ at R = 5.051 bohr, all electrons, singlet (3 up, 3 down), clamped nuclei",
       "method": "FermiNet",
@@ -1210,6 +1267,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r58",
       "benchmark_id": "mol-li2-r-5p051-bohr-s0",
       "system_description": "Li₂ at R = 5.051 bohr, all electrons, singlet (3 up, 3 down), clamped nuclei",
       "method": "Psiformer",
@@ -1231,6 +1289,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r59",
       "benchmark_id": "mol-li2-r-5p051-bohr-s0",
       "system_description": "Li₂ at R = 5.051 bohr, all electrons, singlet (3 up, 3 down), clamped nuclei",
       "method": "Psiformer",
@@ -1252,6 +1311,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r60",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH₃ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "FermiNet",
@@ -1273,6 +1333,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r61",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH₃ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "FermiNet",
@@ -1294,6 +1355,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r62",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH₃ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "Psiformer",
@@ -1315,6 +1377,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r63",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH₃ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "Psiformer",
@@ -1336,6 +1399,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r64",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH₄ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "FermiNet",
@@ -1357,6 +1421,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r65",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH₄ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "FermiNet",
@@ -1378,6 +1443,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r66",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH₄ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "Psiformer",
@@ -1399,6 +1465,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r67",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH₄ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "Psiformer",
@@ -1420,6 +1487,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r68",
       "benchmark_id": "mol-co-r-2p173-bohr-s0",
       "system_description": "CO at R = 2.173 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "FermiNet",
@@ -1441,6 +1509,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r69",
       "benchmark_id": "mol-co-r-2p173-bohr-s0",
       "system_description": "CO at R = 2.173 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "FermiNet",
@@ -1462,6 +1531,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r70",
       "benchmark_id": "mol-co-r-2p173-bohr-s0",
       "system_description": "CO at R = 2.173 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "Psiformer",
@@ -1483,6 +1553,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r71",
       "benchmark_id": "mol-co-r-2p173-bohr-s0",
       "system_description": "CO at R = 2.173 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "Psiformer",
@@ -1504,6 +1575,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r72",
       "benchmark_id": "mol-ethene-g3-s0",
       "system_description": "Ethene at the G3 geometry, all electrons, singlet (8 up, 8 down), clamped nuclei",
       "method": "FermiNet",
@@ -1525,6 +1597,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r73",
       "benchmark_id": "mol-ethene-g3-s0",
       "system_description": "Ethene at the G3 geometry, all electrons, singlet (8 up, 8 down), clamped nuclei",
       "method": "FermiNet",
@@ -1546,6 +1619,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r74",
       "benchmark_id": "mol-ethene-g3-s0",
       "system_description": "Ethene at the G3 geometry, all electrons, singlet (8 up, 8 down), clamped nuclei",
       "method": "Psiformer",
@@ -1567,6 +1641,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r75",
       "benchmark_id": "mol-ethene-g3-s0",
       "system_description": "Ethene at the G3 geometry, all electrons, singlet (8 up, 8 down), clamped nuclei",
       "method": "Psiformer",
@@ -1588,6 +1663,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r76",
       "benchmark_id": "mol-methylamine-g3-s0",
       "system_description": "Methylamine at the G3 geometry, all electrons, singlet (9 up, 9 down), clamped nuclei",
       "method": "FermiNet",
@@ -1609,6 +1685,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. Table X of Pfau et al. labels the coordinates 'Position (a_0)', but they are in angstrom (C-N 1.464, C-H 1.100; in bohr the C-N bond would be 0.77 angstrom), and the instance stores them in angstrom; the energies near CCSD(T)/CBS confirm the angstrom geometry. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r77",
       "benchmark_id": "mol-methylamine-g3-s0",
       "system_description": "Methylamine at the G3 geometry, all electrons, singlet (9 up, 9 down), clamped nuclei",
       "method": "FermiNet",
@@ -1630,6 +1707,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. Table X of Pfau et al. labels the coordinates 'Position (a_0)', but they are in angstrom (C-N 1.464, C-H 1.100; in bohr the C-N bond would be 0.77 angstrom), and the instance stores them in angstrom; the energies near CCSD(T)/CBS confirm the angstrom geometry. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r78",
       "benchmark_id": "mol-methylamine-g3-s0",
       "system_description": "Methylamine at the G3 geometry, all electrons, singlet (9 up, 9 down), clamped nuclei",
       "method": "Psiformer",
@@ -1651,6 +1729,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. Table X of Pfau et al. labels the coordinates 'Position (a_0)', but they are in angstrom (C-N 1.464, C-H 1.100; in bohr the C-N bond would be 0.77 angstrom), and the instance stores them in angstrom; the energies near CCSD(T)/CBS confirm the angstrom geometry. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r79",
       "benchmark_id": "mol-methylamine-g3-s0",
       "system_description": "Methylamine at the G3 geometry, all electrons, singlet (9 up, 9 down), clamped nuclei",
       "method": "Psiformer",
@@ -1672,6 +1751,7 @@
       "notes": "Geometry: the molecules 'studied in [43]' (Pfau et al., arXiv:1909.02487), whose coordinates and bond lengths are in that paper's Table II and Appendix G. Table X of Pfau et al. labels the coordinates 'Position (a_0)', but they are in angstrom (C-N 1.464, C-H 1.100; in bohr the C-N bond would be 0.77 angstrom), and the instance stores them in angstrom; the energies near CCSD(T)/CBS confirm the angstrom geometry. The '[43]' column of the same table re-quotes Pfau et al. and is not recorded here."
     },
     {
+      "id": "r80",
       "benchmark_id": "mol-toluene-g3-s0",
       "system_description": "Toluene at the G3 geometry, all electrons, singlet (25 up, 25 down), clamped nuclei",
       "method": "FermiNet",
@@ -1693,6 +1773,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r81",
       "benchmark_id": "mol-toluene-g3-s0",
       "system_description": "Toluene at the G3 geometry, all electrons, singlet (25 up, 25 down), clamped nuclei",
       "method": "Psiformer",
@@ -1714,6 +1795,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r82",
       "benchmark_id": "mol-toluene-g3-s0",
       "system_description": "Toluene at the G3 geometry, all electrons, singlet (25 up, 25 down), clamped nuclei",
       "method": "Psiformer",
@@ -1735,6 +1817,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r83",
       "benchmark_id": "mol-naphthalene-g3-s0",
       "system_description": "Naphthalene at the G3 geometry, all electrons, singlet (34 up, 34 down), clamped nuclei",
       "method": "FermiNet",
@@ -1756,6 +1839,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r84",
       "benchmark_id": "mol-naphthalene-g3-s0",
       "system_description": "Naphthalene at the G3 geometry, all electrons, singlet (34 up, 34 down), clamped nuclei",
       "method": "Psiformer",
@@ -1777,6 +1861,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r85",
       "benchmark_id": "mol-naphthalene-g3-s0",
       "system_description": "Naphthalene at the G3 geometry, all electrons, singlet (34 up, 34 down), clamped nuclei",
       "method": "Psiformer",
@@ -1798,6 +1883,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r86",
       "benchmark_id": "mol-ccl4-g3-s0",
       "system_description": "CCl₄ at the G3 geometry, all electrons, singlet (37 up, 37 down), clamped nuclei",
       "method": "FermiNet",
@@ -1819,6 +1905,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r87",
       "benchmark_id": "mol-ccl4-g3-s0",
       "system_description": "CCl₄ at the G3 geometry, all electrons, singlet (37 up, 37 down), clamped nuclei",
       "method": "Psiformer",
@@ -1840,6 +1927,7 @@
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     },
     {
+      "id": "r88",
       "benchmark_id": "mol-ccl4-g3-s0",
       "system_description": "CCl₄ at the G3 geometry, all electrons, singlet (37 up, 37 down), clamped nuclei",
       "method": "Psiformer",
@@ -1860,5 +1948,6 @@
       "parameter_count": null,
       "notes": "Geometry: Table VIII (bohr), from the G3 set. Only the small network configurations were run on this molecule."
     }
-  ]
+  ],
+  "data": []
 }

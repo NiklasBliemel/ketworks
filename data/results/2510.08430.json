@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2510.08430v2",
     "title": "When Less is More: Approximating the Quantum Geometric Tensor with Block Structures",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-chain-16-pbc-sz0",
       "system_description": "Heisenberg, 16 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -34,6 +35,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-chain-16-pbc-sz0",
       "system_description": "Heisenberg, 16 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -56,5 +58,6 @@
       "convention_factor": "0.25"
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

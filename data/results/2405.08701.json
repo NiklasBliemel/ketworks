@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2405.08701v2",
     "title": "Structure and dynamics of electron-phonon coupled systems using neural quantum states",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "holstein-chain-4-apbc-w1-g1p5-n2",
       "system_description": "Spinless Holstein chain of 4 sites at half filling (2 fermions), omega0 = 1, g = 1.5, antiperiodic boundaries",
       "method": "Neural electron-phonon correlator on a Hartree-Fock reference",
@@ -33,6 +34,7 @@
       "notes": "Electron-phonon term g sum_i (c†_i c_i - 1/2)(b†_i + b_i) as written for this section; periodic boundaries for an odd number of fermions and antiperiodic otherwise (text). The phonon cutoff of the representation is not stated; a state in a truncated phonon space is a variational state of the untruncated Hamiltonian. For even chain lengths the sign of t is a gauge choice that preserves the boundary condition. The Jastrow, RBM and GFMC columns are quoted. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "holstein-chain-6-pbc-w1-g1p5-n3",
       "system_description": "Spinless Holstein chain of 6 sites at half filling (3 fermions), omega0 = 1, g = 1.5, periodic boundaries",
       "method": "Neural electron-phonon correlator on a Hartree-Fock reference",
@@ -54,6 +56,7 @@
       "notes": "Electron-phonon term g sum_i (c†_i c_i - 1/2)(b†_i + b_i) as written for this section; periodic boundaries for an odd number of fermions and antiperiodic otherwise (text). The phonon cutoff of the representation is not stated; a state in a truncated phonon space is a variational state of the untruncated Hamiltonian. For even chain lengths the sign of t is a gauge choice that preserves the boundary condition. The Jastrow, RBM and GFMC columns are quoted. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "holstein-chain-8-apbc-w1-g1p5-n4",
       "system_description": "Spinless Holstein chain of 8 sites at half filling (4 fermions), omega0 = 1, g = 1.5, antiperiodic boundaries",
       "method": "Neural electron-phonon correlator on a Hartree-Fock reference",
@@ -75,6 +78,7 @@
       "notes": "Electron-phonon term g sum_i (c†_i c_i - 1/2)(b†_i + b_i) as written for this section; periodic boundaries for an odd number of fermions and antiperiodic otherwise (text). The phonon cutoff of the representation is not stated; a state in a truncated phonon space is a variational state of the untruncated Hamiltonian. For even chain lengths the sign of t is a gauge choice that preserves the boundary condition. The Jastrow, RBM and GFMC columns are quoted. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "holstein-chain-16-apbc-w1-g1p5-n8",
       "system_description": "Spinless Holstein chain of 16 sites at half filling (8 fermions), omega0 = 1, g = 1.5, antiperiodic boundaries",
       "method": "Neural electron-phonon correlator on a Hartree-Fock reference",
@@ -96,5 +100,6 @@
       "notes": "Electron-phonon term g sum_i (c†_i c_i - 1/2)(b†_i + b_i) as written for this section; periodic boundaries for an odd number of fermions and antiperiodic otherwise (text). The phonon cutoff of the representation is not stated; a state in a truncated phonon space is a variational state of the untruncated Hamiltonian. For even chain lengths the sign of t is a gauge choice that preserves the boundary condition. The Jastrow, RBM and GFMC columns are quoted. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

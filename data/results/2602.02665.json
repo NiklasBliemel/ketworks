@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2602.02665v1",
     "title": "Approaching the Thermodynamic Limit with Neural-Network Quantum States",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-triangular-18x18-pbc-sz0",
       "system_description": "18x18 triangular lattice, periodic along both primitive vectors; J = 1; S = sigma/2; total Sz = 0",
       "method": "Vision transformer",
@@ -33,6 +34,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-triangular-24x24-pbc-sz0",
       "system_description": "24x24 triangular lattice, periodic along both primitive vectors; J = 1; S = sigma/2; total Sz = 0",
       "method": "Vision transformer",
@@ -54,6 +56,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "heisenberg-triangular-30x30-pbc-sz0",
       "system_description": "30x30 triangular lattice, periodic along both primitive vectors; J = 1; S = sigma/2; total Sz = 0",
       "method": "Vision transformer",
@@ -75,6 +78,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "heisenberg-triangular-42x42-pbc-sz0",
       "system_description": "42x42 triangular lattice, periodic along both primitive vectors; J = 1; S = sigma/2; total Sz = 0",
       "method": "Vision transformer",
@@ -96,6 +100,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-20x20-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 20 × 20 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S; J1 = 1; J2 = 0.5",
       "method": "Vision transformer",
@@ -117,6 +122,7 @@
       "notes": "Spin-1/2 operators, periodic boundary conditions, J2/J1 = 0.5 (sec:square_lattice). The magnetization sector is not stated."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-20x20-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 20 × 20 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S; J1 = 1; J2 = 0.5",
       "method": "Vision transformer",
@@ -138,6 +144,7 @@
       "notes": "Spin-1/2 operators, periodic boundary conditions, J2/J1 = 0.5 (sec:square_lattice). The magnetization sector is not stated."
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-square-20x20-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 20 × 20 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S; J1 = 1; J2 = 0.5",
       "method": "Vision transformer",
@@ -159,5 +166,6 @@
       "notes": "Spin-1/2 operators, periodic boundary conditions, J2/J1 = 0.5 (sec:square_lattice). The magnetization sector is not stated."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

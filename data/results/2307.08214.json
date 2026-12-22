@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2307.08214v1",
     "title": "Forward Laplacian: A New Computational Framework for Neural Network-based Variational Monte Carlo",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2 at bond length 2.068 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "LapNet",
@@ -34,6 +35,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-ozone-g3-s0",
       "system_description": "Ozone at the G3 geometry (FermiNet Table XI), all electrons, singlet (12 up, 12 down)",
       "method": "LapNet",
@@ -55,6 +57,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-bicyclobutane-g3-s0",
       "system_description": "Bicyclobutane at the G3 geometry (FermiNet Table XIII), all electrons, singlet (15 up, 15 down)",
       "method": "LapNet",
@@ -76,6 +79,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-benzene-g3-s0",
       "system_description": "Benzene at the G3 geometry (Psiformer Table VIII), all electrons, singlet (21 up, 21 down)",
       "method": "LapNet",
@@ -97,6 +101,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH at R = 3.015 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "LapNet",
@@ -118,6 +123,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-li2-r-5p051-bohr-s0",
       "system_description": "Li₂ at R = 5.051 bohr, all electrons, singlet (3 up, 3 down), clamped nuclei",
       "method": "LapNet",
@@ -139,6 +145,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH₃ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "LapNet",
@@ -160,6 +167,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH₄ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "LapNet",
@@ -181,6 +189,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-co-r-2p173-bohr-s0",
       "system_description": "CO at R = 2.173 bohr, all electrons, singlet (7 up, 7 down), clamped nuclei",
       "method": "LapNet",
@@ -202,6 +211,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-ethene-g3-s0",
       "system_description": "Ethene at the G3 geometry, all electrons, singlet (8 up, 8 down), clamped nuclei",
       "method": "LapNet",
@@ -223,6 +233,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-methylamine-g3-s0",
       "system_description": "Methylamine at the G3 geometry, all electrons, singlet (9 up, 9 down), clamped nuclei",
       "method": "LapNet",
@@ -244,6 +255,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here. Table X of Pfau et al. labels the coordinates 'Position (a_0)', but they are in angstrom (C-N 1.464, C-H 1.100; in bohr the C-N bond would be 0.77 angstrom), and the instance stores them in angstrom; the energies near CCSD(T)/CBS confirm the angstrom geometry."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-toluene-g3-s0",
       "system_description": "Toluene at the G3 geometry, all electrons, singlet (25 up, 25 down), clamped nuclei",
       "method": "LapNet",
@@ -265,6 +277,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-naphthalene-g3-s0",
       "system_description": "Naphthalene at the G3 geometry, all electrons, singlet (34 up, 34 down), clamped nuclei",
       "method": "LapNet",
@@ -286,6 +299,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-ccl4-g3-s0",
       "system_description": "CCl₄ at the G3 geometry, all electrons, singlet (37 up, 37 down), clamped nuclei",
       "method": "LapNet",
@@ -307,6 +321,7 @@
       "notes": "Geometry: the configurations of Pfau et al. and von Glehn et al. ('[1,2]'); the Psiformer and FermiNet columns of the same table are quoted from von Glehn et al. and are not recorded here."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-v-isolated-atom-s3",
       "system_description": "V atom, all electrons, clamped point nucleus, 13 up and 10 down electrons",
       "method": "LapNet",
@@ -328,6 +343,7 @@
       "notes": "Isolated atom, from the ionization-potential table of Fig. 4a. N_up = 13, N_down = 10 (M_S = S of the 4F ground term of V): not printed; inferred as the high-spin sector that the FermiNet-based code assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r16",
       "benchmark_id": "mol-fe-isolated-atom-s4",
       "system_description": "Fe atom, all electrons, clamped point nucleus, 15 up and 11 down electrons",
       "method": "LapNet",
@@ -349,6 +365,7 @@
       "notes": "Isolated atom, from the ionization-potential table of Fig. 4a. N_up = 15, N_down = 11 (M_S = S of the 5D ground term of Fe): not printed; inferred as the high-spin sector that the FermiNet-based code assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r17",
       "benchmark_id": "mol-fe-isolated-atom-q1-s5",
       "system_description": "Fe+ cation, all electrons, clamped point nucleus, 15 up and 10 down electrons",
       "method": "LapNet",
@@ -370,6 +387,7 @@
       "notes": "Isolated cation, from the ionization-potential table of Fig. 4a. N_up = 15, N_down = 10 (M_S = S of the 6D ground term of Fe+): not printed; inferred as the high-spin sector that the FermiNet-based code assigns by Hund's rule. For a cation the code takes the spin of the isoelectronic neutral atom (Mn for Fe+), which here is that of the ground term of the cation. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r18",
       "benchmark_id": "mol-co-isolated-atom-s3",
       "system_description": "Co atom, all electrons, clamped point nucleus, 15 up and 12 down electrons",
       "method": "LapNet",
@@ -391,6 +409,7 @@
       "notes": "Isolated atom, from the ionization-potential table of Fig. 4a. N_up = 15, N_down = 12 (M_S = S of the 4F ground term of Co): not printed; inferred as the high-spin sector that the FermiNet-based code assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r19",
       "benchmark_id": "mol-ni-isolated-atom-s2",
       "system_description": "Ni atom, all electrons, clamped point nucleus, 15 up and 13 down electrons",
       "method": "LapNet",
@@ -412,6 +431,7 @@
       "notes": "Isolated atom, from the ionization-potential table of Fig. 4a. N_up = 15, N_down = 13 (M_S = S of the 3F ground term of Ni): not printed; inferred as the high-spin sector that the FermiNet-based code assigns by Hund's rule. A calculation in a lower M_S sector has the same exact energy but is another instance."
     },
     {
+      "id": "r20",
       "benchmark_id": "mol-zn-isolated-atom-s0",
       "system_description": "Zn atom, all electrons, clamped point nucleus, 15 up and 15 down electrons",
       "method": "LapNet",
@@ -433,6 +453,7 @@
       "notes": "Isolated atom, from the ionization-potential table of Fig. 4a. N_up = 15, N_down = 15: not printed, but the 1S ground term of Zn lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r21",
       "benchmark_id": "mol-zn-isolated-atom-q1-s1",
       "system_description": "Zn+ cation, all electrons, clamped point nucleus, 15 up and 14 down electrons",
       "method": "LapNet",
@@ -454,6 +475,7 @@
       "notes": "Isolated cation, from the ionization-potential table of Fig. 4a. N_up = 15, N_down = 14: not printed, but the 2S ground term of Zn+ lies only in this sector (up to the mirror N_up <-> N_down)."
     },
     {
+      "id": "r22",
       "benchmark_id": "mol-ts-of-h-n2o-oh-n2-bh76-n2ohts-gmtkn55-s1",
       "system_description": "TS of H + N₂O → OH + N₂ at the geometry 'BH76 n2ohts (GMTKN55)', all electrons, 12 up and 11 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -475,6 +497,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'n2ohts' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 12 up / 11 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r23",
       "benchmark_id": "mol-ts-of-h-fh-hf-h-bh76-hfhts-gmtkn55-s1",
       "system_description": "TS of H + FH → HF + H at the geometry 'BH76 hfhts (GMTKN55)', all electrons, 6 up and 5 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -496,6 +519,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'hfhts' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 6 up / 5 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r24",
       "benchmark_id": "mol-ts-of-f-ch3f-fch3-f-bh76-fch3fts-gmtkn55-q-1-s0",
       "system_description": "TS of F⁻ + CH₃F → FCH₃ + F⁻ at the geometry 'BH76 fch3fts (GMTKN55)', charge -1, all electrons, 14 up and 14 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -517,6 +541,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'fch3fts' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge -1, 14 up / 14 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r25",
       "benchmark_id": "mol-ts-of-cl-ch3cl-clch3-cl-bh76-clch3clts-gmtkn55-q-1-s0",
       "system_description": "TS of Cl⁻ + CH₃Cl → ClCH₃ + Cl⁻ at the geometry 'BH76 clch3clts (GMTKN55)', charge -1, all electrons, 22 up and 22 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -538,6 +563,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'clch3clts' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge -1, 22 up / 22 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r26",
       "benchmark_id": "mol-ts-of-h-c2h4-c2h5-bh76-c2h5ts-gmtkn55-s1",
       "system_description": "TS of H + C₂H₄ → C₂H₅ at the geometry 'BH76 c2h5ts (GMTKN55)', all electrons, 9 up and 8 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -559,6 +585,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'c2h5ts' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 9 up / 8 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r27",
       "benchmark_id": "mol-ts-of-hcn-hnc-bh76-hcnts-gmtkn55-s0",
       "system_description": "TS of HCN → HNC at the geometry 'BH76 hcnts (GMTKN55)', all electrons, 7 up and 7 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -580,6 +607,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'hcnts' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 7 up / 7 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r28",
       "benchmark_id": "mol-ts-of-s-trans-cis-c5h8-s-trans-cis-c5h8-bh76-rkt22-gmtkn55-s0",
       "system_description": "TS of s-trans cis-C₅H₈ → s-trans cis-C₅H₈ at the geometry 'BH76 RKT22 (GMTKN55)', all electrons, 19 up and 19 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -601,6 +629,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'RKT22' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 19 up / 19 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r29",
       "benchmark_id": "mol-ts-of-nh2-ch3-nh-ch4-bh76-rkt18-gmtkn55-s2",
       "system_description": "TS of NH₂ + CH₃ → NH + CH₄ at the geometry 'BH76 RKT18 (GMTKN55)', all electrons, 10 up and 8 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -622,6 +651,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'RKT18' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 10 up / 8 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r30",
       "benchmark_id": "mol-ts-of-nh2-c2h5-nh-c2h6-bh76-rkt19-gmtkn55-s2",
       "system_description": "TS of NH₂ + C₂H₅ → NH + C₂H₆ at the geometry 'BH76 RKT19 (GMTKN55)', all electrons, 14 up and 12 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -643,6 +673,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'RKT19' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 14 up / 12 down); not printed in the paper. Barrier heights in the same table are differences of total energies and are not recorded."
     },
     {
+      "id": "r31",
       "benchmark_id": "mol-f-ch3f-complex-bh76-fch3fcomp-gmtkn55-q-1-s0",
       "system_description": "F⁻···CH₃F complex at the geometry 'BH76 fch3fcomp (GMTKN55)', charge -1, all electrons, 14 up and 14 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -664,6 +695,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'fch3fcomp' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge -1, 14 up / 14 down); not printed in the paper."
     },
     {
+      "id": "r32",
       "benchmark_id": "mol-cl-ch3cl-complex-bh76-clch3clcomp-gmtkn55-q-1-s0",
       "system_description": "Cl⁻···CH₃Cl complex at the geometry 'BH76 clch3clcomp (GMTKN55)', charge -1, all electrons, 22 up and 22 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -685,6 +717,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'clch3clcomp' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge -1, 22 up / 22 down); not printed in the paper."
     },
     {
+      "id": "r33",
       "benchmark_id": "mol-c2h5-bh76-c2h5-gmtkn55-s1",
       "system_description": "C₂H₅ at the geometry 'BH76 c2h5 (GMTKN55)', all electrons, 9 up and 8 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -706,6 +739,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'c2h5' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 9 up / 8 down); not printed in the paper. GMTKN55 BH76 contains two different ethyl-radical geometries, 'c2h5' (NHTBH38, used here) and 'C2H5' (HTBH38); the geometry label may need the system id to stay unique if the other is ever added."
     },
     {
+      "id": "r34",
       "benchmark_id": "mol-hcn-bh76-hcn-gmtkn55-s0",
       "system_description": "HCN at the geometry 'BH76 hcn (GMTKN55)', all electrons, 7 up and 7 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -727,6 +761,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'hcn' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 7 up / 7 down); not printed in the paper."
     },
     {
+      "id": "r35",
       "benchmark_id": "mol-hnc-bh76-hnc-gmtkn55-s0",
       "system_description": "HNC at the geometry 'BH76 hnc (GMTKN55)', all electrons, 7 up and 7 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -748,6 +783,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'hnc' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 7 up / 7 down); not printed in the paper."
     },
     {
+      "id": "r36",
       "benchmark_id": "mol-s-trans-cis-c5h8-bh76-c5h8-gmtkn55-s0",
       "system_description": "s-trans cis-C₅H₈ at the geometry 'BH76 C5H8 (GMTKN55)', all electrons, 19 up and 19 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -769,6 +805,7 @@
       "notes": "Geometry: GMTKN55 BH76 system 'C5H8' copied from the canonical coord file (bohr); identical to LapNet's own config. Sector from the GMTKN55 charge/multiplicity file (charge 0, 19 up / 19 down); not printed in the paper."
     },
     {
+      "id": "r37",
       "benchmark_id": "mol-water-dimer-s22-s0",
       "system_description": "Water dimer at the geometry 'S22', all electrons, 10 up and 10 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -790,6 +827,7 @@
       "notes": "Geometry: S22 #2 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     },
     {
+      "id": "r38",
       "benchmark_id": "mol-formic-acid-dimer-s22-s0",
       "system_description": "Formic acid dimer at the geometry 'S22', all electrons, 24 up and 24 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -811,6 +849,7 @@
       "notes": "Geometry: S22 #3 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     },
     {
+      "id": "r39",
       "benchmark_id": "mol-formamide-dimer-s22-s0",
       "system_description": "Formamide dimer at the geometry 'S22', all electrons, 24 up and 24 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -832,6 +871,7 @@
       "notes": "Geometry: S22 #4 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     },
     {
+      "id": "r40",
       "benchmark_id": "mol-uracil-dimer-h-bonded-s22-s0",
       "system_description": "Uracil dimer (H-bonded) at the geometry 'S22', all electrons, 58 up and 58 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -853,6 +893,7 @@
       "notes": "Geometry: S22 #5 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded. The 'Dissociated' token -829.5829(3) is printed identically for both uracil dimers."
     },
     {
+      "id": "r41",
       "benchmark_id": "mol-methane-dimer-s22-s0",
       "system_description": "Methane dimer at the geometry 'S22', all electrons, 10 up and 10 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -874,6 +915,7 @@
       "notes": "Geometry: S22 #8 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     },
     {
+      "id": "r42",
       "benchmark_id": "mol-ethene-dimer-s22-s0",
       "system_description": "Ethene dimer at the geometry 'S22', all electrons, 16 up and 16 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -895,6 +937,7 @@
       "notes": "Geometry: S22 #9 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     },
     {
+      "id": "r43",
       "benchmark_id": "mol-uracil-dimer-stacked-s22-s0",
       "system_description": "Uracil dimer (stacked) at the geometry 'S22', all electrons, 58 up and 58 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -916,6 +959,7 @@
       "notes": "Geometry: S22 #13 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded. The 'Dissociated' token -829.5829(3) is printed identically for both uracil dimers."
     },
     {
+      "id": "r44",
       "benchmark_id": "mol-ethene-ethyne-complex-s22-s0",
       "system_description": "Ethene–ethyne complex at the geometry 'S22', all electrons, 15 up and 15 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -937,6 +981,7 @@
       "notes": "Geometry: S22 #16 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     },
     {
+      "id": "r45",
       "benchmark_id": "mol-benzene-water-complex-s22-s0",
       "system_description": "Benzene–water complex at the geometry 'S22', all electrons, 26 up and 26 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -958,6 +1003,7 @@
       "notes": "Geometry: S22 #17 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     },
     {
+      "id": "r46",
       "benchmark_id": "mol-phenol-dimer-s22-s0",
       "system_description": "Phenol dimer at the geometry 'S22', all electrons, 50 up and 50 down electrons, clamped nuclei",
       "method": "LapNet",
@@ -978,5 +1024,6 @@
       "parameter_count": null,
       "notes": "Geometry: S22 #22 from BEGDB (Jurecka 2006), identical to LapNet's own config. Only the 'Equilibrium' column is the S22 geometry; the 'Dissociated' column (monomers moved 10 angstrom apart in LapNet's code) and the interaction energies are not recorded."
     }
-  ]
+  ],
+  "data": []
 }

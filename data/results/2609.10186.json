@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2609.10186v1",
     "title": "Fast, Accurate, and Scalable Fermionic Neural Networks via Translation Equivariance",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg2d-rhombus-n91-pol-rs30",
       "system_description": "2D electron gas, N = 91 fully polarized electrons, r_s = 30, 60-degree rhombic (triangular-lattice) periodic cell, Gamma point",
       "method": "TorFormer",
@@ -36,6 +37,7 @@
       "convention_offset": "-0.036870086223863"
     },
     {
+      "id": "r2",
       "benchmark_id": "heg2d-rhombus-n91-pol-rs40",
       "system_description": "2D electron gas, N = 91 fully polarized electrons, r_s = 40, 60-degree rhombic (triangular-lattice) periodic cell, Gamma point",
       "method": "TorFormer",
@@ -58,5 +60,6 @@
       "convention_factor": "0.003952847075210474",
       "convention_offset": "-0.027652564667897"
     }
-  ]
+  ],
+  "data": []
 }

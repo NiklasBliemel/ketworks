@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2202.05183v3",
     "title": "Discovering Quantum Phase Transitions with Fermionic Neural Networks",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg3d-bcc-n27-pol-rs0p2",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 0.2, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -33,6 +34,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r2",
       "benchmark_id": "heg3d-bcc-n27-pol-rs0p5",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 0.5, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -54,6 +56,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r3",
       "benchmark_id": "heg3d-bcc-n27-pol-rs1",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 1, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -75,6 +78,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r4",
       "benchmark_id": "heg3d-bcc-n27-pol-rs2",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 2, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -96,6 +100,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r5",
       "benchmark_id": "heg3d-bcc-n27-pol-rs3",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 3, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -117,6 +122,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r6",
       "benchmark_id": "heg3d-bcc-n27-pol-rs5",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 5, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -138,6 +144,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r7",
       "benchmark_id": "heg3d-bcc-n27-pol-rs10",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 10, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -159,6 +166,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r8",
       "benchmark_id": "heg3d-bcc-n27-pol-rs30",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 30, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -180,6 +188,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r9",
       "benchmark_id": "heg3d-bcc-n27-pol-rs50",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 50, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -201,6 +210,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r10",
       "benchmark_id": "heg3d-bcc-n27-pol-rs70",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 70, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -222,6 +232,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Coulomb energy per cell of infinite periodic lattice, Ewald (Fraser 1996), i.e. Madelung included. Verified: E_HF/N (surveyor-computed, Madelung incl.) + E_corr/N reproduces the FermiNet column of Pescia Table tab::unpolarized14 to 1e-6 Ha.. Boundary: periodic, Gamma point (Bloch condition with zero twist, supplementary Eq. supercell_bloch; no twist averaging)."
     },
     {
+      "id": "r11",
       "benchmark_id": "heg3d-bcc-n27-pol-rs90",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 90, body-centred cubic cell, Gamma point",
       "method": "FermiNet",
@@ -245,5 +256,6 @@
   ],
   "issues": [
     "The N = 14 table prints the total correlation energy per cell relative to Hartree-Fock, which needs a Hartree-Fock energy the paper does not print; those values are not entries. The N = 27 energies here use a body-centred cubic cell and are a different instance from the simple cubic N = 27 cell of arXiv:2305.07240."
-  ]
+  ],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2606.30464v1",
     "title": "NQS-Agent: Health-Aware Agentic Hyperparameter Optimization for Neural-Network Quantum States",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.5",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -33,6 +34,7 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     },
     {
+      "id": "r2",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.5",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -54,6 +56,7 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.5",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -75,6 +78,7 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.55",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -96,6 +100,7 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.55",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -117,6 +122,7 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.55",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -138,6 +144,7 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.55",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -159,6 +166,7 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     },
     {
+      "id": "r8",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators; J1 = 1; J2 = 0.55",
       "method": "Residual convolutional NQS (aCNN family), agentic hyperparameter optimization",
@@ -180,5 +188,6 @@
       "notes": "10 x 10 lattice with periodic boundary conditions (Sec. 'Benchmark Task'). Only the amplitude is represented ('real-valued amplitude sector'); the sign structure is the fixed one of the aCNN implementation of arXiv:2308.09664 (Marshall sign rule, approximate for J2 != 0). The magnetization sector is not stated."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

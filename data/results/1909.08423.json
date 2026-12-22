@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "1909.08423v5",
     "title": "Deep neural network solution of the electronic Schrödinger equation",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "PauliNet",
@@ -34,6 +35,7 @@
       "notes": "N_up = 2, N_down = 2: not printed, but the 1S ground term of Be lies only in this sector (up to the mirror N_up <-> N_down). The digits that agree with the exact energy are printed in bold. The LiH and H2 rows of the same table give no geometry and are not recorded."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "PauliNet",
@@ -54,5 +56,6 @@
       "parameter_count": null,
       "notes": "N_up = 3, N_down = 2: not printed, but the 2P ground term of B lies only in this sector (up to the mirror N_up <-> N_down). The digits that agree with the exact energy are printed in bold. The LiH and H2 rows of the same table give no geometry and are not recorded."
     }
-  ]
+  ],
+  "data": []
 }

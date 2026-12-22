@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2604.15888v2",
     "title": "Enhancing Neural-Network Variational Monte Carlo through Basis Transformation",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -33,6 +34,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r2",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -54,6 +56,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r3",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -75,6 +78,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r4",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -96,6 +100,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r5",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -117,6 +122,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r6",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -138,6 +144,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r7",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -159,6 +166,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r8",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -180,6 +188,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r9",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -201,6 +210,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r10",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -222,6 +232,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r11",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -243,6 +254,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r12",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -264,6 +276,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r13",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -285,6 +298,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r14",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -306,6 +320,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r15",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -327,6 +342,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r16",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -348,6 +364,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r17",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -369,6 +386,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r18",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -390,6 +408,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r19",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -411,6 +430,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r20",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -432,6 +452,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r21",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -453,6 +474,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r22",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -474,6 +496,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r23",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -495,6 +518,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r24",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -516,6 +540,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r25",
       "benchmark_id": "heg3d-sc-n14-unpol-rs15",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 15, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -537,6 +562,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r26",
       "benchmark_id": "heg3d-sc-n14-unpol-rs15",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 15, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -558,6 +584,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r27",
       "benchmark_id": "heg3d-sc-n14-unpol-rs15",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 15, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -579,6 +606,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r28",
       "benchmark_id": "heg3d-sc-n14-unpol-rs15",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 15, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -600,6 +628,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r29",
       "benchmark_id": "heg3d-sc-n14-unpol-rs15",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 15, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -621,6 +650,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r30",
       "benchmark_id": "heg3d-sc-n14-unpol-rs15",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 15, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -642,6 +672,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r31",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -663,6 +694,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r32",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -684,6 +716,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r33",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -705,6 +738,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r34",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -726,6 +760,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r35",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -747,6 +782,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r36",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -768,6 +804,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r37",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 5, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -789,6 +826,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r38",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 5, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -810,6 +848,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r39",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 5, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -831,6 +870,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r40",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 5, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -852,6 +892,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r41",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 10, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -873,6 +914,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r42",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 10, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -894,6 +936,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r43",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 10, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -915,6 +958,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r44",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 10, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -936,6 +980,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r45",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs30",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 30, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -957,6 +1002,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r46",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs30",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 30, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -978,6 +1024,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r47",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs30",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 30, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -999,6 +1046,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r48",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs30",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 30, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1020,6 +1068,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r49",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 50, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1041,6 +1090,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r50",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 50, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1062,6 +1112,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r51",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 50, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1083,6 +1134,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r52",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 50, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1104,6 +1156,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r53",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs80",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 80, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1125,6 +1178,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r54",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs80",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 80, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1146,6 +1200,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r55",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs80",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 80, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1167,6 +1222,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r56",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs80",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 80, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1188,6 +1244,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r57",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 100, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1209,6 +1266,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r58",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 100, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1230,6 +1288,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r59",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 100, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1251,6 +1310,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r60",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 100, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1272,6 +1332,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r61",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p6",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.6, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1293,6 +1354,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r62",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p6",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.6, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1314,6 +1376,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r63",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p6",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.6, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1335,6 +1398,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r64",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p6",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.6, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1356,6 +1420,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r65",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p7",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.7, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1377,6 +1442,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r66",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p7",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.7, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1398,6 +1464,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r67",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p7",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.7, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1419,6 +1486,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r68",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p7",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.7, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1440,6 +1508,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r69",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p8",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.8, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1461,6 +1530,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r70",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p8",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.8, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1482,6 +1552,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r71",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p8",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.8, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1503,6 +1574,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r72",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p8",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.8, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1524,6 +1596,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r73",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p9",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.9, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1545,6 +1618,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r74",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p9",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.9, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1566,6 +1640,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r75",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p9",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.9, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1587,6 +1662,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r76",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs86p9",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 86.9, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1608,6 +1684,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r77",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1629,6 +1706,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r78",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1650,6 +1728,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r79",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1671,6 +1750,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r80",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1692,6 +1772,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r81",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87p1",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87.1, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1713,6 +1794,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r82",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87p1",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87.1, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1734,6 +1816,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r83",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87p1",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87.1, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1755,6 +1838,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r84",
       "benchmark_id": "heg3d-rect332-n36-unpol-rs87p1",
       "system_description": "3D homogeneous electron gas, N = 36 (18 up, 18 down), r_s = 87.1, rectangular cell with sides in the ratio 3:3:2, Gamma point",
       "method": "Message-passing NQS (MPNN)",
@@ -1776,6 +1860,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree). Madelung term: Ewald, \"+ b.g.\" neutralizing background; N=14 values/14 agree with Pescia/Wilson to ~1e-4 relative -> same convention (Madelung included). Boundary: periodic; twist not mentioned (Gamma presumed)."
     },
     {
+      "id": "r85",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -1797,6 +1882,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree), same convention as the E' and E columns of the same table, which are on Ketboard from Table III. The paper reports that step III does not consistently lower the energy (Sec. 'Failure of Further Optimization')."
     },
     {
+      "id": "r86",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -1818,6 +1904,7 @@
       "notes": "As printed (total energy per simulation cell, in Hartree), same convention as the E' and E columns of the same table, which are on Ketboard from Table III. The paper reports that step III does not consistently lower the energy (Sec. 'Failure of Further Optimization')."
     },
     {
+      "id": "r87",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "FermiNet",
@@ -1839,5 +1926,6 @@
       "notes": "As printed (total energy per simulation cell, in Hartree), same convention as the E' and E columns of the same table, which are on Ketboard from Table III. The paper reports that step III does not consistently lower the energy (Sec. 'Failure of Further Optimization')."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

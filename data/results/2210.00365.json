@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2210.00365v1",
     "title": "Efficient Solutions of Fermionic Systems using Artificial Neural Networks",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "trap2d-electrons-n2-unpol-w0p1",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -34,6 +35,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 1 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r2",
       "benchmark_id": "trap2d-electrons-n2-unpol-w0p1",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -55,6 +57,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 1 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r3",
       "benchmark_id": "trap2d-electrons-n2-unpol-w0p28",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -76,6 +79,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 1 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r4",
       "benchmark_id": "trap2d-electrons-n2-unpol-w0p28",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -97,6 +101,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 1 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r5",
       "benchmark_id": "trap2d-electrons-n2-unpol-w0p5",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -118,6 +123,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 1 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r6",
       "benchmark_id": "trap2d-electrons-n2-unpol-w1p0",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -139,6 +145,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 1 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r7",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p1",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -160,6 +167,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r8",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p1",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -181,6 +189,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r9",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p28",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -202,6 +211,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r10",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p28",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -223,6 +233,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r11",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p5",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -244,6 +255,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r12",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p5",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -265,6 +277,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r13",
       "benchmark_id": "trap2d-electrons-n6-unpol-w1p0",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -286,6 +299,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r14",
       "benchmark_id": "trap2d-electrons-n6-unpol-w1p0",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -307,6 +321,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 3 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r15",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p1",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -328,6 +343,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r16",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p1",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -349,6 +365,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r17",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p28",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -370,6 +387,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r18",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p28",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -391,6 +409,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r19",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p5",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -412,6 +431,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r20",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p5",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -433,6 +453,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r21",
       "benchmark_id": "trap2d-electrons-n12-unpol-w1p0",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -454,6 +475,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r22",
       "benchmark_id": "trap2d-electrons-n12-unpol-w1p0",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -475,6 +497,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 6 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r23",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p1",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -496,6 +519,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r24",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p1",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -517,6 +541,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r25",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p28",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -538,6 +563,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r26",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p28",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -559,6 +585,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r27",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p5",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -580,6 +607,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r28",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p5",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -601,6 +629,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r29",
       "benchmark_id": "trap2d-electrons-n20-unpol-w1p0",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -622,6 +651,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r30",
       "benchmark_id": "trap2d-electrons-n20-unpol-w1p0",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -643,6 +673,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 10 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r31",
       "benchmark_id": "trap2d-electrons-n30-unpol-w0p1",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -664,6 +695,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r32",
       "benchmark_id": "trap2d-electrons-n30-unpol-w0p1",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -685,6 +717,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r33",
       "benchmark_id": "trap2d-electrons-n30-unpol-w0p28",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -706,6 +739,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r34",
       "benchmark_id": "trap2d-electrons-n30-unpol-w0p28",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -727,6 +761,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r35",
       "benchmark_id": "trap2d-electrons-n30-unpol-w0p5",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -748,6 +783,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r36",
       "benchmark_id": "trap2d-electrons-n30-unpol-w0p5",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -769,6 +805,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r37",
       "benchmark_id": "trap2d-electrons-n30-unpol-w1p0",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -790,6 +827,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r38",
       "benchmark_id": "trap2d-electrons-n30-unpol-w1p0",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -811,6 +849,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 15 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r39",
       "benchmark_id": "trap2d-electrons-n42-unpol-w0p1",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -832,6 +871,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r40",
       "benchmark_id": "trap2d-electrons-n42-unpol-w0p1",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -853,6 +893,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r41",
       "benchmark_id": "trap2d-electrons-n42-unpol-w0p28",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -874,6 +915,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r42",
       "benchmark_id": "trap2d-electrons-n42-unpol-w0p28",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -895,6 +937,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r43",
       "benchmark_id": "trap2d-electrons-n42-unpol-w0p5",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -916,6 +959,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r44",
       "benchmark_id": "trap2d-electrons-n42-unpol-w0p5",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -937,6 +981,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r45",
       "benchmark_id": "trap2d-electrons-n42-unpol-w1p0",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -958,6 +1003,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r46",
       "benchmark_id": "trap2d-electrons-n42-unpol-w1p0",
       "system_description": "2D quantum dot: 42 electrons (21 up, 21 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -979,6 +1025,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 21 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r47",
       "benchmark_id": "trap2d-electrons-n56-unpol-w0p1",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1000,6 +1047,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r48",
       "benchmark_id": "trap2d-electrons-n56-unpol-w0p1",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1021,6 +1069,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r49",
       "benchmark_id": "trap2d-electrons-n56-unpol-w0p28",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1042,6 +1091,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r50",
       "benchmark_id": "trap2d-electrons-n56-unpol-w0p28",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1063,6 +1113,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r51",
       "benchmark_id": "trap2d-electrons-n56-unpol-w0p5",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1084,6 +1135,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r52",
       "benchmark_id": "trap2d-electrons-n56-unpol-w0p5",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1105,6 +1157,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r53",
       "benchmark_id": "trap2d-electrons-n56-unpol-w1p0",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1126,6 +1179,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r54",
       "benchmark_id": "trap2d-electrons-n56-unpol-w1p0",
       "system_description": "2D quantum dot: 56 electrons (28 up, 28 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1147,6 +1201,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 28 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r55",
       "benchmark_id": "trap2d-electrons-n72-unpol-w0p1",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1168,6 +1223,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r56",
       "benchmark_id": "trap2d-electrons-n72-unpol-w0p1",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1189,6 +1245,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r57",
       "benchmark_id": "trap2d-electrons-n72-unpol-w0p28",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1210,6 +1267,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r58",
       "benchmark_id": "trap2d-electrons-n72-unpol-w0p28",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1231,6 +1289,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r59",
       "benchmark_id": "trap2d-electrons-n72-unpol-w0p5",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1252,6 +1311,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r60",
       "benchmark_id": "trap2d-electrons-n72-unpol-w0p5",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1273,6 +1333,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r61",
       "benchmark_id": "trap2d-electrons-n72-unpol-w1p0",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1294,6 +1355,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r62",
       "benchmark_id": "trap2d-electrons-n72-unpol-w1p0",
       "system_description": "2D quantum dot: 72 electrons (36 up, 36 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1315,6 +1377,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 36 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r63",
       "benchmark_id": "trap2d-electrons-n90-unpol-w0p1",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1336,6 +1399,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r64",
       "benchmark_id": "trap2d-electrons-n90-unpol-w0p1",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 0.1 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1357,6 +1421,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r65",
       "benchmark_id": "trap2d-electrons-n90-unpol-w0p28",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1378,6 +1443,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r66",
       "benchmark_id": "trap2d-electrons-n90-unpol-w0p28",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1399,6 +1465,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r67",
       "benchmark_id": "trap2d-electrons-n90-unpol-w0p5",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1420,6 +1487,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r68",
       "benchmark_id": "trap2d-electrons-n90-unpol-w0p5",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1441,6 +1509,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r69",
       "benchmark_id": "trap2d-electrons-n90-unpol-w1p0",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1462,6 +1531,7 @@
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     },
     {
+      "id": "r70",
       "benchmark_id": "trap2d-electrons-n90-unpol-w1p0",
       "system_description": "2D quantum dot: 90 electrons (45 up, 45 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "Restricted Boltzmann machine",
@@ -1482,5 +1552,6 @@
       "parameter_count": null,
       "notes": "Closed-shell dot with N_up = N_down = 45 (the paper assumes an even N and zero total spin, filled shells). Hamiltonian Eq. (1), Hartree units; 'the numbers in parenthesis are the statistical uncertainties in the last digit' (caption). The Slater-Jastrow and Ref. (plain Slater determinant) columns are not neural; DMC and semi-analytical columns are quoted."
     }
-  ]
+  ],
+  "data": []
 }

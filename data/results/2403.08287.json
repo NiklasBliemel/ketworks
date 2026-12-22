@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2403.08287v2",
     "title": "Performance assessment of the effective core potentials under the Fermionic neural network: first and second row elements",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-li-isolated-atom-s1",
       "system_description": "Li atom, all electrons, clamped point nucleus, 2 up and 1 down electrons",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "N_up = 2, N_down = 1: not printed, but the 2S ground term of Li lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-7.47786(2)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "N_up = 2, N_down = 2: not printed, but the 1S ground term of Be lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-14.66733(1)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "FermiNet",
@@ -76,6 +79,7 @@
       "notes": "N_up = 3, N_down = 2: not printed, but the 2P ground term of B lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-24.65378(2)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-c-isolated-atom-s2",
       "system_description": "C atom, all electrons, clamped point nucleus, 4 up and 2 down electrons",
       "method": "FermiNet",
@@ -97,6 +101,7 @@
       "notes": "N_up = 4, N_down = 2 (M_S = S of the 3P ground term of C): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule); the paper's modified FermiNet is not described as changing it. A calculation in a lower M_S sector has the same exact energy but is another instance. Printed as '-37.84473(2)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-n-isolated-atom-s3",
       "system_description": "N atom, all electrons, clamped point nucleus, 5 up and 2 down electrons",
       "method": "FermiNet",
@@ -118,6 +123,7 @@
       "notes": "N_up = 5, N_down = 2 (M_S = S of the 4S ground term of N): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule); the paper's modified FermiNet is not described as changing it. A calculation in a lower M_S sector has the same exact energy but is another instance. Printed as '-54.58891(3)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-o-isolated-atom-s2",
       "system_description": "O atom, all electrons, clamped point nucleus, 5 up and 3 down electrons",
       "method": "FermiNet",
@@ -139,6 +145,7 @@
       "notes": "N_up = 5, N_down = 3 (M_S = S of the 3P ground term of O): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule); the paper's modified FermiNet is not described as changing it. A calculation in a lower M_S sector has the same exact energy but is another instance. Printed as '-75.06683(5)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-f-isolated-atom-s1",
       "system_description": "F atom, all electrons, clamped point nucleus, 5 up and 4 down electrons",
       "method": "FermiNet",
@@ -160,6 +167,7 @@
       "notes": "N_up = 5, N_down = 4: not printed, but the 2P ground term of F lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-99.73333(5)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-ne-isolated-atom-s0",
       "system_description": "Ne atom, all electrons, clamped point nucleus, 5 up and 5 down electrons",
       "method": "FermiNet",
@@ -181,6 +189,7 @@
       "notes": "N_up = 5, N_down = 5: not printed, but the 1S ground term of Ne lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-128.93736(6)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-na-isolated-atom-s1",
       "system_description": "Na atom, all electrons, clamped point nucleus, 6 up and 5 down electrons",
       "method": "FermiNet",
@@ -202,6 +211,7 @@
       "notes": "N_up = 6, N_down = 5: not printed, but the 2S ground term of Na lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-162.25430(9)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-mg-isolated-atom-s0",
       "system_description": "Mg atom, all electrons, clamped point nucleus, 6 up and 6 down electrons",
       "method": "FermiNet",
@@ -223,6 +233,7 @@
       "notes": "N_up = 6, N_down = 6: not printed, but the 1S ground term of Mg lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-200.05255(10)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-al-isolated-atom-s1",
       "system_description": "Al atom, all electrons, clamped point nucleus, 7 up and 6 down electrons",
       "method": "FermiNet",
@@ -244,6 +255,7 @@
       "notes": "N_up = 7, N_down = 6: not printed, but the 2P ground term of Al lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-242.34466(12)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-si-isolated-atom-s2",
       "system_description": "Si atom, all electrons, clamped point nucleus, 8 up and 6 down electrons",
       "method": "FermiNet",
@@ -265,6 +277,7 @@
       "notes": "N_up = 8, N_down = 6 (M_S = S of the 3P ground term of Si): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule); the paper's modified FermiNet is not described as changing it. A calculation in a lower M_S sector has the same exact energy but is another instance. Printed as '-289.35676(17)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-p-isolated-atom-s3",
       "system_description": "P atom, all electrons, clamped point nucleus, 9 up and 6 down electrons",
       "method": "FermiNet",
@@ -286,6 +299,7 @@
       "notes": "N_up = 9, N_down = 6 (M_S = S of the 4S ground term of P): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule); the paper's modified FermiNet is not described as changing it. A calculation in a lower M_S sector has the same exact energy but is another instance. Printed as '-341.25716(16)\\{20\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-s-isolated-atom-s2",
       "system_description": "S atom, all electrons, clamped point nucleus, 9 up and 7 down electrons",
       "method": "FermiNet",
@@ -307,6 +321,7 @@
       "notes": "N_up = 9, N_down = 7 (M_S = S of the 3P ground term of S): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule); the paper's modified FermiNet is not described as changing it. A calculation in a lower M_S sector has the same exact energy but is another instance. Printed as '-398.10740(17)\\{20\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-cl-isolated-atom-s1",
       "system_description": "Cl atom, all electrons, clamped point nucleus, 9 up and 8 down electrons",
       "method": "FermiNet",
@@ -328,6 +343,7 @@
       "notes": "N_up = 9, N_down = 8: not printed, but the 2P ground term of Cl lies only in this sector (up to the mirror N_up <-> N_down). Printed as '-460.14513(22)\\{20\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     },
     {
+      "id": "r16",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH₄ at the G3 geometry, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "FermiNet",
@@ -348,5 +364,6 @@
       "parameter_count": null,
       "notes": "Geometry: 'The molecular structure of CH4 is from Ref. [ferminet]' (Table I caption), i.e. Pfau et al., Table VIII. Printed as '-40.51410(4)\\{10\\}': the number in curly braces is the number of training iterations in units of 10^4 (caption), not part of the energy."
     }
-  ]
+  ],
+  "data": []
 }

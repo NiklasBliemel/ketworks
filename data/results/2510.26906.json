@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2510.26906v1",
     "title": "Enhancing Neural Network Backflow",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice (Lx = 16, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Neural-network backflow (MLP)",
@@ -33,6 +34,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice (Lx = 16, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Neural-network backflow (MLP)",
@@ -54,6 +56,7 @@
       "notes": "The paper's lowest 4 × 16 energy (quoted elsewhere as -0.766073(6)) appears only in a figure and is not entered. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice (Lx = 16, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Neural-network backflow (MLP)",
@@ -75,6 +78,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice (Lx = 16, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Neural-network backflow (MLP)",
@@ -96,6 +100,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-rectangular-8x4-pbc-u8-n28-sz0",
       "system_description": "8x4 rectangular lattice (Lx = 8, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 28 electrons (14 up, 14 down), 1/8 hole doping",
       "method": "Neural-network backflow (MLP)",
@@ -117,6 +122,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice (Lx = 16, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Neural-network backflow (MLP)",
@@ -138,5 +144,6 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

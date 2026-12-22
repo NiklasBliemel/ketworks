@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2103.12570v2",
     "title": "Simulations of state-of-the-art fermionic neural network wave functions with diffusion Monte Carlo",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "FermiNet*",
@@ -34,6 +35,7 @@
       "notes": "N_up = 2, N_down = 2: not printed, but the 1S ground term of Be lies only in this sector (up to the mirror N_up <-> N_down). FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "FermiNet*",
@@ -55,6 +57,7 @@
       "notes": "N_up = 3, N_down = 2: not printed, but the 2P ground term of B lies only in this sector (up to the mirror N_up <-> N_down). FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-c-isolated-atom-q1-s1",
       "system_description": "C+ cation, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "FermiNet*",
@@ -76,6 +79,7 @@
       "notes": "N_up = 3, N_down = 2: not printed, but the 2P ground term of C+ lies only in this sector (up to the mirror N_up <-> N_down). FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-c-isolated-atom-s2",
       "system_description": "C atom, all electrons, clamped point nucleus, 4 up and 2 down electrons",
       "method": "FermiNet*",
@@ -97,6 +101,7 @@
       "notes": "N_up = 4, N_down = 2 (M_S = S of the 3P ground term of C): not printed; inferred as the high-spin sector of the ground state. A calculation in a lower M_S sector has the same exact energy but is another instance. FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-n-isolated-atom-s3",
       "system_description": "N atom, all electrons, clamped point nucleus, 5 up and 2 down electrons",
       "method": "FermiNet*",
@@ -118,6 +123,7 @@
       "notes": "N_up = 5, N_down = 2 (M_S = S of the 4S ground term of N): not printed; inferred as the high-spin sector of the ground state. A calculation in a lower M_S sector has the same exact energy but is another instance. FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-o-isolated-atom-s2",
       "system_description": "O atom, all electrons, clamped point nucleus, 5 up and 3 down electrons",
       "method": "FermiNet*",
@@ -139,6 +145,7 @@
       "notes": "N_up = 5, N_down = 3 (M_S = S of the 3P ground term of O): not printed; inferred as the high-spin sector of the ground state. A calculation in a lower M_S sector has the same exact energy but is another instance. FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-f-isolated-atom-s1",
       "system_description": "F atom, all electrons, clamped point nucleus, 5 up and 4 down electrons",
       "method": "FermiNet*",
@@ -160,6 +167,7 @@
       "notes": "N_up = 5, N_down = 4: not printed, but the 2P ground term of F lies only in this sector (up to the mirror N_up <-> N_down). FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-ne-isolated-atom-s0",
       "system_description": "Ne atom, all electrons, clamped point nucleus, 5 up and 5 down electrons",
       "method": "FermiNet*",
@@ -181,6 +189,7 @@
       "notes": "N_up = 5, N_down = 5: not printed, but the 1S ground term of Ne lies only in this sector (up to the mirror N_up <-> N_down). FermiNet* reimplements FermiNet, which assigns the spin polarization of the ground state of the isolated atom; the sector is not stated. The 'Fermi Net* + DMC' column is a projector energy and is not recorded."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "FermiNet*",
@@ -201,5 +210,6 @@
       "parameter_count": null,
       "notes": "N_up = 2, N_down = 2: not printed, but the 1S ground term of Be lies only in this sector (up to the mirror N_up <-> N_down). The same Be calculation extended to twice the training iterations of the table."
     }
-  ]
+  ],
+  "data": []
 }

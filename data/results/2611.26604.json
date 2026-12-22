@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2611.26604v1",
     "title": "Scalable Simulation of Strongly Correlated Fermions with Neural Gaussian Tensor Networks",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "Hubbard model on the periodic 16 x 4 square lattice, U/t = 8, t' = 0, 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -33,6 +34,7 @@
       "notes": "H = -t sum_<ij>,s (c+c + h.c.) + U sum n_up n_down, t = 1, U = 8, each bond once, periodic 16 x 4 lattice (Eq. eq:hubbard); (N_up, N_down) = (28, 28), 1/8 hole doping (Table tab:recipe). A residual CNN maps the occupation configuration to the local matrices of a Gaussian fermionic PEPS with N_v virtual modes, contracted exactly (hybrid). Fixed-parameter measurement with FP32 CNN products and FP32 contraction; configurations exceeding the delay capacity get zero amplitude in both sampling and evaluation, so the estimate is the variational energy of that state, and none exceeded it in the reported runs (App. \"Training and measurement\"). The error is the largest block-jackknife standard error over blocks of 1, 2, 4 and 8 batches. The variance is the printed local-energy variance per site. The training-window means of Table tab:energy-source and the joint zero-variance extrapolation are not entered. Rows of other methods in the same table are quoted."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "Hubbard model on the periodic 16 x 4 square lattice, U/t = 8, t' = 0, 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -54,6 +56,7 @@
       "notes": "H = -t sum_<ij>,s (c+c + h.c.) + U sum n_up n_down, t = 1, U = 8, each bond once, periodic 16 x 4 lattice (Eq. eq:hubbard); (N_up, N_down) = (28, 28), 1/8 hole doping (Table tab:recipe). A residual CNN maps the occupation configuration to the local matrices of a Gaussian fermionic PEPS with N_v virtual modes, contracted exactly (hybrid). Fixed-parameter measurement with FP32 CNN products and FP32 contraction; configurations exceeding the delay capacity get zero amplitude in both sampling and evaluation, so the estimate is the variational energy of that state, and none exceeded it in the reported runs (App. \"Training and measurement\"). The error is the largest block-jackknife standard error over blocks of 1, 2, 4 and 8 batches. The variance is the printed local-energy variance per site. The training-window means of Table tab:energy-source and the joint zero-variance extrapolation are not entered. Rows of other methods in the same table are quoted."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "Hubbard model on the periodic 16 x 16 square lattice, U/t = 8, t' = 0, 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -75,6 +78,7 @@
       "notes": "H = -t sum_<ij>,s (c+c + h.c.) + U sum n_up n_down, t = 1, U = 8, each bond once, periodic 16 x 16 lattice (Eq. eq:hubbard); (N_up, N_down) = (112, 112), 1/8 hole doping (Table tab:recipe). A residual CNN maps the occupation configuration to the local matrices of a Gaussian fermionic PEPS with N_v virtual modes, contracted exactly (hybrid). Fixed-parameter measurement with FP32 CNN products and FP32 contraction; configurations exceeding the delay capacity get zero amplitude in both sampling and evaluation, so the estimate is the variational energy of that state, and none exceeded it in the reported runs (App. \"Training and measurement\"). The error is the largest block-jackknife standard error over blocks of 1, 2, 4 and 8 batches. The variance is the printed local-energy variance per site. The training-window means of Table tab:energy-source and the joint zero-variance extrapolation are not entered. Rows of other methods in the same table are quoted."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "Hubbard model on the periodic 16 x 16 square lattice, U/t = 8, t' = 0, 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -96,6 +100,7 @@
       "notes": "H = -t sum_<ij>,s (c+c + h.c.) + U sum n_up n_down, t = 1, U = 8, each bond once, periodic 16 x 16 lattice (Eq. eq:hubbard); (N_up, N_down) = (112, 112), 1/8 hole doping (Table tab:recipe). A residual CNN maps the occupation configuration to the local matrices of a Gaussian fermionic PEPS with N_v virtual modes, contracted exactly (hybrid). Fixed-parameter measurement with FP32 CNN products and FP32 contraction; configurations exceeding the delay capacity get zero amplitude in both sampling and evaluation, so the estimate is the variational energy of that state, and none exceeded it in the reported runs (App. \"Training and measurement\"). The error is the largest block-jackknife standard error over blocks of 1, 2, 4 and 8 batches. The variance is the printed local-energy variance per site. The training-window means of Table tab:energy-source and the joint zero-variance extrapolation are not entered. Rows of other methods in the same table are quoted."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "Hubbard model on the periodic 32 x 32 square lattice, U/t = 8, t' = 0, 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -117,6 +122,7 @@
       "notes": "H = -t sum_<ij>,s (c+c + h.c.) + U sum n_up n_down, t = 1, U = 8, each bond once, periodic 32 x 32 lattice (Eq. eq:hubbard); (N_up, N_down) = (448, 448), 1/8 hole doping (Table tab:recipe). A residual CNN maps the occupation configuration to the local matrices of a Gaussian fermionic PEPS with N_v virtual modes, contracted exactly (hybrid). Fixed-parameter measurement with FP32 CNN products and FP32 contraction; configurations exceeding the delay capacity get zero amplitude in both sampling and evaluation, so the estimate is the variational energy of that state, and none exceeded it in the reported runs (App. \"Training and measurement\"). The error is the largest block-jackknife standard error over blocks of 1, 2, 4 and 8 batches. The variance is the printed local-energy variance per site. The TF32 sampling estimators of Table tab:fixed-reweight-pending describe the same state and are not entered separately. Rows of other methods in the same table are quoted."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "Hubbard model on the periodic 32 x 32 square lattice, U/t = 8, t' = 0, 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -138,6 +144,7 @@
       "notes": "H = -t sum_<ij>,s (c+c + h.c.) + U sum n_up n_down, t = 1, U = 8, each bond once, periodic 32 x 32 lattice (Eq. eq:hubbard); (N_up, N_down) = (448, 448), 1/8 hole doping (Table tab:recipe). A residual CNN maps the occupation configuration to the local matrices of a Gaussian fermionic PEPS with N_v virtual modes, contracted exactly (hybrid). Fixed-parameter measurement with FP32 CNN products and FP32 contraction; configurations exceeding the delay capacity get zero amplitude in both sampling and evaluation, so the estimate is the variational energy of that state, and none exceeded it in the reported runs (App. \"Training and measurement\"). The error is the largest block-jackknife standard error over blocks of 1, 2, 4 and 8 batches. The variance is the printed local-energy variance per site. The TF32 sampling estimators of Table tab:fixed-reweight-pending describe the same state and are not entered separately. Rows of other methods in the same table are quoted."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "Hubbard model on the periodic 32 x 32 square lattice, U/t = 8, t' = 0, 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -159,6 +166,7 @@
       "notes": "H = -t sum_<ij>,s (c+c + h.c.) + U sum n_up n_down, t = 1, U = 8, each bond once, periodic 32 x 32 lattice (Eq. eq:hubbard); (N_up, N_down) = (448, 448), 1/8 hole doping (Table tab:recipe). A residual CNN maps the occupation configuration to the local matrices of a Gaussian fermionic PEPS with N_v virtual modes, contracted exactly (hybrid). Fixed-parameter measurement with FP32 CNN products and FP32 contraction; configurations exceeding the delay capacity get zero amplitude in both sampling and evaluation, so the estimate is the variational energy of that state, and none exceeded it in the reported runs (App. \"Training and measurement\"). The error is the largest block-jackknife standard error over blocks of 1, 2, 4 and 8 batches. The variance is the printed local-energy variance per site. The TF32 sampling estimators of Table tab:fixed-reweight-pending describe the same state and are not entered separately. Rows of other methods in the same table are quoted."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "Hubbard model on the periodic 32 x 32 square lattice, U/t = 8, t' = 0, 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -182,5 +190,6 @@
   ],
   "issues": [
     "Not entered: the training-window means of Table tab:energy-source (marked with asterisks), the NN-GPEPS zero-variance extrapolations -0.7622(7) and -0.7673(5), and the TF32 sampling estimators of Table tab:fixed-reweight-pending."
-  ]
+  ],
+  "data": []
 }

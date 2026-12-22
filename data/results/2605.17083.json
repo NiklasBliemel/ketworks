@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2605.17083v1",
     "title": "Basis-free neural-network geminal and Jastrow factors for variational Monte Carlo",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-h4-rectangle-2p188-2p4-bohr-s0",
       "system_description": "H₄, rectangle, 2.188 × 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -34,6 +35,7 @@
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 2.188 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-h4-rectangle-2p188-2p4-bohr-s0",
       "system_description": "H₄, rectangle, 2.188 × 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -55,6 +57,7 @@
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 2.188 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-h4-square-a-2p4-bohr-s0",
       "system_description": "H₄, square, a = 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -76,6 +79,7 @@
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 2.4 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-h4-square-a-2p4-bohr-s0",
       "system_description": "H₄, square, a = 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -97,6 +101,7 @@
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 2.4 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-h4-rectangle-2p646-2p4-bohr-s0",
       "system_description": "H₄, rectangle, 2.646 × 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -118,6 +123,7 @@
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 2.646 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-h4-rectangle-2p646-2p4-bohr-s0",
       "system_description": "H₄, rectangle, 2.646 × 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -139,6 +145,7 @@
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 2.646 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-h4-rectangle-3p0-2p4-bohr-s0",
       "system_description": "H₄, rectangle, 3.0 × 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -160,6 +167,7 @@
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 3.0 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-h4-rectangle-3p0-2p4-bohr-s0",
       "system_description": "H₄, rectangle, 3.0 × 2.4 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "Neural-network geminal wavefunction (NNWF)",
@@ -180,5 +188,6 @@
       "parameter_count": null,
       "notes": "Rectangular H4 with r_y = 2.4 bohr and r_x = 3.0 bohr (Sec. on H4: the two H2 pairs are separated by r_y, r_x is the distance in the x direction); the coordinates are the corners of the rectangle. N_up = N_down = 2: an antisymmetrized geminal power of singlet pairs. The JAGP columns are conventional (non-neural) wavefunctions."
     }
-  ]
+  ],
+  "data": []
 }

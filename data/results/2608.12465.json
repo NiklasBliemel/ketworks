@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2608.12465v1",
     "title": "Superconductivity in the $t$-$t'$ Hubbard Model from Symmetry-Preserving Neural-Network Quantum States",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-square-12x12-pbc-u8-tp-0p2-n126-sz0",
       "system_description": "12x12 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 126 electrons (63 up, 63 down), 1/8 hole doping",
       "method": "Symmetry-preserving backflow-Pfaffian state (SBP)",
@@ -33,6 +34,7 @@
       "notes": "Variance per site from the same Table I, column Variance, printed with an uncertainty of 1 in the last digit (e.g. 0.035(1)); only the value is recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Symmetry-preserving backflow-Pfaffian state (SBP)",
@@ -54,6 +56,7 @@
       "notes": "Variance per site from the same Table I, column Variance, printed with an uncertainty of 1 in the last digit (e.g. 0.035(1)); only the value is recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-20x20-pbc-u8-tp-0p2-n350-sz0",
       "system_description": "20x20 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 350 electrons (175 up, 175 down), 1/8 hole doping",
       "method": "Symmetry-preserving backflow-Pfaffian state (SBP)",
@@ -75,6 +78,7 @@
       "notes": "Variance per site from the same Table I, column Variance, printed with an uncertainty of 1 in the last digit (e.g. 0.035(1)); only the value is recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-24x24-pbc-u8-tp-0p2-n504-sz0",
       "system_description": "24x24 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 504 electrons (252 up, 252 down), 1/8 hole doping",
       "method": "Symmetry-preserving backflow-Pfaffian state (SBP)",
@@ -96,5 +100,6 @@
       "notes": "Variance per site from the same Table I, column Variance, printed with an uncertainty of 1 in the last digit (e.g. 0.035(1)); only the value is recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2612.20421v1",
     "title": "Beyond Bond Dimension: Neural Backflow String-Bond States for Chiral Topological Order",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "6 x 6 square lattice, periodic in both directions; spin-1/2 J1-J2 Heisenberg model, J2/J1 = 0.5; S^z_tot = 0",
       "method": "CNN-SBS (neural backflow string-bond state)",
@@ -35,5 +36,6 @@
   ],
   "issues": [
     "Not entered: the 12 x 6 cylinder and square-torus energies of the chiral J1-J2-J_chi model, and the 4 x 4 open-square and 6 x 5 torus exchange states (Ketboard has no chiral-spin instances; the cylinder states also impose a Marshall sign), and the CNN-MPS and pure-CNN rows of Table tab:square6-benchmark, which are quoted from Fan et al."
-  ]
+  ],
+  "data": []
 }

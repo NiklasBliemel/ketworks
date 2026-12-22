@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2603.14515v2",
     "title": "Excited Pfaffians: Generalized Neural Wave Functions Across Structure and State",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-li-isolated-atom-s1",
       "system_description": "Li atom, all electrons, clamped point nucleus, 2 up and 1 down electrons",
       "method": "Excited Pfaffian",
@@ -34,6 +35,7 @@
       "notes": "Sector not printed; the ground term (S = 0 or 1/2) has a single sector with N_up >= N_down. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "Excited Pfaffian",
@@ -55,6 +57,7 @@
       "notes": "Sector not printed; the ground term (S = 0 or 1/2) has a single sector with N_up >= N_down. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "Excited Pfaffian",
@@ -76,6 +79,7 @@
       "notes": "Sector not printed; the ground term (S = 0 or 1/2) has a single sector with N_up >= N_down. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-c-isolated-atom-s0",
       "system_description": "C atom, all electrons, clamped point nucleus, 3 up and 3 down electrons",
       "method": "Excited Pfaffian",
@@ -97,6 +101,7 @@
       "notes": "N_up = N_down = 3 (M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term, P6): not printed, but the five states at Delta E = 0.0464-0.0468 Ha are the 1D singlets (NIST 0.046306 Ha), which exist only at M_S = 0. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-n-isolated-atom-s1",
       "system_description": "N atom, all electrons, clamped point nucleus, 4 up and 3 down electrons",
       "method": "Excited Pfaffian",
@@ -118,6 +123,7 @@
       "notes": "N_up = 4, N_down = 3 (M_S = 1/2, a lower sector than the maximal M_S = 3/2 of the 4S ground term, P6): not printed, but the states at Delta E = 0.088 and 0.132 Ha are the 2D and 2P doublets (NIST 0.087609, 0.131401 Ha), which exist only at M_S = 1/2. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-o-isolated-atom-s0",
       "system_description": "O atom, all electrons, clamped point nucleus, 4 up and 4 down electrons",
       "method": "Excited Pfaffian",
@@ -139,6 +145,7 @@
       "notes": "N_up = N_down = 4 (M_S = 0, a lower sector than the maximal M_S = 1 of the 3P ground term, P6): not printed, but the five states at Delta E = 0.072 Ha are the 1D singlets (NIST 0.071944 Ha), which exist only at M_S = 0. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-f-isolated-atom-s1",
       "system_description": "F atom, all electrons, clamped point nucleus, 5 up and 4 down electrons",
       "method": "Excited Pfaffian",
@@ -160,6 +167,7 @@
       "notes": "Sector not printed; the ground term (S = 0 or 1/2) has a single sector with N_up >= N_down. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-ne-isolated-atom-s0",
       "system_description": "Ne atom, all electrons, clamped point nucleus, 5 up and 5 down electrons",
       "method": "Excited Pfaffian",
@@ -181,6 +189,7 @@
       "notes": "Sector not printed; the ground term (S = 0 or 1/2) has a single sector with N_up >= N_down. 'We train an Excited Pfaffian on all second-row atoms (Li--Ne) targeting 10 states' (Experiments), snap spin penalty disabled for atoms (Appendix). The error bar's meaning is not stated."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "Excited Pfaffian",
@@ -201,5 +210,6 @@
       "parameter_count": null,
       "notes": "N_up = N_down = 2, the only sector of the 1S ground term; the 33 states include the 1P and 1D singlets, which exist only at M_S = 0. 'computing all 32 excited states up to the ionization potential' (Experiments). The error bar's meaning is not stated."
     }
-  ]
+  ],
+  "data": []
 }

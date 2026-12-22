@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2604.21978v1",
     "title": "Beyond Variational Bias: Resolving Intertwined Orders in the Hubbard Model",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Slater determinant with neural backflow (Det)",
@@ -33,6 +34,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Slater determinant with neural backflow (Det)",
@@ -54,6 +56,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Slater determinant with neural backflow (Det)",
@@ -75,6 +78,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "particle-hole transformed determinant with neural backflow (Det-PH)",
@@ -96,6 +100,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "particle-hole transformed determinant with neural backflow (Det-PH)",
@@ -117,6 +122,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "particle-hole transformed determinant with neural backflow (Det-PH)",
@@ -138,6 +144,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "neural Pfaffian",
@@ -159,6 +166,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "neural Pfaffian",
@@ -180,6 +188,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-tp-0p2-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "neural Pfaffian",
@@ -201,6 +210,7 @@
       "notes": "Variance per site from the same Table I, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-square-8x8-pbc-u-8-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; attractive U/t = -8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Slater determinant with neural backflow (Det)",
@@ -222,6 +232,7 @@
       "notes": "Variance per site from the same table, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r11",
       "benchmark_id": "hubbard-square-8x8-pbc-u-8-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; attractive U/t = -8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Slater determinant with neural backflow (Det)",
@@ -243,6 +254,7 @@
       "notes": "Variance per site from the same table, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r12",
       "benchmark_id": "hubbard-square-8x8-pbc-u-8-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; attractive U/t = -8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "particle-hole transformed determinant with neural backflow (Det-PH)",
@@ -264,6 +276,7 @@
       "notes": "Variance per site from the same table, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r13",
       "benchmark_id": "hubbard-square-8x8-pbc-u-8-n56-sz0",
       "system_description": "8x8 square lattice, periodic in both directions; attractive U/t = -8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "neural Pfaffian",
@@ -285,5 +298,6 @@
       "notes": "Variance per site from the same table, column Variance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

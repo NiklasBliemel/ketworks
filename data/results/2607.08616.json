@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2607.08616v2",
     "title": "Accurate Self-Attention Wavefunctions at Large Scale",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg2d-rhombus-n91-pol-rs30",
       "system_description": "2D homogeneous electron gas, N = 91 (91 up, 0 down), r_s = 30, 60-degree rhombic (triangular-lattice) cell, Gamma point",
       "method": "Psiformer-type self-attention",
@@ -33,6 +34,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald following CASINO manual (Madelung presumably included; not stated separately). Boundary: periodic, Gamma point (explicit; DMC references also at Gamma, no TABC)."
     },
     {
+      "id": "r2",
       "benchmark_id": "heg2d-rhombus-n91-pol-rs40",
       "system_description": "2D homogeneous electron gas, N = 91 (91 up, 0 down), r_s = 40, 60-degree rhombic (triangular-lattice) cell, Gamma point",
       "method": "Psiformer-type self-attention",
@@ -54,6 +56,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald following CASINO manual (Madelung presumably included; not stated separately). Boundary: periodic, Gamma point (explicit; DMC references also at Gamma, no TABC)."
     },
     {
+      "id": "r3",
       "benchmark_id": "heg2d-rhombus-n169-pol-rs30",
       "system_description": "2D homogeneous electron gas, N = 169 (169 up, 0 down), r_s = 30, 60-degree rhombic (triangular-lattice) cell, Gamma point",
       "method": "Psiformer-type self-attention",
@@ -75,5 +78,6 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald following CASINO manual (Madelung presumably included; not stated separately). Boundary: periodic, Gamma point (explicit; DMC references also at Gamma, no TABC)."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

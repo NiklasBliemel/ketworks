@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2202.04622v3",
     "title": "Wave function Ansatz (but Periodic) Networks and the Homogeneous Electron Gas",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg3d-sc-n7-pol-rs1",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -34,6 +35,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r2",
       "benchmark_id": "heg3d-sc-n7-pol-rs1",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -56,6 +58,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r3",
       "benchmark_id": "heg3d-sc-n7-pol-rs2",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -78,6 +81,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r4",
       "benchmark_id": "heg3d-sc-n7-pol-rs2",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -100,6 +104,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r5",
       "benchmark_id": "heg3d-sc-n7-pol-rs5",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -122,6 +127,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r6",
       "benchmark_id": "heg3d-sc-n7-pol-rs5",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -144,6 +150,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r7",
       "benchmark_id": "heg3d-sc-n7-pol-rs10",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -166,6 +173,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r8",
       "benchmark_id": "heg3d-sc-n7-pol-rs10",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -188,6 +196,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r9",
       "benchmark_id": "heg3d-sc-n7-pol-rs20",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -210,6 +219,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r10",
       "benchmark_id": "heg3d-sc-n7-pol-rs20",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -232,6 +242,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r11",
       "benchmark_id": "heg3d-sc-n7-pol-rs50",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -254,6 +265,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r12",
       "benchmark_id": "heg3d-sc-n7-pol-rs50",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -276,6 +288,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r13",
       "benchmark_id": "heg3d-sc-n7-pol-rs100",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -298,6 +311,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r14",
       "benchmark_id": "heg3d-sc-n7-pol-rs100",
       "system_description": "3D homogeneous electron gas, N = 7 (7 up, 0 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -320,6 +334,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r15",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -342,6 +357,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r16",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -364,6 +380,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r17",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -386,6 +403,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r18",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -408,6 +426,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r19",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -430,6 +449,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r20",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -452,6 +472,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r21",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -474,6 +495,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r22",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -496,6 +518,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r23",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -518,6 +541,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r24",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -540,6 +564,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r25",
       "benchmark_id": "heg3d-sc-n14-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -562,6 +587,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r26",
       "benchmark_id": "heg3d-sc-n14-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -584,6 +610,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r27",
       "benchmark_id": "heg3d-sc-n14-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -606,6 +633,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r28",
       "benchmark_id": "heg3d-sc-n14-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -628,6 +656,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r29",
       "benchmark_id": "heg3d-sc-n19-pol-rs1",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -650,6 +679,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r30",
       "benchmark_id": "heg3d-sc-n19-pol-rs1",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -672,6 +702,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r31",
       "benchmark_id": "heg3d-sc-n19-pol-rs2",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -694,6 +725,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r32",
       "benchmark_id": "heg3d-sc-n19-pol-rs2",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -716,6 +748,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r33",
       "benchmark_id": "heg3d-sc-n19-pol-rs5",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -738,6 +771,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r34",
       "benchmark_id": "heg3d-sc-n19-pol-rs5",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -760,6 +794,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r35",
       "benchmark_id": "heg3d-sc-n19-pol-rs10",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -782,6 +817,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r36",
       "benchmark_id": "heg3d-sc-n19-pol-rs10",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -804,6 +840,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r37",
       "benchmark_id": "heg3d-sc-n19-pol-rs20",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -826,6 +863,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r38",
       "benchmark_id": "heg3d-sc-n19-pol-rs20",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -848,6 +886,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r39",
       "benchmark_id": "heg3d-sc-n19-pol-rs50",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -870,6 +909,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r40",
       "benchmark_id": "heg3d-sc-n19-pol-rs50",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -892,6 +932,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r41",
       "benchmark_id": "heg3d-sc-n19-pol-rs100",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -914,6 +955,7 @@
       "convention_factor": "0.5"
     },
     {
+      "id": "r42",
       "benchmark_id": "heg3d-sc-n19-pol-rs100",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "WAP-net",
@@ -936,5 +978,6 @@
       "convention_factor": "0.5"
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

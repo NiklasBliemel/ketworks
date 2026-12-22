@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2304.01996v3",
     "title": "ANTN: Bridging Autoregressive Neural Networks and Tensor Networks for Quantum Many-Body Simulation",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Restricted Boltzmann machine (NetKet)",
@@ -34,6 +35,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r2",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Restricted Boltzmann machine (NetKet)",
@@ -56,6 +58,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Restricted Boltzmann machine (NetKet)",
@@ -78,6 +81,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Restricted Boltzmann machine (NetKet)",
@@ -100,6 +104,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Restricted Boltzmann machine (NetKet)",
@@ -122,6 +127,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Restricted Boltzmann machine (NetKet)",
@@ -144,6 +150,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "PixelCNN",
@@ -166,6 +173,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r8",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "PixelCNN",
@@ -188,6 +196,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r9",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "PixelCNN",
@@ -210,6 +219,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r10",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "PixelCNN",
@@ -232,6 +242,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r11",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "PixelCNN",
@@ -254,6 +265,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r12",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "PixelCNN",
@@ -276,6 +288,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r13",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -298,6 +311,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r14",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -320,6 +334,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r15",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -342,6 +357,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r16",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -364,6 +380,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r17",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -386,6 +403,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r18",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -408,6 +426,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r19",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -430,6 +449,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r20",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -452,6 +472,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r21",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -474,6 +495,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r22",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -496,6 +518,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r23",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -518,6 +541,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r24",
       "benchmark_id": "j1j2-square-8x8-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 8 × 8 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -540,6 +564,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r25",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "PixelCNN",
@@ -562,6 +587,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r26",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p3-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.3 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.3; no constant shift",
       "method": "PixelCNN",
@@ -584,6 +610,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r27",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.4 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "PixelCNN",
@@ -606,6 +633,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r28",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "PixelCNN",
@@ -628,6 +656,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r29",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.6 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "PixelCNN",
@@ -650,6 +679,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r30",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p7-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.7 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.7; no constant shift",
       "method": "PixelCNN",
@@ -672,6 +702,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r31",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "PixelCNN",
@@ -694,6 +725,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r32",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -716,6 +748,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r33",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p3-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.3 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.3; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -738,6 +771,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r34",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.4 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -760,6 +794,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r35",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -782,6 +817,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r36",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.6 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -804,6 +840,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r37",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p7-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.7 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.7; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -826,6 +863,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r38",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -848,6 +886,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r39",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -870,6 +909,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r40",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p3-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.3 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.3; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -892,6 +932,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r41",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.4 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -914,6 +955,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r42",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -936,6 +978,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r43",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.6 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -958,6 +1001,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r44",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p7-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.7 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.7; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -980,6 +1024,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r45",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1002,6 +1047,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r46",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "PixelCNN",
@@ -1024,6 +1070,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r47",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p3-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.3 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.3; no constant shift",
       "method": "PixelCNN",
@@ -1046,6 +1093,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r48",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.4 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "PixelCNN",
@@ -1068,6 +1116,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r49",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "PixelCNN",
@@ -1090,6 +1139,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r50",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.6 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "PixelCNN",
@@ -1112,6 +1162,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r51",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p7-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.7 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.7; no constant shift",
       "method": "PixelCNN",
@@ -1134,6 +1185,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r52",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "PixelCNN",
@@ -1156,6 +1208,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r53",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1178,6 +1231,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r54",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p3-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.3 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.3; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1200,6 +1254,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r55",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.4 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1222,6 +1277,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r56",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1244,6 +1300,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r57",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.6 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1266,6 +1323,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r58",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p7-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.7 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.7; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1288,6 +1346,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r59",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1310,6 +1369,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r60",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1332,6 +1392,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r61",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p3-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.3 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.3; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1354,6 +1415,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r62",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.4 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1376,6 +1438,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r63",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1398,6 +1461,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r64",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.6 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1420,6 +1484,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r65",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p7-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.7 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.7; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1442,6 +1507,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r66",
       "benchmark_id": "j1j2-square-12x12-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1464,6 +1530,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r67",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1486,6 +1553,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r68",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1508,6 +1576,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r69",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Autoregressive neural tensor network (ANTN)",
@@ -1530,6 +1599,7 @@
       "convention_factor": "0.25"
     },
     {
+      "id": "r70",
       "benchmark_id": "j1j2-square-10x10-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "PixelCNN",
@@ -1552,5 +1622,6 @@
       "convention_factor": "0.25"
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

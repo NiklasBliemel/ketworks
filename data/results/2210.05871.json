@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2210.05871v4",
     "title": "Autoregressive neural Slater-Jastrow ansatz for variational Monte Carlo simulation",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "tv-square-4x4-pbc-v0p01-n5",
       "system_description": "4 × 4 square lattice, periodic; spinless t-V model, N = 5 spinless fermions, V/t = 0.01",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -33,6 +34,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "tv-square-4x4-pbc-v0p1-n5",
       "system_description": "4 × 4 square lattice, periodic; spinless t-V model, N = 5 spinless fermions, V/t = 0.1",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -54,6 +56,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "tv-square-4x4-pbc-v1-n5",
       "system_description": "4 × 4 square lattice, periodic; spinless t-V model, N = 5 spinless fermions, V/t = 1",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -75,6 +78,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "tv-square-4x4-pbc-v10-n5",
       "system_description": "4 × 4 square lattice, periodic; spinless t-V model, N = 5 spinless fermions, V/t = 10",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -96,6 +100,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "tv-square-6x6-pbc-v0p01-n13",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 13 spinless fermions, V/t = 0.01",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -117,6 +122,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "tv-square-6x6-pbc-v0p1-n13",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 13 spinless fermions, V/t = 0.1",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -138,6 +144,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r7",
       "benchmark_id": "tv-square-6x6-pbc-v1-n13",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 13 spinless fermions, V/t = 1",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -159,6 +166,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r8",
       "benchmark_id": "tv-square-6x6-pbc-v10-n13",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 13 spinless fermions, V/t = 10",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -180,6 +188,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r9",
       "benchmark_id": "tv-square-8x8-pbc-v1-n32",
       "system_description": "8 × 8 square lattice, periodic; spinless t-V model, N = 32 spinless fermions (half filling), V/t = 1",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -201,6 +210,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. At half filling the energy lies above the Hartree-Fock energy of the same table, as the caption notes for V/t = 2 and 4; it is still a variational energy of the state. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r10",
       "benchmark_id": "tv-square-8x8-pbc-v2-n32",
       "system_description": "8 × 8 square lattice, periodic; spinless t-V model, N = 32 spinless fermions (half filling), V/t = 2",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -222,6 +232,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. At half filling the energy lies above the Hartree-Fock energy of the same table, as the caption notes for V/t = 2 and 4; it is still a variational energy of the state. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r11",
       "benchmark_id": "tv-square-8x8-pbc-v4-n32",
       "system_description": "8 × 8 square lattice, periodic; spinless t-V model, N = 32 spinless fermions (half filling), V/t = 4",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -243,6 +254,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. At half filling the energy lies above the Hartree-Fock energy of the same table, as the caption notes for V/t = 2 and 4; it is still a variational energy of the state. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r12",
       "benchmark_id": "tv-square-6x6-pbc-v1-n9",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 9 spinless fermions, V/t = 1",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -264,6 +276,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Best of five random seeds; the \"extrap.\" column is a variance extrapolation and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r13",
       "benchmark_id": "tv-square-6x6-pbc-v3-n9",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 9 spinless fermions, V/t = 3",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -285,6 +298,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Best of five random seeds; the \"extrap.\" column is a variance extrapolation and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r14",
       "benchmark_id": "tv-square-6x6-pbc-v6-n9",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 9 spinless fermions, V/t = 6",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -306,6 +320,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Best of five random seeds; the \"extrap.\" column is a variance extrapolation and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r15",
       "benchmark_id": "tv-square-6x6-pbc-v1-n12",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 12 spinless fermions, V/t = 1",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -327,6 +342,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Best of five random seeds; the \"extrap.\" column is a variance extrapolation and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r16",
       "benchmark_id": "tv-square-6x6-pbc-v3-n12",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 12 spinless fermions, V/t = 3",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -348,6 +364,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Best of five random seeds; the \"extrap.\" column is a variance extrapolation and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r17",
       "benchmark_id": "tv-square-6x6-pbc-v6-n12",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 12 spinless fermions, V/t = 6",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -369,6 +386,7 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Best of five random seeds; the \"extrap.\" column is a variance extrapolation and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r18",
       "benchmark_id": "tv-square-6x6-pbc-v6-n15",
       "system_description": "6 × 6 square lattice, periodic; spinless t-V model, N = 15 spinless fermions, V/t = 6",
       "method": "Autoregressive neural Slater–Jastrow (arSJVMC)",
@@ -390,5 +408,6 @@
       "notes": "Total energy, as printed. Hamiltonian H_tV = -t sum_<ij> (c†_i c_j + c†_j c_i) + V sum_<ij> n_i n_j on the L x L square lattice with periodic boundary conditions (Eq. tV_Hamiltonian), the same as the instance. Best of five random seeds; the \"extrap.\" column is a variance extrapolation and is not recorded. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

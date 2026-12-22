@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2404.07869v2",
     "title": "Accurate neural quantum states for interacting lattice bosons",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "bosehubbard-square-8x8-pbc-u8p5-n64",
       "system_description": "Bose-Hubbard model, Eq. (1), 8x8 square lattice, periodic, N = 64 bosons (unit filling), U/J = 8.5, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -34,6 +35,7 @@
       "notes": "Energy per site in units of J, as printed. Hamiltonian Eq. (1): -J sum over nearest-neighbour bonds (a_i^dag a_j + a_j^dag a_i) + (U/2) sum_i a_i^dag a_i^dag a_i a_i. Periodic boundaries and unit filling are stated for the 16x16 and 20x20 calculations (Sec. on the V-score) and inferred here from the comparison with Pei and Clark (10x10, periodic, unit filling) and from the authors' code (NetKet Fock space with N = L^2, periodic hypercube). No local Hilbert-space truncation (Conclusion). Table 1 runs used 32768 samples (Appendix C)."
     },
     {
+      "id": "r2",
       "benchmark_id": "bosehubbard-square-8x8-pbc-u17-n64",
       "system_description": "Bose-Hubbard model, Eq. (1), 8x8 square lattice, periodic, N = 64 bosons (unit filling), U/J = 17.0, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -55,6 +57,7 @@
       "notes": "Energy per site in units of J, as printed. Hamiltonian Eq. (1): -J sum over nearest-neighbour bonds (a_i^dag a_j + a_j^dag a_i) + (U/2) sum_i a_i^dag a_i^dag a_i a_i. Periodic boundaries and unit filling are stated for the 16x16 and 20x20 calculations (Sec. on the V-score) and inferred here from the comparison with Pei and Clark (10x10, periodic, unit filling) and from the authors' code (NetKet Fock space with N = L^2, periodic hypercube). No local Hilbert-space truncation (Conclusion). Table 1 runs used 32768 samples (Appendix C)."
     },
     {
+      "id": "r3",
       "benchmark_id": "bosehubbard-square-10x10-pbc-u16-n100",
       "system_description": "Bose-Hubbard model, Eq. (1), 10x10 square lattice, periodic, N = 100 bosons (unit filling), U/J = 16.0, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -76,6 +79,7 @@
       "notes": "Energy per site in units of J, as printed. Hamiltonian Eq. (1): -J sum over nearest-neighbour bonds (a_i^dag a_j + a_j^dag a_i) + (U/2) sum_i a_i^dag a_i^dag a_i a_i. Periodic boundaries and unit filling are stated for the 16x16 and 20x20 calculations (Sec. on the V-score) and inferred here from the comparison with Pei and Clark (10x10, periodic, unit filling) and from the authors' code (NetKet Fock space with N = L^2, periodic hypercube). No local Hilbert-space truncation (Conclusion). Table 1 runs used 32768 samples (Appendix C)."
     },
     {
+      "id": "r4",
       "benchmark_id": "bosehubbard-square-10x10-pbc-u20-n100",
       "system_description": "Bose-Hubbard model, Eq. (1), 10x10 square lattice, periodic, N = 100 bosons (unit filling), U/J = 20.0, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -97,6 +101,7 @@
       "notes": "Energy per site in units of J, as printed. Hamiltonian Eq. (1): -J sum over nearest-neighbour bonds (a_i^dag a_j + a_j^dag a_i) + (U/2) sum_i a_i^dag a_i^dag a_i a_i. Periodic boundaries and unit filling are stated for the 16x16 and 20x20 calculations (Sec. on the V-score) and inferred here from the comparison with Pei and Clark (10x10, periodic, unit filling) and from the authors' code (NetKet Fock space with N = L^2, periodic hypercube). No local Hilbert-space truncation (Conclusion). Table 1 runs used 32768 samples (Appendix C)."
     },
     {
+      "id": "r5",
       "benchmark_id": "bosehubbard-square-8x8-pbc-u16p8-n64",
       "system_description": "Bose-Hubbard model, Eq. (1), 8x8 square lattice, periodic, N = 64 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -118,6 +123,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 8192 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 5.6e-5 (Table 2)."
     },
     {
+      "id": "r6",
       "benchmark_id": "bosehubbard-square-12x12-pbc-u16p8-n144",
       "system_description": "Bose-Hubbard model, Eq. (1), 12x12 square lattice, periodic, N = 144 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -139,6 +145,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 8192 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 1.6e-4 (Table 2)."
     },
     {
+      "id": "r7",
       "benchmark_id": "bosehubbard-square-16x16-pbc-u16p8-n256",
       "system_description": "Bose-Hubbard model, Eq. (1), 16x16 square lattice, periodic, N = 256 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -160,6 +167,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 8192 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 3.7e-3 (Table 2)."
     },
     {
+      "id": "r8",
       "benchmark_id": "bosehubbard-square-16x16-pbc-u16p8-n256",
       "system_description": "Bose-Hubbard model, Eq. (1), 16x16 square lattice, periodic, N = 256 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -181,6 +189,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 8192 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 7.3e-4 (Table 2)."
     },
     {
+      "id": "r9",
       "benchmark_id": "bosehubbard-square-16x16-pbc-u16p8-n256",
       "system_description": "Bose-Hubbard model, Eq. (1), 16x16 square lattice, periodic, N = 256 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -202,6 +211,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 8192 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 3.0e-4 (Table 2)."
     },
     {
+      "id": "r10",
       "benchmark_id": "bosehubbard-square-20x20-pbc-u16p8-n400",
       "system_description": "Bose-Hubbard model, Eq. (1), 20x20 square lattice, periodic, N = 400 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -223,6 +233,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 8192 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 3.1e-3 (Table 2)."
     },
     {
+      "id": "r11",
       "benchmark_id": "bosehubbard-square-20x20-pbc-u16p8-n400",
       "system_description": "Bose-Hubbard model, Eq. (1), 20x20 square lattice, periodic, N = 400 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -244,6 +255,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 8192 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 6.8e-4 (Table 2)."
     },
     {
+      "id": "r12",
       "benchmark_id": "bosehubbard-square-20x20-pbc-u16p8-n400",
       "system_description": "Bose-Hubbard model, Eq. (1), 20x20 square lattice, periodic, N = 400 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -265,6 +277,7 @@
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 12288 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 3.1e-4 (Table 2)."
     },
     {
+      "id": "r13",
       "benchmark_id": "bosehubbard-square-20x20-pbc-u16p8-n400",
       "system_description": "Bose-Hubbard model, Eq. (1), 20x20 square lattice, periodic, N = 400 bosons (unit filling), U/J = 16.8, no truncation of the occupation per site",
       "method": "Neural backflow Jastrow (NBFJ)",
@@ -285,5 +298,6 @@
       "parameter_count": null,
       "notes": "Energy per site in units of J, as printed. Periodic lattice at unit filling (Sec. on the V-score and Fig. 2). No local Hilbert-space truncation. 12288 samples in the optimization (Table 2 caption). Depth D of the residual backflow network, 3x3 filters, 12 channels. The D = 0 row of Table 2 is a two-body Jastrow without a neural network and is not an entry. V-score 1.8e-4 (Table 2)."
     }
-  ]
+  ],
+  "data": []
 }

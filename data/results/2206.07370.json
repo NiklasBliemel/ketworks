@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2206.07370v1",
     "title": "Lattice Convolutional Networks for Learning Ground States of Quantum Many-Body Systems",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-triangular-6x6-pbc-sz0",
       "system_description": "6x6 triangular lattice, periodic along both primitive vectors; J = 1; S = sigma/2; total Sz = 0",
       "method": "Lattice convolutional network",
@@ -33,6 +34,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-square-6x6-pbc-sz0",
       "system_description": "Heisenberg, 6 × 6 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Lattice convolutional network",
@@ -54,6 +56,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Lattice convolutional network",
@@ -75,6 +78,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r4",
       "benchmark_id": "heisenberg-square-10x10-pbc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Lattice convolutional network",
@@ -96,6 +100,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Lattice convolutional network",
@@ -117,6 +122,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r6",
       "benchmark_id": "heisenberg-honeycomb-7x7-pbc-sz0",
       "system_description": "Heisenberg, 7 × 7 cells · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Lattice convolutional network",
@@ -138,6 +144,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-honeycomb-7x7-pbc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 7 × 7 cells · J₂/J₁ = 0.2 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Lattice convolutional network",
@@ -159,6 +166,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r8",
       "benchmark_id": "j1j2-triangular-6x6-pbc-j2-0p08-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.08 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.08; no constant shift",
       "method": "Lattice convolutional network",
@@ -180,6 +188,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r9",
       "benchmark_id": "j1j2-triangular-6x6-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Lattice convolutional network",
@@ -201,6 +210,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r10",
       "benchmark_id": "heisenberg-triangular-108-pbc-sz0",
       "system_description": "Heisenberg, 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Lattice convolutional network",
@@ -222,6 +232,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r11",
       "benchmark_id": "j1j2-triangular-108-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 108 sites · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Lattice convolutional network",
@@ -243,6 +254,7 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     },
     {
+      "id": "r12",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz0",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Lattice convolutional network",
@@ -264,5 +276,6 @@
       "notes": "Lattices and periodic boundaries are those of Kochkov et al. (arXiv:2110.06390, Appendix A.5.a), as stated in Sec. Experiments; spin-1/2 operators, J1 = 1. The magnetization sector is not stated."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

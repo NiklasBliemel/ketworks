@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2111.10420v2",
     "title": "Fermionic Wave Functions from Neural-Network Constrained Hidden States",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice (Lx = 16, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Hidden-fermion determinant state",
@@ -33,6 +34,7 @@
       "notes": "Cross-checked with varbench Hubbard/rectangular-4x16_64_P_28_8: total energy -48.192(3), i.e. -0.753 per site. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-rectangular-8x4-pbc-u8-n28-sz0",
       "system_description": "8x4 rectangular lattice (Lx = 8, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 28 electrons (14 up, 14 down), 1/8 hole doping",
       "method": "Hidden-fermion determinant state",
@@ -54,6 +56,7 @@
       "notes": "Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -75,6 +78,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -96,6 +100,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). The paper prints U = 3.6, a rounding of 10^(5/9) = 3.593813664 on its grid U = 10^(k/9) (0.1, 0.6, 1, 2.15, 3.6, 7.75, 10). Exact diagonalization at U = 3.593813664 reproduces the exact energies printed in Tables I-III (-17.698030017 for 4 + 4 electrons, -19.891637197 for 5 + 5), while U = 3.5981, the value in the Varbench file names, gives -17.696235050 and -19.888229194: the HFDS energy -19.890443(6) of Table III would lie below the ground state at U = 3.5981."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -117,6 +122,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). The paper prints U = 7.75, a rounding of 10^(8/9) = 7.742636827 on its grid U = 10^(k/9). Exact diagonalization at U = 7.742636827 reproduces the exact energy printed in Table I for 4 + 4 electrons (-16.509154834 against -16.5091548(2)); U = 7.74264, the value in the key and the Varbench file name, gives -16.509154215."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -138,6 +144,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-4x4-pbc-u2p1544-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(1/3) = 2.154434690 (printed as 2.15); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -159,6 +166,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). The paper prints U = 2.15, a rounding of 10^(1/3) = 2.154434690 on its grid U = 10^(k/9). Exact diagonalization at U = 2.154434690 reproduces the exact energy printed in Table II for 4 + 4 electrons (-18.405320883 against -18.4053208(8)), while U = 2.1544, the value in the Varbench file name, gives -18.405340776."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -180,6 +188,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). The paper prints U = 3.6, a rounding of 10^(5/9) = 3.593813664 on its grid U = 10^(k/9) (0.1, 0.6, 1, 2.15, 3.6, 7.75, 10). Exact diagonalization at U = 3.593813664 reproduces the exact energies printed in Tables I-III (-17.698030017 for 4 + 4 electrons, -19.891637197 for 5 + 5), while U = 3.5981, the value in the Varbench file names, gives -17.696235050 and -19.888229194: the HFDS energy -19.890443(6) of Table III would lie below the ground state at U = 3.5981."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -201,6 +210,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). The paper prints U = 7.75, a rounding of 10^(8/9) = 7.742636827 on its grid U = 10^(k/9). Exact diagonalization at U = 7.742636827 reproduces the exact energy printed in Table I for 4 + 4 electrons (-16.509154834 against -16.5091548(2)); U = 7.74264, the value in the key and the Varbench file name, gives -16.509154215."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-rectangular-4x16-cyl-u8-n56-sz0",
       "system_description": "4 by 16 rectangular lattice; periodic along x, open along y; nearest-neighbor hopping only; U/t = 8; 56 electrons (28 up, 28 down)",
       "method": "Hidden-fermion determinant state",
@@ -222,6 +232,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r11",
       "benchmark_id": "hubbard-rectangular-4x8-cyl-u8-n28-sz0",
       "system_description": "4 by 8 rectangular lattice; periodic along x, open along y; nearest-neighbor hopping only; U/t = 8; 28 electrons (14 up, 14 down)",
       "method": "Hidden-fermion determinant state",
@@ -243,6 +254,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). Varbench lists -23.520 (-0.735 per site), which is not printed in the paper; the paper's value is used. The paper finds two competing stripe states on this cluster and prints one energy."
     },
     {
+      "id": "r12",
       "benchmark_id": "hubbard-square-6x6-pa-u2-n36-sz0",
       "system_description": "6 by 6 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 2; 36 electrons (18 up, 18 down)",
       "method": "Hidden-fermion determinant state",
@@ -264,6 +276,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). Varbench's file for this cluster holds -76.162, which is the paper's 8 x 8 value; the paper's 6 x 6 value is used."
     },
     {
+      "id": "r13",
       "benchmark_id": "hubbard-square-6x6-pa-u4-n36-sz0",
       "system_description": "6 by 6 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 4; 36 electrons (18 up, 18 down)",
       "method": "Hidden-fermion determinant state",
@@ -285,6 +298,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r14",
       "benchmark_id": "hubbard-square-6x6-pa-u6-n36-sz0",
       "system_description": "6 by 6 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 6; 36 electrons (18 up, 18 down)",
       "method": "Hidden-fermion determinant state",
@@ -306,6 +320,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r15",
       "benchmark_id": "hubbard-square-6x6-pa-u8-n36-sz0",
       "system_description": "6 by 6 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 8; 36 electrons (18 up, 18 down)",
       "method": "Hidden-fermion determinant state",
@@ -327,6 +342,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). Varbench lists -18.9738 (-0.52705 per site), which is not printed in the paper; the paper's value is used."
     },
     {
+      "id": "r16",
       "benchmark_id": "hubbard-square-8x8-pa-u2-n64-sz0",
       "system_description": "8 by 8 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 2; 64 electrons (32 up, 32 down)",
       "method": "Hidden-fermion determinant state",
@@ -348,6 +364,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r17",
       "benchmark_id": "hubbard-square-8x8-pa-u4-n64-sz0",
       "system_description": "8 by 8 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 4; 64 electrons (32 up, 32 down)",
       "method": "Hidden-fermion determinant state",
@@ -369,6 +386,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r18",
       "benchmark_id": "hubbard-square-8x8-pa-u6-n64-sz0",
       "system_description": "8 by 8 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 6; 64 electrons (32 up, 32 down)",
       "method": "Hidden-fermion determinant state",
@@ -390,6 +408,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance). Varbench lists -42.676 (-0.6668 per site), which is not printed in the paper; the paper's value is used."
     },
     {
+      "id": "r19",
       "benchmark_id": "hubbard-square-8x8-pa-u8-n64-sz0",
       "system_description": "8 by 8 square lattice; periodic along one direction and antiperiodic along the other (hopping across that boundary changes sign); nearest-neighbor hopping only; U/t = 8; 64 electrons (32 up, 32 down)",
       "method": "Hidden-fermion determinant state",
@@ -411,6 +430,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. No variance is printed (SI Fig. 3 plots only the relative variance)."
     },
     {
+      "id": "r20",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -432,6 +452,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r21",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -453,6 +474,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r22",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -474,6 +496,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r23",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -495,6 +518,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r24",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -516,6 +540,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r25",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -537,6 +562,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r26",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -558,6 +584,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r27",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -579,6 +606,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r28",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -600,6 +628,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r29",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -621,6 +650,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r30",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -642,6 +672,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r31",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -663,6 +694,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r32",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -684,6 +716,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated."
     },
     {
+      "id": "r33",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -705,6 +738,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated."
     },
     {
+      "id": "r34",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -726,6 +760,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated."
     },
     {
+      "id": "r35",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -747,6 +782,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated."
     },
     {
+      "id": "r36",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -768,6 +804,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated."
     },
     {
+      "id": "r37",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state",
@@ -789,6 +826,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated."
     },
     {
+      "id": "r38",
       "benchmark_id": "hubbard-square-4x4-pbc-u2p1544-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(1/3) = 2.154434690 (printed as 2.15); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -810,6 +848,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r39",
       "benchmark_id": "hubbard-square-4x4-pbc-u2p1544-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(1/3) = 2.154434690 (printed as 2.15); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -831,6 +870,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r40",
       "benchmark_id": "hubbard-square-4x4-pbc-u2p1544-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(1/3) = 2.154434690 (printed as 2.15); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -852,6 +892,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r41",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -873,6 +914,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r42",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -894,6 +936,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r43",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -915,6 +958,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r44",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -936,6 +980,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r45",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -957,6 +1002,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r46",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -978,6 +1024,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r47",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -999,6 +1046,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated."
     },
     {
+      "id": "r48",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -1020,6 +1068,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational."
     },
     {
+      "id": "r49",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n10-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 10 electrons (5 up, 5 down)",
       "method": "Hidden-fermion determinant state",
@@ -1041,6 +1090,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Projections onto symmetry subspaces are applied to the converged trial state, which keeps the energy variational."
     },
     {
+      "id": "r50",
       "benchmark_id": "hubbard-square-4x4-pbc-u0p1-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 0.1; 8 electrons (4 up, 4 down)",
       "method": "Unrestricted Slater determinant with RBM factor",
@@ -1062,6 +1112,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded."
     },
     {
+      "id": "r51",
       "benchmark_id": "hubbard-square-4x4-pbc-u0p1-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 0.1; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state with RBM factor",
@@ -1083,6 +1134,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded."
     },
     {
+      "id": "r52",
       "benchmark_id": "hubbard-square-4x4-pbc-u0p599484-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(-2/9) = 0.599484250 (printed as 0.6); 8 electrons (4 up, 4 down)",
       "method": "Unrestricted Slater determinant with RBM factor",
@@ -1104,6 +1156,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r53",
       "benchmark_id": "hubbard-square-4x4-pbc-u0p599484-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(-2/9) = 0.599484250 (printed as 0.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state with RBM factor",
@@ -1125,6 +1178,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r54",
       "benchmark_id": "hubbard-square-4x4-pbc-u1-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 1; 8 electrons (4 up, 4 down)",
       "method": "Unrestricted Slater determinant with RBM factor",
@@ -1146,6 +1200,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded."
     },
     {
+      "id": "r55",
       "benchmark_id": "hubbard-square-4x4-pbc-u1-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 1; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state with RBM factor",
@@ -1167,6 +1222,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded."
     },
     {
+      "id": "r56",
       "benchmark_id": "hubbard-square-4x4-pbc-u2p1544-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(1/3) = 2.154434690 (printed as 2.15); 8 electrons (4 up, 4 down)",
       "method": "Unrestricted Slater determinant with RBM factor",
@@ -1188,6 +1244,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r57",
       "benchmark_id": "hubbard-square-4x4-pbc-u2p1544-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(1/3) = 2.154434690 (printed as 2.15); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state with RBM factor",
@@ -1209,6 +1266,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r58",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Unrestricted Slater determinant with RBM factor",
@@ -1230,6 +1288,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r59",
       "benchmark_id": "hubbard-square-4x4-pbc-u3p59381-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(5/9) = 3.593813664 (printed as 3.6); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state with RBM factor",
@@ -1251,6 +1310,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r60",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Unrestricted Slater determinant with RBM factor",
@@ -1272,6 +1332,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r61",
       "benchmark_id": "hubbard-square-4x4-pbc-u7p74264-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10^(8/9) = 7.742636827 (printed as 7.75); 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state with RBM factor",
@@ -1293,6 +1354,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded. The paper's U values are the grid 10^(k/9), printed rounded; exact diagonalization at these values reproduces the printed exact energies."
     },
     {
+      "id": "r62",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Unrestricted Slater determinant with RBM factor",
@@ -1314,6 +1376,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded."
     },
     {
+      "id": "r63",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n8-sz0",
       "system_description": "4 by 4 square lattice; periodic in both directions; nearest-neighbor hopping only; U/t = 10; 8 electrons (4 up, 4 down)",
       "method": "Hidden-fermion determinant state with RBM factor",
@@ -1335,6 +1398,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Table II has errors in the source: its ED row repeats -16.509154(8) under U = 10 (Table I gives -16.1432081(7)), and the non-RBM \"Unrestricted hidden spin\" row lies below the exact energy at U = 10; only the RBM rows, which lie above the exact energies of Tables I and II, are recorded. The \"Gutzwiller inspired CF(RBM)\" row repeats the USD (RBM) values in six of seven columns and is not recorded."
     },
     {
+      "id": "r64",
       "benchmark_id": "hubbard-square-4x4-pbc-u8-n14-sz0",
       "system_description": "4 by 4 square lattice, periodic in both directions; U/t = 8, t' = 0; 14 electrons (7 up, 7 down), 1/8 hole doping",
       "method": "Hidden-fermion determinant state",
@@ -1356,6 +1420,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Energy per site, as printed."
     },
     {
+      "id": "r65",
       "benchmark_id": "hubbard-square-4x4-pa-u2-n16-sz0",
       "system_description": "4 by 4 square lattice, periodic along one side and antiperiodic along the other; U/t = 2; half filling, 16 electrons (8 up, 8 down)",
       "method": "Hidden-fermion determinant state",
@@ -1377,6 +1442,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Energy per site, as printed. Boundaries and the hidden-fermion settings (8 hidden fermions, alpha = 96 for 4 x 4) are stated in the SI text before Fig. A4."
     },
     {
+      "id": "r66",
       "benchmark_id": "hubbard-square-4x4-pa-u4-n16-sz0",
       "system_description": "4 by 4 square lattice, periodic along one side and antiperiodic along the other; U/t = 4; half filling, 16 electrons (8 up, 8 down)",
       "method": "Hidden-fermion determinant state",
@@ -1398,6 +1464,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Energy per site, as printed. Boundaries and the hidden-fermion settings (8 hidden fermions, alpha = 96 for 4 x 4) are stated in the SI text before Fig. A4."
     },
     {
+      "id": "r67",
       "benchmark_id": "hubbard-square-4x4-pa-u6-n16-sz0",
       "system_description": "4 by 4 square lattice, periodic along one side and antiperiodic along the other; U/t = 6; half filling, 16 electrons (8 up, 8 down)",
       "method": "Hidden-fermion determinant state",
@@ -1419,6 +1486,7 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Energy per site, as printed. Boundaries and the hidden-fermion settings (8 hidden fermions, alpha = 96 for 4 x 4) are stated in the SI text before Fig. A4."
     },
     {
+      "id": "r68",
       "benchmark_id": "hubbard-square-4x4-pa-u8-n16-sz0",
       "system_description": "4 by 4 square lattice, periodic along one side and antiperiodic along the other; U/t = 8; half filling, 16 electrons (8 up, 8 down)",
       "method": "Hidden-fermion determinant state",
@@ -1440,5 +1508,6 @@
       "notes": "Transcribed from the cited location of arXiv:2111.10420v2 (Supporting Information, Appendix H). The meaning of the parenthesized error is not stated. Energy per site, as printed. Boundaries and the hidden-fermion settings (8 hidden fermions, alpha = 96 for 4 x 4) are stated in the SI text before Fig. A4."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

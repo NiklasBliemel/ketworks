@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2410.01652v1",
     "title": "Interaction-Induced Symmetry Breaking in Circular Quantum Dots",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "trap2d-electrons-n2-unpol-w0p5",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 1 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '1.659 768(5)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r2",
       "benchmark_id": "trap2d-electrons-n2-unpol-w1p0",
       "system_description": "2D quantum dot: 2 electrons (1 up, 1 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 1 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '3.000 00(2)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r3",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p28",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -76,6 +79,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 3 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '7.597 44(5)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r4",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p5",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -97,6 +101,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 3 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '11.781 3(1)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r5",
       "benchmark_id": "trap2d-electrons-n6-unpol-w1p0",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -118,6 +123,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 3 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '20.154 8(1)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r6",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p28",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -139,6 +145,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 6 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '25.626 34(8)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r7",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p5",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -160,6 +167,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 6 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '39.146 7(1)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r8",
       "benchmark_id": "trap2d-electrons-n12-unpol-w1p0",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -181,6 +189,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 6 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '65.684 6(2)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r9",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p28",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -202,6 +211,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 10 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '61.910 3(2)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r10",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p5",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.5 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -223,6 +233,7 @@
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 10 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '93.852 6(3)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     },
     {
+      "id": "r11",
       "benchmark_id": "trap2d-electrons-n20-unpol-w1p0",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 1.0 (Hartree units), Coulomb repulsion",
       "method": "FermiNet",
@@ -243,5 +254,6 @@
       "parameter_count": null,
       "notes": "Unpolarized (S_z = 0) dot, N_up = N_down = 10 (caption). Hamiltonian Eq. (1) in Hartree units, as in Table I; the paper's dimensionless form with lambda is used internally. Printed with a thin space, '155.849 2(4)'. The CCSD(T) and DMC columns are quoted from Lohne et al."
     }
-  ]
+  ],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2602.13192v1",
     "title": "Matter-induced plaquette terms in a $\\mathbb{Z}_2$ lattice gauge theory",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p1-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.1, physical Gauss-law sector",
       "method": "Lattice convolutional neural network (L-CNN)",
@@ -33,6 +34,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. Parameter count 2325 from Supplemental Material Table I (6x6, N^a = 8); the paper uses the same L-CNN architecture for all its simulations, and Table IV does not restate the count."
     },
     {
+      "id": "r2",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p2-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.2, physical Gauss-law sector",
       "method": "Lattice convolutional neural network (L-CNN)",
@@ -54,6 +56,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. Parameter count 2325 from Supplemental Material Table I (6x6, N^a = 8); the paper uses the same L-CNN architecture for all its simulations, and Table IV does not restate the count."
     },
     {
+      "id": "r3",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p3-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.3, physical Gauss-law sector",
       "method": "Lattice convolutional neural network (L-CNN)",
@@ -75,6 +78,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. Parameter count 2325 from Supplemental Material Table I (6x6, N^a = 8); the paper uses the same L-CNN architecture for all its simulations, and Table IV does not restate the count."
     },
     {
+      "id": "r4",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p4-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.4, physical Gauss-law sector",
       "method": "Lattice convolutional neural network (L-CNN)",
@@ -96,6 +100,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. Parameter count 2325 from Supplemental Material Table I (6x6, N^a = 8); the paper uses the same L-CNN architecture for all its simulations, and Table IV does not restate the count."
     },
     {
+      "id": "r5",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p5-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.5, physical Gauss-law sector",
       "method": "Lattice convolutional neural network (L-CNN)",
@@ -117,6 +122,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. Parameter count 2325 from Supplemental Material Table I (6x6, N^a = 8); the paper uses the same L-CNN architecture for all its simulations, and Table IV does not restate the count."
     },
     {
+      "id": "r6",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p6-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.6, physical Gauss-law sector",
       "method": "Lattice convolutional neural network (L-CNN)",
@@ -138,6 +144,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. Parameter count 2325 from Supplemental Material Table I (6x6, N^a = 8); the paper uses the same L-CNN architecture for all its simulations, and Table IV does not restate the count."
     },
     {
+      "id": "r7",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p1-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.1, physical Gauss-law sector",
       "method": "Vision transformer (ViT)",
@@ -159,6 +166,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. The paper uses the ViT as a benchmark architecture and finds it slightly worse than the L-CNN on this torus; no parameter count is printed."
     },
     {
+      "id": "r8",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p2-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.2, physical Gauss-law sector",
       "method": "Vision transformer (ViT)",
@@ -180,6 +188,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. The paper uses the ViT as a benchmark architecture and finds it slightly worse than the L-CNN on this torus; no parameter count is printed."
     },
     {
+      "id": "r9",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p3-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.3, physical Gauss-law sector",
       "method": "Vision transformer (ViT)",
@@ -201,6 +210,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. The paper uses the ViT as a benchmark architecture and finds it slightly worse than the L-CNN on this torus; no parameter count is printed."
     },
     {
+      "id": "r10",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p4-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.4, physical Gauss-law sector",
       "method": "Vision transformer (ViT)",
@@ -222,6 +232,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. The paper uses the ViT as a benchmark architecture and finds it slightly worse than the L-CNN on this torus; no parameter count is printed."
     },
     {
+      "id": "r11",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p5-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.5, physical Gauss-law sector",
       "method": "Vision transformer (ViT)",
@@ -243,6 +254,7 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. The paper uses the ViT as a benchmark architecture and finds it slightly worse than the L-CNN on this torus; no parameter count is printed."
     },
     {
+      "id": "r12",
       "benchmark_id": "z2lgt-square-6x6-pbc-j0-h0p6-n8",
       "system_description": "Z2 lattice gauge theory coupled to hard-core bosons, Eq. (1) at J = 0 without the chemical-potential term, 6x6 square lattice, periodic in both directions, N = 8 particles, h/t = 0.6, physical Gauss-law sector",
       "method": "Vision transformer (ViT)",
@@ -264,5 +276,6 @@
       "notes": "Total energy in units of t, as printed; the board divides it by the 36 sites. Hamiltonian Eq. (1) of the main text at J = 0; the NQS works at fixed particle number N = 8, so the chemical-potential term of Eq. (1) is absent (Supplemental Material, Benchmarks of the DMRG and the NQS). The calculation uses the equivalent link-only spin representation, Supplemental Material Eq. (eq_2DLGTwithSpins), obtained by integrating out the matter with Gauss's law in the physical sector G_j = +1; configurations are sampled in the tau^x basis with Gauss's law enforced, and the state is optimized by stochastic reconfiguration. Error bar: standard error of the mean (Supplemental Material, Calculating error bars). Hellmann-Feynman check: the printed h-dependence gives <sum tau^x> of about 55 at h = 0.55, below the maximum 64 = 72 - 8 allowed with 8 particles on 72 links. Printed as -E ± error; the error bar is the ± value. The paper uses the ViT as a benchmark architecture and finds it slightly worse than the L-CNN on this torus; no parameter count is printed."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

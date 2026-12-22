@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2108.11661v2",
     "title": "Fermionic Neural Network with Effective Core Potential",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-ga-isolated-atom-ccecp-s1",
       "system_description": "Ga atom, ccECP pseudopotential (3 valence electrons), clamped point nucleus, 2 up and 1 down electrons",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "Valence-only ccECP instance (3 electrons, Ga core of 28 electrons removed); never compared with the all-electron Ga instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; unique for the ground term)."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-kr-isolated-atom-ccecp-s0",
       "system_description": "Kr atom, ccECP pseudopotential (8 valence electrons), clamped point nucleus, 4 up and 4 down electrons",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "Valence-only ccECP instance (8 electrons, Kr core of 28 electrons removed); never compared with the all-electron Kr instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; unique for the ground term)."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-sc-isolated-atom-ccecp-s1",
       "system_description": "Sc atom, ccECP pseudopotential (11 valence electrons), clamped point nucleus, 6 up and 5 down electrons",
       "method": "FermiNet",
@@ -76,6 +79,7 @@
       "notes": "Valence-only ccECP instance (11 electrons, Sc core of 10 electrons removed); never compared with the all-electron Sc instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; unique for the ground term)."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-ti-isolated-atom-ccecp-s2",
       "system_description": "Ti atom, ccECP pseudopotential (12 valence electrons), clamped point nucleus, 7 up and 5 down electrons",
       "method": "FermiNet",
@@ -97,6 +101,7 @@
       "notes": "Valence-only ccECP instance (12 electrons, Ti core of 10 electrons removed); never compared with the all-electron Ti instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; FermiNet Hund's-rule default)."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-v-isolated-atom-ccecp-s3",
       "system_description": "V atom, ccECP pseudopotential (13 valence electrons), clamped point nucleus, 8 up and 5 down electrons",
       "method": "FermiNet",
@@ -118,6 +123,7 @@
       "notes": "Valence-only ccECP instance (13 electrons, V core of 10 electrons removed); never compared with the all-electron V instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; FermiNet Hund's-rule default)."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-cr-isolated-atom-ccecp-s6",
       "system_description": "Cr atom, ccECP pseudopotential (14 valence electrons), clamped point nucleus, 10 up and 4 down electrons",
       "method": "FermiNet",
@@ -139,6 +145,7 @@
       "notes": "Valence-only ccECP instance (14 electrons, Cr core of 10 electrons removed); never compared with the all-electron Cr instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; FermiNet Hund's-rule default)."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-mn-isolated-atom-ccecp-s5",
       "system_description": "Mn atom, ccECP pseudopotential (15 valence electrons), clamped point nucleus, 10 up and 5 down electrons",
       "method": "FermiNet",
@@ -160,6 +167,7 @@
       "notes": "Valence-only ccECP instance (15 electrons, Mn core of 10 electrons removed); never compared with the all-electron Mn instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; FermiNet Hund's-rule default)."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-fe-isolated-atom-ccecp-s4",
       "system_description": "Fe atom, ccECP pseudopotential (16 valence electrons), clamped point nucleus, 10 up and 6 down electrons",
       "method": "FermiNet",
@@ -181,6 +189,7 @@
       "notes": "Valence-only ccECP instance (16 electrons, Fe core of 10 electrons removed); never compared with the all-electron Fe instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; FermiNet Hund's-rule default)."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-co-isolated-atom-ccecp-s3",
       "system_description": "Co atom, ccECP pseudopotential (17 valence electrons), clamped point nucleus, 10 up and 7 down electrons",
       "method": "FermiNet",
@@ -202,6 +211,7 @@
       "notes": "Valence-only ccECP instance (17 electrons, Co core of 10 electrons removed); never compared with the all-electron Co instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; FermiNet Hund's-rule default)."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-ni-isolated-atom-ccecp-s2",
       "system_description": "Ni atom, ccECP pseudopotential (18 valence electrons), clamped point nucleus, 10 up and 8 down electrons",
       "method": "FermiNet",
@@ -223,6 +233,7 @@
       "notes": "Valence-only ccECP instance (18 electrons, Ni core of 10 electrons removed); never compared with the all-electron Ni instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; FermiNet Hund's-rule default)."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-cu-isolated-atom-ccecp-s1",
       "system_description": "Cu atom, ccECP pseudopotential (19 valence electrons), clamped point nucleus, 10 up and 9 down electrons",
       "method": "FermiNet",
@@ -244,6 +255,7 @@
       "notes": "Valence-only ccECP instance (19 electrons, Cu core of 10 electrons removed); never compared with the all-electron Cu instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; unique for the ground term)."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-zn-isolated-atom-ccecp-s0",
       "system_description": "Zn atom, ccECP pseudopotential (20 valence electrons), clamped point nucleus, 10 up and 10 down electrons",
       "method": "FermiNet",
@@ -264,5 +276,6 @@
       "parameter_count": null,
       "notes": "Valence-only ccECP instance (20 electrons, Zn core of 10 electrons removed); never compared with the all-electron Zn instance. Error bar not defined in the paper (recorded as unspecified). Nonlocal ECP term by 12-point icosahedral quadrature with one random orientation per sample (unbiased). Sector: see the instance (not printed; unique for the ground term)."
     }
-  ]
+  ],
+  "data": []
 }

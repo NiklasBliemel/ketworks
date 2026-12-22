@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2611.05174v1",
     "title": "Evidence for a Dirac Spin Liquid in the Kagome Heisenberg Antiferromagnet from High-Precision Neural-Network Quantum States",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg antiferromagnet on the kagome lattice, 6 x 6 unit cells (108 sites), rhombic torus with a1 = (1, 0), a2 = (1/2, sqrt(3)/2); total Sz = 0",
       "method": "KagomeResNet",
@@ -33,6 +34,7 @@
       "notes": "H = sum_<ij> S_i . S_j with spin-1/2 operators (Eq. 1); periodic L x L torus, N = 3 L^2, primitive vectors a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (SM, reciprocal-lattice section), the cluster of the instance. The amplitude is multiplied by the fixed coplanar q = 0 three-sublattice phase, a closed-form sign prior (not an exact sign structure); the network also learns phase corrections. States in the Gamma-point sector with even spin inversion I_s = +1, which fixes total Sz = 0, after translation-only training and a D6 point-group projection. The paper does not state the meaning of the parenthesized error, recorded as unspecified. The variance is the printed energy-variance density sigma^2 (per site). The text also prints the total -47.1597(6) of this state (Fig. 1d), not entered separately. The projected-RVB and PEPS energies quoted in the text are from other papers."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg antiferromagnet on the kagome lattice, 6 x 6 unit cells (108 sites), rhombic torus with a1 = (1, 0), a2 = (1/2, sqrt(3)/2); total Sz = 0",
       "method": "KagomeResNet",
@@ -54,6 +56,7 @@
       "notes": "H = sum_<ij> S_i . S_j with spin-1/2 operators (Eq. 1); periodic L x L torus, N = 3 L^2, primitive vectors a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (SM, reciprocal-lattice section), the cluster of the instance. The amplitude is multiplied by the fixed coplanar q = 0 three-sublattice phase, a closed-form sign prior (not an exact sign structure); the network also learns phase corrections. States in the Gamma-point sector with even spin inversion I_s = +1, which fixes total Sz = 0, after translation-only training and a D6 point-group projection. The paper does not state the meaning of the parenthesized error, recorded as unspecified. The variance is the printed energy-variance density sigma^2 (per site). The projected-RVB and PEPS energies quoted in the text are from other papers."
     },
     {
+      "id": "r3",
       "benchmark_id": "heisenberg-kagome-8x8-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg antiferromagnet on the kagome lattice, 8 x 8 unit cells (192 sites), rhombic torus with a1 = (1, 0), a2 = (1/2, sqrt(3)/2); total Sz = 0",
       "method": "KagomeResNet",
@@ -75,6 +78,7 @@
       "notes": "H = sum_<ij> S_i . S_j with spin-1/2 operators (Eq. 1); periodic L x L torus, N = 3 L^2, primitive vectors a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (SM, reciprocal-lattice section), the cluster of the instance. The amplitude is multiplied by the fixed coplanar q = 0 three-sublattice phase, a closed-form sign prior (not an exact sign structure); the network also learns phase corrections. States in the Gamma-point sector with even spin inversion I_s = +1, which fixes total Sz = 0, after translation-only training and a D6 point-group projection. The paper does not state the meaning of the parenthesized error, recorded as unspecified. The variance is the printed energy-variance density sigma^2 (per site). The projected-RVB and PEPS energies quoted in the text are from other papers."
     },
     {
+      "id": "r4",
       "benchmark_id": "heisenberg-kagome-8x8-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg antiferromagnet on the kagome lattice, 8 x 8 unit cells (192 sites), rhombic torus with a1 = (1, 0), a2 = (1/2, sqrt(3)/2); total Sz = 0",
       "method": "KagomeResNet",
@@ -96,6 +100,7 @@
       "notes": "H = sum_<ij> S_i . S_j with spin-1/2 operators (Eq. 1); periodic L x L torus, N = 3 L^2, primitive vectors a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (SM, reciprocal-lattice section), the cluster of the instance. The amplitude is multiplied by the fixed coplanar q = 0 three-sublattice phase, a closed-form sign prior (not an exact sign structure); the network also learns phase corrections. States in the Gamma-point sector with even spin inversion I_s = +1, which fixes total Sz = 0, after translation-only training and a D6 point-group projection. The paper does not state the meaning of the parenthesized error, recorded as unspecified. The variance is the printed energy-variance density sigma^2 (per site). The projected-RVB and PEPS energies quoted in the text are from other papers."
     },
     {
+      "id": "r5",
       "benchmark_id": "heisenberg-kagome-10x10-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg antiferromagnet on the kagome lattice, 10 x 10 unit cells (300 sites), rhombic torus with a1 = (1, 0), a2 = (1/2, sqrt(3)/2); total Sz = 0",
       "method": "KagomeResNet",
@@ -117,6 +122,7 @@
       "notes": "H = sum_<ij> S_i . S_j with spin-1/2 operators (Eq. 1); periodic L x L torus, N = 3 L^2, primitive vectors a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (SM, reciprocal-lattice section), the cluster of the instance. The amplitude is multiplied by the fixed coplanar q = 0 three-sublattice phase, a closed-form sign prior (not an exact sign structure); the network also learns phase corrections. States in the Gamma-point sector with even spin inversion I_s = +1, which fixes total Sz = 0, after translation-only training and a D6 point-group projection. The paper does not state the meaning of the parenthesized error, recorded as unspecified. The variance is the printed energy-variance density sigma^2 (per site). The projected-RVB and PEPS energies quoted in the text are from other papers."
     },
     {
+      "id": "r6",
       "benchmark_id": "heisenberg-kagome-10x10-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg antiferromagnet on the kagome lattice, 10 x 10 unit cells (300 sites), rhombic torus with a1 = (1, 0), a2 = (1/2, sqrt(3)/2); total Sz = 0",
       "method": "KagomeResNet",
@@ -138,5 +144,6 @@
       "notes": "H = sum_<ij> S_i . S_j with spin-1/2 operators (Eq. 1); periodic L x L torus, N = 3 L^2, primitive vectors a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (SM, reciprocal-lattice section), the cluster of the instance. The amplitude is multiplied by the fixed coplanar q = 0 three-sublattice phase, a closed-form sign prior (not an exact sign structure); the network also learns phase corrections. States in the Gamma-point sector with even spin inversion I_s = +1, which fixes total Sz = 0, after translation-only training and a D6 point-group projection. The paper does not state the meaning of the parenthesized error, recorded as unspecified. The variance is the printed energy-variance density sigma^2 (per site). The projected-RVB and PEPS energies quoted in the text are from other papers."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

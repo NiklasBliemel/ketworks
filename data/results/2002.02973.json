@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2002.02973v4",
     "title": "Recurrent Neural Network Wave Functions",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Two-dimensional transverse-field Ising model, Eq. (14), H = -sum sigma^z_i sigma^z_j - h sum sigma^x_i with Pauli matrices, 12 x 12 square lattice, open boundaries, h = 3",
       "method": "2D RNN",
@@ -33,6 +34,7 @@
       "notes": "Energy per site as printed; the Hamiltonian is this instance's. The meaning of the parenthesized error is not stated. The table's DMRG value is -3.17389966, slightly above this energy. Varbench lists the same energy (TFIsing/square_144_O_3, -457.041866(27))."
     },
     {
+      "id": "r2",
       "benchmark_id": "tfim-square-12x12-obc-h2",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 2 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 2; no constant shift",
       "method": "1D RNN",
@@ -54,6 +56,7 @@
       "notes": "Two-dimensional transverse-field Ising model, Eq. (14), H = -sum sigma^z_i sigma^z_j - h sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries; energy per site; 2 x 10^6 samples."
     },
     {
+      "id": "r3",
       "benchmark_id": "tfim-square-12x12-obc-h2",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 2 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 2; no constant shift",
       "method": "2D RNN",
@@ -75,6 +78,7 @@
       "notes": "Two-dimensional transverse-field Ising model, Eq. (14), H = -sum sigma^z_i sigma^z_j - h sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries; energy per site; 2 x 10^6 samples."
     },
     {
+      "id": "r4",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 3 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 3; no constant shift",
       "method": "1D RNN",
@@ -96,6 +100,7 @@
       "notes": "Two-dimensional transverse-field Ising model, Eq. (14), H = -sum sigma^z_i sigma^z_j - h sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries; energy per site; 2 x 10^6 samples."
     },
     {
+      "id": "r5",
       "benchmark_id": "tfim-square-12x12-obc-h4",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 4 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 4; no constant shift",
       "method": "1D RNN",
@@ -117,6 +122,7 @@
       "notes": "Two-dimensional transverse-field Ising model, Eq. (14), H = -sum sigma^z_i sigma^z_j - h sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries; energy per site; 2 x 10^6 samples."
     },
     {
+      "id": "r6",
       "benchmark_id": "tfim-square-12x12-obc-h4",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 4 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 4; no constant shift",
       "method": "2D RNN",
@@ -138,6 +144,7 @@
       "notes": "Two-dimensional transverse-field Ising model, Eq. (14), H = -sum sigma^z_i sigma^z_j - h sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries; energy per site; 2 x 10^6 samples."
     },
     {
+      "id": "r7",
       "benchmark_id": "heisenberg-chain-100-obc-sz0",
       "system_description": "Heisenberg, 100 sites · J = 1 · open · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -159,6 +166,7 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     },
     {
+      "id": "r8",
       "benchmark_id": "heisenberg-chain-100-obc-sz0",
       "system_description": "Heisenberg, 100 sites · J = 1 · open · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -180,6 +188,7 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     },
     {
+      "id": "r9",
       "benchmark_id": "j1j2-chain-100-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 100 sites · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -201,6 +210,7 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     },
     {
+      "id": "r10",
       "benchmark_id": "j1j2-chain-100-obc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 100 sites · J₂/J₁ = 0.2 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -222,6 +232,7 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     },
     {
+      "id": "r11",
       "benchmark_id": "j1j2-chain-100-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 100 sites · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -243,6 +254,7 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     },
     {
+      "id": "r12",
       "benchmark_id": "j1j2-chain-100-obc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 100 sites · J₂/J₁ = 0.5 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -264,6 +276,7 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     },
     {
+      "id": "r13",
       "benchmark_id": "j1j2-chain-100-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 100 sites · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -285,6 +298,7 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     },
     {
+      "id": "r14",
       "benchmark_id": "j1j2-chain-100-obc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 100 sites · J₂/J₁ = 0.8 · open · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "1D complex RNN (cRNN)",
@@ -306,5 +320,6 @@
       "notes": "One-dimensional J1-J2 model with spin operators, 100 spins, open boundaries (Sec. Models), J1 = 1; zero magnetization imposed by the sampling algorithm (Appendix on U(1) symmetry); 4 x 10^6 samples."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2411.02257v3",
     "title": "Neural network-based nodal structures optimization for interacting fermionic systems",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "trap2d-electrons-n6-unpol-w0p28",
       "system_description": "2D quantum dot: 6 electrons (3 up, 3 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "FermiNet-type neural network",
@@ -34,6 +35,7 @@
       "notes": "Hamiltonian Eq. (2): the dimensionless form with 1/(2 lambda^2) r^2 and lambda = E_H*/(hbar omega) = 1/0.28 is the Hartree-unit dot with omega = 0.28 (effective Hartree, GaAs). N_up = N_down = 3 is not stated; inferred from the closed-shell comparison with the DMC of the same table. The energy lies below the DMC values of the same table, as the paper reports; the DMC, PIMC, CCSD and IM-SRG rows are quoted."
     },
     {
+      "id": "r2",
       "benchmark_id": "trap2d-electrons-n12-unpol-w0p28",
       "system_description": "2D quantum dot: 12 electrons (6 up, 6 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "FermiNet-type neural network",
@@ -55,6 +57,7 @@
       "notes": "Hamiltonian Eq. (2): the dimensionless form with 1/(2 lambda^2) r^2 and lambda = E_H*/(hbar omega) = 1/0.28 is the Hartree-unit dot with omega = 0.28 (effective Hartree, GaAs). N_up = N_down = 6 is not stated; inferred from the closed-shell comparison with the DMC of the same table. The energy lies below the DMC values of the same table, as the paper reports; the DMC, PIMC, CCSD and IM-SRG rows are quoted."
     },
     {
+      "id": "r3",
       "benchmark_id": "trap2d-electrons-n20-unpol-w0p28",
       "system_description": "2D quantum dot: 20 electrons (10 up, 10 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "FermiNet-type neural network",
@@ -76,6 +79,7 @@
       "notes": "Hamiltonian Eq. (2): the dimensionless form with 1/(2 lambda^2) r^2 and lambda = E_H*/(hbar omega) = 1/0.28 is the Hartree-unit dot with omega = 0.28 (effective Hartree, GaAs). N_up = N_down = 10 is not stated; inferred from the closed-shell comparison with the DMC of the same table. The energy lies below the DMC values of the same table, as the paper reports; the DMC, PIMC, CCSD and IM-SRG rows are quoted."
     },
     {
+      "id": "r4",
       "benchmark_id": "trap2d-electrons-n30-unpol-w0p28",
       "system_description": "2D quantum dot: 30 electrons (15 up, 15 down) in a harmonic trap, omega = 0.28 (Hartree units), Coulomb repulsion",
       "method": "FermiNet-type neural network",
@@ -96,5 +100,6 @@
       "parameter_count": null,
       "notes": "Hamiltonian Eq. (2): the dimensionless form with 1/(2 lambda^2) r^2 and lambda = E_H*/(hbar omega) = 1/0.28 is the Hartree-unit dot with omega = 0.28 (effective Hartree, GaAs). N_up = N_down = 15 is not stated; inferred from the closed-shell comparison with the DMC of the same table. The energy lies below the DMC values of the same table, as the paper reports; the DMC, PIMC, CCSD and IM-SRG rows are quoted."
     }
-  ]
+  ],
+  "data": []
 }

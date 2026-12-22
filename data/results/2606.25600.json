@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2606.25600v2",
     "title": "Two-dimensional Hyperbolic RNN Neural Quantum State",
@@ -12,6 +12,7 @@
   "extraction_model": "ChatGPT Work assisted extraction with deterministic table parsing; no model API",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean 2DRNN",
@@ -33,6 +34,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r2",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -54,6 +56,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r3",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean 2DRNN",
@@ -75,6 +78,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r4",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -96,6 +100,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r5",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean 2DRNN",
@@ -117,6 +122,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r6",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -138,6 +144,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r7",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -159,6 +166,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r8",
       "benchmark_id": "tfim-square-12x12-obc-h2",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=2; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean 2DRNN",
@@ -180,6 +188,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r9",
       "benchmark_id": "tfim-square-12x12-obc-h2",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=2; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -201,6 +210,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r10",
       "benchmark_id": "tfim-square-12x12-obc-h2",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=2; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -222,6 +232,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r11",
       "benchmark_id": "tfim-square-12x12-obc-h4",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=4; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean 2DRNN",
@@ -243,6 +254,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r12",
       "benchmark_id": "tfim-square-12x12-obc-h4",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=4; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -264,6 +276,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r13",
       "benchmark_id": "tfim-square-12x12-obc-h4",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=4; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz 2DRNN",
@@ -285,6 +298,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r14",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean RNN",
@@ -306,6 +320,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r15",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean RNN",
@@ -327,6 +342,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r16",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean RNN",
@@ -348,6 +364,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r17",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Poincare RNN",
@@ -369,6 +386,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r18",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Poincare RNN",
@@ -390,6 +408,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r19",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Poincare RNN",
@@ -411,6 +430,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r20",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz RNN",
@@ -432,6 +452,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r21",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz RNN",
@@ -453,6 +474,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r22",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz RNN",
@@ -474,6 +496,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r23",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean GRU",
@@ -495,6 +518,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r24",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean GRU",
@@ -516,6 +540,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r25",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Euclidean GRU",
@@ -537,6 +562,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r26",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Poincare GRU",
@@ -558,6 +584,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r27",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Poincare GRU",
@@ -579,6 +606,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r28",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Poincare GRU",
@@ -600,6 +628,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r29",
       "benchmark_id": "tfim-square-8x8-obc-h3",
       "system_description": "Square 8x8 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz GRU",
@@ -621,6 +650,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r30",
       "benchmark_id": "tfim-square-10x10-obc-h3",
       "system_description": "Square 10x10 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz GRU",
@@ -642,6 +672,7 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     },
     {
+      "id": "r31",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Square 12x12 transverse-field Ising model, open boundaries, H=-J sum_<ij> sigma_z(i)sigma_z(j)-Bx sum_i sigma_x(i); J=1, Bx=3; horizontal/vertical nearest neighbors, Pauli sigma convention (Eq. 17); no fixed Sz sector.",
       "method": "Lorentz GRU",
@@ -663,5 +694,6 @@
       "notes": "Best initialization run, not the average across initializations. Energy variance not tabulated. Pauli normalization and the negative bond/field signs follow Eq. 17 and the author code. On this bipartite open square lattice, the positive-sign Varbench Hamiltonian is related by sublattice spin flips and a global field-sign rotation, with no energy rescaling or shift."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

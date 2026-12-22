@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2511.07566v1",
     "title": "Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -33,6 +34,7 @@
       "notes": "Variance per site from Table VI, p. 20, which lists the variances of the states in Table V (same rows and columns). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -54,6 +56,7 @@
       "notes": "Variance per site from Table VI, p. 20, which lists the variances of the states in Table V (same rows and columns). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -75,6 +78,7 @@
       "notes": "Variance per site from Table VI, p. 20, which lists the variances of the states in Table V (same rows and columns). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -96,6 +100,7 @@
       "notes": "Variance per site from Table VI, p. 20, which lists the variances of the states in Table V (same rows and columns). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -117,6 +122,7 @@
       "notes": "Variance per site from Table VI (tab:variance stripe), same row and column. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p1-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.1; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -138,6 +144,7 @@
       "notes": "Variance per site from Table VI (tab:variance stripe), same row and column. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p1-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.1; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -159,6 +166,7 @@
       "notes": "Variance per site from Table VI (tab:variance stripe), same row and column. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p3-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.3; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -180,6 +188,7 @@
       "notes": "Variance per site from Table VI (tab:variance stripe), same row and column. Table I prints the same two t' = -0.3 states with more digits (Delta_0 = 0: -0.72452(5); Delta_0 = 0.5: -0.73752(4)); they are not recorded twice. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p3-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.3; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -201,6 +210,7 @@
       "notes": "Variance per site from Table VI (tab:variance stripe), same row and column. Table I prints the same two t' = -0.3 states with more digits (Delta_0 = 0: -0.72452(5); Delta_0 = 0.5: -0.73752(4)); they are not recorded twice. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p3-n224-sz0",
       "system_description": "16x16 square lattice, periodic in both directions; U/t = 8, t'/t = -0.3; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -222,6 +232,7 @@
       "notes": "A third local minimum, between the two t' = -0.3 states of Table V; Table I lists energies for three initializations, of which Delta_0 = 0 and 0.5 are the Table V states. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r11",
       "benchmark_id": "hubbard-square-12x12-pbc-u2-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 2, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -243,6 +254,7 @@
       "notes": "Variance per site from the same Table VII, column sigma^2/N. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r12",
       "benchmark_id": "hubbard-square-12x12-pbc-u4-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 4, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -264,6 +276,7 @@
       "notes": "Variance per site from the same Table VII, column sigma^2/N. Table II prints the same state as -1.0751(1) (bold row, Delta_0 = 0.5, U_0 = 3). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r13",
       "benchmark_id": "hubbard-square-12x12-pbc-u6-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 6, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -285,6 +298,7 @@
       "notes": "Variance per site from the same Table VII, column sigma^2/N. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r14",
       "benchmark_id": "hubbard-square-12x12-pbc-u10-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 10, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -306,6 +320,7 @@
       "notes": "Variance per site from the same Table VII, column sigma^2/N. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r15",
       "benchmark_id": "hubbard-square-12x12-pbc-u15-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 15, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -327,6 +342,7 @@
       "notes": "Variance per site from the same Table VII, column sigma^2/N. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r16",
       "benchmark_id": "hubbard-square-12x12-pbc-u4-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 4, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -348,6 +364,7 @@
       "notes": "One of several local minima reached from different initial Pfaffian orbitals; the lowest one is recorded from Table VII. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r17",
       "benchmark_id": "hubbard-square-12x12-pbc-u4-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 4, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -369,6 +386,7 @@
       "notes": "One of several local minima reached from different initial Pfaffian orbitals; the lowest one is recorded from Table VII. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r18",
       "benchmark_id": "hubbard-square-12x12-pbc-u4-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 4, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -390,6 +408,7 @@
       "notes": "One of several local minima reached from different initial Pfaffian orbitals; the lowest one is recorded from Table VII. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r19",
       "benchmark_id": "hubbard-square-12x12-pbc-u4-n120-sz0",
       "system_description": "12x12 square lattice (144 sites), periodic in both directions; U/t = 4, t' = 0; 120 electrons (60 up, 60 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -411,6 +430,7 @@
       "notes": "One of several local minima reached from different initial Pfaffian orbitals; the lowest one is recorded from Table VII. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r20",
       "benchmark_id": "hubbard-square-288-tilted-pbc-u2-n240-sz0",
       "system_description": "288-site tilted square-lattice cluster (12√2 × 12√2), periodic; U/t = 2, t' = 0; 240 electrons (120 up, 120 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -432,6 +452,7 @@
       "notes": "Variance per site from the same Table VIII. The paper names the cluster 12√2 × 12√2 (Table IV) with nearest neighbours rotated by 45 degrees relative to the 144-site cluster (caption of the real-space pairing figure); periodic boundaries are stated for all clusters (Methods). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r21",
       "benchmark_id": "hubbard-square-288-tilted-pbc-u4-n240-sz0",
       "system_description": "288-site tilted square-lattice cluster (12√2 × 12√2), periodic; U/t = 4, t' = 0; 240 electrons (120 up, 120 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -453,6 +474,7 @@
       "notes": "Variance per site from the same Table VIII. The paper names the cluster 12√2 × 12√2 (Table IV) with nearest neighbours rotated by 45 degrees relative to the 144-site cluster (caption of the real-space pairing figure); periodic boundaries are stated for all clusters (Methods). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r22",
       "benchmark_id": "hubbard-square-288-tilted-pbc-u6-n240-sz0",
       "system_description": "288-site tilted square-lattice cluster (12√2 × 12√2), periodic; U/t = 6, t' = 0; 240 electrons (120 up, 120 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -474,6 +496,7 @@
       "notes": "Variance per site from the same Table VIII. The paper names the cluster 12√2 × 12√2 (Table IV) with nearest neighbours rotated by 45 degrees relative to the 144-site cluster (caption of the real-space pairing figure); periodic boundaries are stated for all clusters (Methods). Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r23",
       "benchmark_id": "hubbard-rectangular-24x4-pbc-u4-n80-sz0",
       "system_description": "24x4 torus, periodic in both directions; U/t = 4, t' = 0; 80 electrons (40 up, 40 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -495,6 +518,7 @@
       "notes": "Competing phases trained on the same torus. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r24",
       "benchmark_id": "hubbard-rectangular-24x4-pbc-u4-n80-sz0",
       "system_description": "24x4 torus, periodic in both directions; U/t = 4, t' = 0; 80 electrons (40 up, 40 down), 1/6 hole doping",
       "method": "Neural-network backflow with pairing (Pfaffian-type)",
@@ -516,5 +540,6 @@
       "notes": "Competing phases trained on the same torus. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

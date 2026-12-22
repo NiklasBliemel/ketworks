@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2401.02866v2",
     "title": "Spin-1/2 kagome Heisenberg antiferromagnet: Machine learning discovery of the spinon pair density wave ground state",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-kagome-4x4-pbc-sz0",
       "system_description": "Heisenberg, 4 × 4 cells · 48 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Group-convolutional neural network (GCNN)",
@@ -33,5 +34,6 @@
       "notes": "Total energy of the 48-site (4 x 4 x 3) kagome cluster with periodic boundaries, spin-1/2 operators, J = 1 (Hamiltonian eq:H); the exact-diagonalization energy -21.057787063 is printed in the same sentence. The 108-site GCNN energy of the paper, -48.18(0), lies below the DMRG energy and is disputed (arXiv:2605.28861); it is not recorded."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

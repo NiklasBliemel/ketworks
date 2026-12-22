@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2201.03156v2",
     "title": "$m^\\ast$ of two-dimensional electron gas: a neural canonical transformation study",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg2d-sq-n37-pol-rs5",
       "system_description": "2D homogeneous electron gas, N = 37 (37 up, 0 down), r_s = 5, square cell, Gamma point",
       "method": "FermiNet",
@@ -34,5 +35,6 @@
       "convention_factor": "0.5"
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

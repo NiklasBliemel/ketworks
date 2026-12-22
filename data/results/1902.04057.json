@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "1902.04057v3",
     "title": "Deep autoregressive models for the efficient variational simulation of many-body quantum systems",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "tfim-square-12x12-obc-h2",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 2 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 2; no constant shift",
       "method": "Neural autoregressive quantum state (NAQS)",
@@ -33,6 +34,7 @@
       "notes": "H = -J sum sigma^z_i sigma^z_j - Gamma sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries (Experiments); energy per site. Full Hilbert space, sampled autoregressively."
     },
     {
+      "id": "r2",
       "benchmark_id": "tfim-square-12x12-obc-h2p5",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 2.5 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 2.5; no constant shift",
       "method": "Neural autoregressive quantum state (NAQS)",
@@ -54,6 +56,7 @@
       "notes": "H = -J sum sigma^z_i sigma^z_j - Gamma sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries (Experiments); energy per site. Full Hilbert space, sampled autoregressively."
     },
     {
+      "id": "r3",
       "benchmark_id": "tfim-square-12x12-obc-h3",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 3 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 3; no constant shift",
       "method": "Neural autoregressive quantum state (NAQS)",
@@ -75,6 +78,7 @@
       "notes": "H = -J sum sigma^z_i sigma^z_j - Gamma sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries (Experiments); energy per site. Full Hilbert space, sampled autoregressively."
     },
     {
+      "id": "r4",
       "benchmark_id": "tfim-square-12x12-obc-h3p5",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 3.5 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 3.5; no constant shift",
       "method": "Neural autoregressive quantum state (NAQS)",
@@ -96,6 +100,7 @@
       "notes": "H = -J sum sigma^z_i sigma^z_j - Gamma sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries (Experiments); energy per site. Full Hilbert space, sampled autoregressively."
     },
     {
+      "id": "r5",
       "benchmark_id": "tfim-square-12x12-obc-h4",
       "system_description": "Transverse-field Ising, 12 × 12 · h/J = 4 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 4; no constant shift",
       "method": "Neural autoregressive quantum state (NAQS)",
@@ -117,6 +122,7 @@
       "notes": "H = -J sum sigma^z_i sigma^z_j - Gamma sum sigma^x_i with Pauli matrices, 12 x 12 lattice with open boundaries (Experiments); energy per site. Full Hilbert space, sampled autoregressively."
     },
     {
+      "id": "r6",
       "benchmark_id": "heisenberg-square-10x10-obc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · open · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Neural autoregressive quantum state (NAQS)",
@@ -138,6 +144,7 @@
       "notes": "The paper writes H = sum sigma_i · sigma_j with Pauli matrices, but the printed energies are per site in the S = sigma/2 convention of the instance: the QMC energies of the same table (-0.628656(2), -0.643531(2), Liu et al.) are the S = 1/2 values, so no convention factor is applied. Open boundaries; full Hilbert space sampled autoregressively (the ground state is the Sz = 0 singlet)."
     },
     {
+      "id": "r7",
       "benchmark_id": "heisenberg-square-16x16-obc-sz0",
       "system_description": "Heisenberg, 16 × 16 · J = 1 · open · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Neural autoregressive quantum state (NAQS)",
@@ -159,5 +166,6 @@
       "notes": "The paper writes H = sum sigma_i · sigma_j with Pauli matrices, but the printed energies are per site in the S = sigma/2 convention of the instance: the QMC energies of the same table (-0.628656(2), -0.643531(2), Liu et al.) are the S = 1/2 values, so no convention factor is applied. Open boundaries; full Hilbert space sampled autoregressively (the ground state is the Sz = 0 singlet)."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

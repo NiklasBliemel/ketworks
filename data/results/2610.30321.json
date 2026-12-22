@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2610.30321v3",
     "title": "Extreme competition between stripes and superconductivity in the hole-doped Hubbard model",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16 x 4 square-lattice cluster, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -33,6 +34,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: fermionic PEPS whose local tensors are generated from the whole configuration by a 16-block residual CNN (about 4.5M parameters), D = chi = 4, HOTRG contraction. Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "BCS backflow",
@@ -54,6 +56,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: symmetry-preserving backflow pairing state of Rende et al. (cited as Rende_arxiv26_SBP), det[n_up * f(n) * n_down], reimplemented with backflow features from a 16-block residual CNN instead of a transformer (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "BCS backflow",
@@ -75,6 +78,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: symmetry-preserving backflow pairing state of Rende et al. (cited as Rende_arxiv26_SBP), det[n_up * f(n) * n_down], reimplemented with backflow features from a 16-block residual CNN instead of a transformer (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Pfaffian backflow",
@@ -96,6 +100,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: Pfaffian generalization of the backflow pairing state, pf[n * f(n) * n], with backflow features from a 16-block residual CNN (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Pfaffian backflow",
@@ -117,6 +122,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: Pfaffian generalization of the backflow pairing state, pf[n * f(n) * n], with backflow features from a 16-block residual CNN (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural. v1 printed -0.75813(1); v3 prints the same state's energy with one more digit, -0.758130(6)."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -138,6 +144,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: fermionic PEPS whose local tensors are generated from the whole configuration by a 16-block residual CNN (about 4.5M parameters), D = chi = 4, HOTRG contraction. Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -159,6 +166,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: fermionic PEPS whose local tensors are generated from the whole configuration by a 16-block residual CNN (about 4.5M parameters), D = chi = 4, HOTRG contraction. Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "32 x 32 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "BCS backflow",
@@ -180,6 +188,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: symmetry-preserving backflow pairing state of Rende et al. (cited as Rende_arxiv26_SBP), det[n_up * f(n) * n_down], reimplemented with backflow features from a 16-block residual CNN instead of a transformer (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "32 x 32 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -201,6 +210,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: fermionic PEPS whose local tensors are generated from the whole configuration by a 16-block residual CNN (about 4.5M parameters), D = chi = 4, HOTRG contraction. Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Pfaffian backflow",
@@ -222,6 +232,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: Pfaffian generalization of the backflow pairing state, pf[n * f(n) * n], with backflow features from a 16-block residual CNN (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r11",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Pfaffian backflow",
@@ -243,6 +254,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: Pfaffian generalization of the backflow pairing state, pf[n * f(n) * n], with backflow features from a 16-block residual CNN (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r12",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -264,6 +276,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: fermionic PEPS whose local tensors are generated from the whole configuration by a 16-block residual CNN (about 4.5M parameters), D = chi = 4, HOTRG contraction. Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r13",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -285,6 +298,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: fermionic PEPS whose local tensors are generated from the whole configuration by a 16-block residual CNN (about 4.5M parameters), D = chi = 4, HOTRG contraction. Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r14",
       "benchmark_id": "hubbard-square-24x24-pbc-u8-tp-0p2-n504-sz0",
       "system_description": "24 x 24 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 504 electrons (252 up, 252 down), 1/8 hole doping",
       "method": "Pfaffian backflow",
@@ -306,6 +320,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: Pfaffian generalization of the backflow pairing state, pf[n * f(n) * n], with backflow features from a 16-block residual CNN (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r15",
       "benchmark_id": "hubbard-square-24x24-pbc-u8-tp-0p2-n504-sz0",
       "system_description": "24 x 24 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 504 electrons (252 up, 252 down), 1/8 hole doping",
       "method": "Pfaffian backflow",
@@ -327,6 +342,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: Pfaffian generalization of the backflow pairing state, pf[n * f(n) * n], with backflow features from a 16-block residual CNN (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural. v1 printed -0.74585(1); v3 prints the same state's energy with one more digit, -0.745849(9)."
     },
     {
+      "id": "r16",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-tp-0p2-n896-sz0",
       "system_description": "32 x 32 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "Pfaffian backflow",
@@ -348,6 +364,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: Pfaffian generalization of the backflow pairing state, pf[n * f(n) * n], with backflow features from a 16-block residual CNN (about 1.2M parameters). Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural. v1 printed -0.74569(1); v3 prints the same state's energy with one more digit, -0.745686(7)."
     },
     {
+      "id": "r17",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-tp-0p2-n896-sz0",
       "system_description": "32 x 32 square lattice, periodic in both directions; t-t' Hubbard model, U/t = 8, t'/t = -0.2; 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -369,6 +386,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: fermionic PEPS whose local tensors are generated from the whole configuration by a 16-block residual CNN (about 4.5M parameters), D = chi = 4, HOTRG contraction. Energies and variances are unclipped measurements on the final state (SM Sec. \"Hyperparameters and details\"; rows marked with a dagger, which are averages over the last optimization steps, are not entered). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N, per site like the energy. N_up = N_down is inferred from the spin-inversion symmetry used in the projection and from the particle-number-conserving sampler; the paper states only 1/8 hole doping. The literature rows of the same table (HFPS, ACE, SCALE, NNBF, transformer backflow, VAFQMC, BCS backflow of Rende et al.) are quoted values and are not entered from this paper; the pure fPEPS rows are not neural."
     },
     {
+      "id": "r18",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-n896-sz0",
       "system_description": "32 x 32 square lattice, periodic in both directions; Hubbard model, U/t = 8, t' = 0; 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -390,6 +408,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: NN-GPEPS (Chi et al.), a residual CNN generating the site blocks of a fermionic Gaussian PEPS with N_v = 3 virtual modes per leg, contracted by sparse Pfaffian elimination (hybrid neural/tensor network). Energies are measurements on the final state with FP32 CNN evaluation and Gaussian tensor-network contraction (SM Sec. sm_gpeps_measurements). Rows without a citation in Table tab:sm_energy are the authors' own states (table caption); this NN-GPEPS row first appears in v3. The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N. N_up = N_down is inferred from the spin-inversion symmetry and the particle-number-conserving sampler; the paper states only 1/8 hole doping."
     },
     {
+      "id": "r19",
       "benchmark_id": "hubbard-square-12x12-pbc-u8-tp-0p2-n126-sz0",
       "system_description": "12 x 12 square lattice, periodic in both directions; Hubbard model, U/t = 8, t'/t = -0.2; 126 electrons (63 up, 63 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -411,6 +430,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: NN-GPEPS (Chi et al.), a residual CNN generating the site blocks of a fermionic Gaussian PEPS with N_v = 3 virtual modes per leg, contracted by sparse Pfaffian elimination (hybrid neural/tensor network). Energies are measurements on the final state with FP32 CNN evaluation and Gaussian tensor-network contraction (SM Sec. sm_gpeps_measurements). Rows without a citation in Table tab:sm_energy are the authors' own states (table caption); this NN-GPEPS row first appears in v3. The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N. N_up = N_down is inferred from the spin-inversion symmetry and the particle-number-conserving sampler; the paper states only 1/8 hole doping."
     },
     {
+      "id": "r20",
       "benchmark_id": "hubbard-square-12x12-pbc-u8-tp-0p2-n126-sz0",
       "system_description": "12 x 12 square lattice, periodic in both directions; Hubbard model, U/t = 8, t'/t = -0.2; 126 electrons (63 up, 63 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -432,6 +452,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: NN-GPEPS (Chi et al.), a residual CNN generating the site blocks of a fermionic Gaussian PEPS with N_v = 3 virtual modes per leg, contracted by sparse Pfaffian elimination (hybrid neural/tensor network). Energies are measurements on the final state with FP32 CNN evaluation and Gaussian tensor-network contraction (SM Sec. sm_gpeps_measurements). Rows without a citation in Table tab:sm_energy are the authors' own states (table caption); this NN-GPEPS row first appears in v3. The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N. N_up = N_down is inferred from the spin-inversion symmetry and the particle-number-conserving sampler; the paper states only 1/8 hole doping. For this 12 x 12 state the singlet sector requires the spin-inversion character omega_Z = -1 (SM Sec. sm_symm); the same value is printed in Table tab:sm_gpeps_competing."
     },
     {
+      "id": "r21",
       "benchmark_id": "hubbard-square-16x16-pbc-u8-tp-0p2-n224-sz0",
       "system_description": "16 x 16 square lattice, periodic in both directions; Hubbard model, U/t = 8, t'/t = -0.2; 224 electrons (112 up, 112 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -453,6 +474,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: NN-GPEPS (Chi et al.), a residual CNN generating the site blocks of a fermionic Gaussian PEPS with N_v = 3 virtual modes per leg, contracted by sparse Pfaffian elimination (hybrid neural/tensor network). Energies are measurements on the final state with FP32 CNN evaluation and Gaussian tensor-network contraction (SM Sec. sm_gpeps_measurements). Rows without a citation in Table tab:sm_energy are the authors' own states (table caption); this NN-GPEPS row first appears in v3. The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N. N_up = N_down is inferred from the spin-inversion symmetry and the particle-number-conserving sampler; the paper states only 1/8 hole doping."
     },
     {
+      "id": "r22",
       "benchmark_id": "hubbard-square-24x24-pbc-u8-tp-0p2-n504-sz0",
       "system_description": "24 x 24 square lattice, periodic in both directions; Hubbard model, U/t = 8, t'/t = -0.2; 504 electrons (252 up, 252 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -474,6 +496,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: NN-GPEPS (Chi et al.), a residual CNN generating the site blocks of a fermionic Gaussian PEPS with N_v = 3 virtual modes per leg, contracted by sparse Pfaffian elimination (hybrid neural/tensor network). Energies are measurements on the final state with FP32 CNN evaluation and Gaussian tensor-network contraction (SM Sec. sm_gpeps_measurements). Rows without a citation in Table tab:sm_energy are the authors' own states (table caption); this NN-GPEPS row first appears in v3. The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N. N_up = N_down is inferred from the spin-inversion symmetry and the particle-number-conserving sampler; the paper states only 1/8 hole doping. The L = 8n branch is the period-8 striped state obtained by transferring 16 x 16 weights (SM Sec. sm_gpeps_competing); same value in Table tab:sm_gpeps_competing."
     },
     {
+      "id": "r23",
       "benchmark_id": "hubbard-square-24x24-pbc-u8-tp-0p2-n504-sz0",
       "system_description": "24 x 24 square lattice, periodic in both directions; Hubbard model, U/t = 8, t'/t = -0.2; 504 electrons (252 up, 252 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -495,6 +518,7 @@
       "notes": "Printed as E/N in units of t for H = -t sum_<ij>,s (c+c + h.c.) - t' sum_<<ij>>,s (c+c + h.c.) + U sum n_up n_down with PBC (main text Eq. 1); this convention matches the instance, including the sign of t'. Ansatz: NN-GPEPS (Chi et al.), a residual CNN generating the site blocks of a fermionic Gaussian PEPS with N_v = 3 virtual modes per leg, contracted by sparse Pfaffian elimination (hybrid neural/tensor network). Energies are measurements on the final state with FP32 CNN evaluation and Gaussian tensor-network contraction (SM Sec. sm_gpeps_measurements). Rows without a citation in Table tab:sm_energy are the authors' own states (table caption); this NN-GPEPS row first appears in v3. The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified. The variance is the printed sigma^2/N. N_up = N_down is inferred from the spin-inversion symmetry and the particle-number-conserving sampler; the paper states only 1/8 hole doping. The L = 6n branch is the nearly uniform superconducting state obtained by transferring 12 x 12 weights, higher in energy than the L = 8n branch (SM Sec. sm_gpeps_competing); same value in Table tab:sm_gpeps_competing."
     },
     {
+      "id": "r24",
       "benchmark_id": "hubbard-square-32x32-pbc-u8-tp-0p2-n896-sz0",
       "system_description": "32 x 32 square lattice, periodic in both directions; Hubbard model, U/t = 8, t'/t = -0.2; 896 electrons (448 up, 448 down), 1/8 hole doping",
       "method": "NN-GPEPS (neural-network Gaussian PEPS)",
@@ -520,5 +544,6 @@
     "Not entered: the unprojected 16x4 NN-fPEPS and the unprojected 32x32 rows, marked with a dagger in Table tab:sm_energy, are averages over the last 50 to 100 optimization steps rather than measurements and carry no error bar.",
     "Not entered: the zero-variance extrapolation -0.76722(6) on 16x4 and the pure-fPEPS bond-dimension extrapolation -0.7602(14) on 16x16 are extrapolations; the pure fPEPS (D = 16) energy -0.7545(15) is not a neural state. The two fPEPS values are recorded as references in data/references/hubbard-square-lattice.json; the zero-variance extrapolation of an NQS is not.",
     "v3 (2026-12-07) adds NN-GPEPS rows. Not entered: NN-GPEPS rows marked with a dagger (training averages, no error bar); the 16x16 t' = 0 NN-GPEPS rows and the NN-GPEPS zero-variance extrapolation, which are quoted from Chi et al. (arXiv:2611.26604, already on Ketboard); and the newly quoted MR-nVAFQMC and VPQMC rows (projector methods, other papers). The file was repinned from v1 to v3: all v1 values are unchanged in v3, three of them now printed with one more digit."
-  ]
+  ],
+  "data": []
 }

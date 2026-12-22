@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2605.13807v1",
     "title": "Parallel Scan Recurrent Neural Quantum States for Scalable Variational Monte Carlo",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-square-10x10-obc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -33,6 +34,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2 (Sec. 'Square Lattice Heisenberg model'). The caption gives about 7.1 million parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. The magnetization sector is not stated."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-square-16x16-obc-sz0",
       "system_description": "Heisenberg, 16 × 16 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -54,6 +56,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2 (Sec. 'Square Lattice Heisenberg model'). The caption gives about 7.1 million parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. The magnetization sector is not stated."
     },
     {
+      "id": "r3",
       "benchmark_id": "heisenberg-square-6x6-obc-sz0",
       "system_description": "Heisenberg, 6 × 6 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -75,6 +78,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r4",
       "benchmark_id": "heisenberg-square-8x8-obc-sz0",
       "system_description": "Heisenberg, 8 × 8 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -96,6 +100,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r5",
       "benchmark_id": "heisenberg-square-10x10-obc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -117,6 +122,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r6",
       "benchmark_id": "heisenberg-square-12x12-obc-sz0",
       "system_description": "Heisenberg, 12 × 12 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -138,6 +144,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r7",
       "benchmark_id": "heisenberg-square-14x14-obc-sz0",
       "system_description": "Heisenberg, 14 × 14 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -159,6 +166,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r8",
       "benchmark_id": "heisenberg-square-16x16-obc-sz0",
       "system_description": "Heisenberg, 16 × 16 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -180,6 +188,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r9",
       "benchmark_id": "heisenberg-square-18x18-obc-sz0",
       "system_description": "Heisenberg, 18 × 18 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -201,6 +210,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r10",
       "benchmark_id": "heisenberg-square-20x20-obc-sz0",
       "system_description": "Heisenberg, 20 × 20 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -222,6 +232,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r11",
       "benchmark_id": "heisenberg-square-24x24-obc-sz0",
       "system_description": "Heisenberg, 24 × 24 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -243,6 +254,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r12",
       "benchmark_id": "heisenberg-square-22x22-obc-sz0",
       "system_description": "Heisenberg, 22 × 22 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -264,6 +276,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r13",
       "benchmark_id": "heisenberg-square-26x26-obc-sz0",
       "system_description": "Heisenberg, 26 × 26 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -285,6 +298,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r14",
       "benchmark_id": "heisenberg-square-28x28-obc-sz0",
       "system_description": "Heisenberg, 28 × 28 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -306,6 +320,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r15",
       "benchmark_id": "heisenberg-square-30x30-obc-sz0",
       "system_description": "Heisenberg, 30 × 30 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -327,6 +342,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. No QMC energy is printed for this size. The magnetization sector is not stated."
     },
     {
+      "id": "r16",
       "benchmark_id": "heisenberg-square-32x32-obc-sz0",
       "system_description": "Heisenberg, 32 × 32 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -348,6 +364,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r17",
       "benchmark_id": "heisenberg-square-36x36-obc-sz0",
       "system_description": "Heisenberg, 36 × 36 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -369,6 +386,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. No QMC energy is printed for this size. The magnetization sector is not stated."
     },
     {
+      "id": "r18",
       "benchmark_id": "heisenberg-square-40x40-obc-sz0",
       "system_description": "Heisenberg, 40 × 40 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -390,6 +408,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. No QMC energy is printed for this size. The magnetization sector is not stated."
     },
     {
+      "id": "r19",
       "benchmark_id": "heisenberg-square-44x44-obc-sz0",
       "system_description": "Heisenberg, 44 × 44 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -411,6 +430,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. No QMC energy is printed for this size. The magnetization sector is not stated."
     },
     {
+      "id": "r20",
       "benchmark_id": "heisenberg-square-46x46-obc-sz0",
       "system_description": "Heisenberg, 46 × 46 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -432,6 +452,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. No QMC energy is printed for this size. The magnetization sector is not stated."
     },
     {
+      "id": "r21",
       "benchmark_id": "heisenberg-square-48x48-obc-sz0",
       "system_description": "Heisenberg, 48 × 48 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -453,6 +474,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. Above the QMC energy printed in the same row. The magnetization sector is not stated."
     },
     {
+      "id": "r22",
       "benchmark_id": "heisenberg-square-50x50-obc-sz0",
       "system_description": "Heisenberg, 50 × 50 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -474,6 +496,7 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. No QMC energy is printed for this size. The magnetization sector is not stated."
     },
     {
+      "id": "r23",
       "benchmark_id": "heisenberg-square-52x52-obc-sz0",
       "system_description": "Heisenberg, 52 × 52 · J = 1 · open · Sz = 0. H = sum_<ij> S_i · S_j; S = sigma/2",
       "method": "2D minGRU (parallel-scan recurrent NQS)",
@@ -495,5 +518,6 @@
       "notes": "Open boundaries, H = sum S_i · S_j with S = sigma/2. The caption gives about 800,000 parameters. The positive recurrent amplitude is combined with the Marshall sign rule, exact for this model, as for the other recurrent-network entries on these instances. No QMC energy is printed for this size. The magnetization sector is not stated."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

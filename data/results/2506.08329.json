@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2506.08329v3",
     "title": "Neuralized Fermionic Tensor Networks for Quantum Many-Body Systems",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-square-4x4-obc-u8-n16-sz0",
       "system_description": "4x4 square lattice, open boundaries; U/t = 8; half filling, 16 electrons (8 up, 8 down)",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -33,6 +34,7 @@
       "notes": "Printed as energy ± error (for example -0.42535\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-square-4x4-obc-u8-n16-sz0",
       "system_description": "4x4 square lattice, open boundaries; U/t = 8; half filling, 16 electrons (8 up, 8 down)",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -54,6 +56,7 @@
       "notes": "Printed as energy ± error (for example -0.42541\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-4x4-obc-u8-n16-sz0",
       "system_description": "4x4 square lattice, open boundaries; U/t = 8; half filling, 16 electrons (8 up, 8 down)",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -75,6 +78,7 @@
       "notes": "Printed as energy ± error (for example -0.42551\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-4x4-obc-u8-n14-sz0",
       "system_description": "4x4 square lattice, open boundaries; U/t = 8; 14 electrons (7 up, 7 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -96,6 +100,7 @@
       "notes": "Printed as energy ± error (for example -0.6247\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-4x4-obc-u8-n14-sz0",
       "system_description": "4x4 square lattice, open boundaries; U/t = 8; 14 electrons (7 up, 7 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -117,6 +122,7 @@
       "notes": "Printed as energy ± error (for example -0.6301\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-4x4-obc-u8-n14-sz0",
       "system_description": "4x4 square lattice, open boundaries; U/t = 8; 14 electrons (7 up, 7 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -138,6 +144,7 @@
       "notes": "Printed as energy ± error (for example -0.63215\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-4x4-obc-u8-n14-sz0",
       "system_description": "4x4 square lattice, open boundaries; U/t = 8; 14 electrons (7 up, 7 down), 1/8 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -159,6 +166,7 @@
       "notes": "Printed as energy ± error (for example -0.63231\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-6x6-obc-u8-n32-sz0",
       "system_description": "6x6 square lattice, open boundaries; U/t = 8; 32 electrons (16 up, 16 down), 1/9 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -180,6 +188,7 @@
       "notes": "Printed as energy ± error (for example -0.6370\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-6x6-obc-u8-n32-sz0",
       "system_description": "6x6 square lattice, open boundaries; U/t = 8; 32 electrons (16 up, 16 down), 1/9 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -201,6 +210,7 @@
       "notes": "Printed as energy ± error (for example -0.6503\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-square-6x6-obc-u8-n32-sz0",
       "system_description": "6x6 square lattice, open boundaries; U/t = 8; 32 electrons (16 up, 16 down), 1/9 hole doping",
       "method": "Neural-network fermionic PEPS (NN-fPEPS)",
@@ -222,6 +232,7 @@
       "notes": "Printed as energy ± error (for example -0.6535\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r11",
       "benchmark_id": "hubbard-chain-24-obc-u8-n20-sz0",
       "system_description": "chain of 24 sites, open boundaries; U/t = 8; 20 electrons (10 up, 10 down), 1/6 hole doping",
       "method": "Neural-network fermionic MPS (NN-fMPS)",
@@ -243,6 +254,7 @@
       "notes": "Printed as energy ± error (for example -0.56143\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r12",
       "benchmark_id": "hubbard-chain-24-obc-u8-n20-sz0",
       "system_description": "chain of 24 sites, open boundaries; U/t = 8; 20 electrons (10 up, 10 down), 1/6 hole doping",
       "method": "Neural-network fermionic MPS (NN-fMPS)",
@@ -264,6 +276,7 @@
       "notes": "Printed as energy ± error (for example -0.56212\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r13",
       "benchmark_id": "hubbard-chain-24-obc-u8-n20-sz0",
       "system_description": "chain of 24 sites, open boundaries; U/t = 8; 20 electrons (10 up, 10 down), 1/6 hole doping",
       "method": "Neural-network fermionic MPS (NN-fMPS)",
@@ -285,5 +298,6 @@
       "notes": "Printed as energy ± error (for example -0.56244\\pm ...); the energy token is the number and the uncertainty the printed ± value. A hybrid of a fermionic tensor network and a neural network. The pure fPEPS/fMPS rows of the same table are tensor-network results, and the NN backflow baselines in the caption have no error bars. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

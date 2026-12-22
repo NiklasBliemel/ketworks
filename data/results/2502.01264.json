@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2502.01264v2",
     "title": "Generalized Lanczos method for systematic optimization of neural-network quantum states",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Amplitude CNN with Marshall sign",
@@ -33,6 +34,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r2",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -54,6 +56,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -75,6 +78,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -96,6 +100,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "Amplitude CNN with Marshall sign",
@@ -117,6 +122,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -138,6 +144,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -159,6 +166,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r8",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -180,6 +188,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r9",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.6 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "Amplitude CNN with Marshall sign",
@@ -201,6 +210,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r10",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.6 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -222,6 +232,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r11",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.6 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -243,6 +254,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r12",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.6 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -264,6 +276,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r13",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -285,6 +298,7 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     },
     {
+      "id": "r14",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "NQS Lanczos superposition",
@@ -306,5 +320,6 @@
       "notes": "Spin-1/2 J1-J2 model on L x L square lattices. The boundary conditions are not stated; they are periodic: the ED energies printed in the same table are those of the 6 x 6 torus (Schulz et al.), and the 10 x 10 comparison is with the torus energy of MinSR. The sign networks are trained by supervised learning and the initial state uses the Marshall sign rule; in VMCL only the amplitude networks are optimized. The 10 x 10 SLL (p = 0) states are the aCNN states of arXiv:2308.09664 by the same authors and are recorded there."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

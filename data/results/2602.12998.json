@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2602.12998v2",
     "title": "Variational study of the magnetization plateaus in the spin-1/2 kagome Heisenberg antiferromagnet: An approach from vision transformer neural quantum states",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz18",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 18. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -33,6 +34,7 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-kagome-9x9-pbc-sz40p5",
       "system_description": "Heisenberg, 9 × 9 cells · 243 sites · J = 1 · periodic · Sz = 40.5. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -54,6 +56,7 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     },
     {
+      "id": "r3",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz30",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 30. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -75,6 +78,7 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     },
     {
+      "id": "r4",
       "benchmark_id": "heisenberg-kagome-9x9-pbc-sz67p5",
       "system_description": "Heisenberg, 9 × 9 cells · 243 sites · J = 1 · periodic · Sz = 67.5. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -96,6 +100,7 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     },
     {
+      "id": "r5",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz6",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 6. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -117,6 +122,7 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     },
     {
+      "id": "r6",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz6",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 6. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -138,6 +144,7 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     },
     {
+      "id": "r7",
       "benchmark_id": "heisenberg-kagome-9x9-pbc-sz13p5",
       "system_description": "Heisenberg, 9 × 9 cells · 243 sites · J = 1 · periodic · Sz = 13.5. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -159,6 +166,7 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     },
     {
+      "id": "r8",
       "benchmark_id": "heisenberg-kagome-9x9-pbc-sz13p5",
       "system_description": "Heisenberg, 9 × 9 cells · 243 sites · J = 1 · periodic · Sz = 13.5. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Vision transformer",
@@ -180,5 +188,6 @@
       "notes": "Heisenberg model Eq. (1) at zero field, spin-1/2, J = 1; kagome rhombic torus of L x L cells (N = 3 L^2) with periodic boundaries; the magnetization is m = 2 Sz / N and Monte Carlo sampling stays within the fixed Sz sector (Secs. II-IV, Appendix on imprinting). ViT with d = 160, n_h = 40, l = 4."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

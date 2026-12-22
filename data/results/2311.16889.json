@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2311.16889v4",
     "title": "Transformer Wave Function for two dimensional frustrated magnets: emergence of a Spin-Liquid Phase in the Shastry-Sutherland Model",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "shastry-sutherland-square-6x6-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 6 × 6 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -33,6 +34,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 2 layers. Above the exact energy -0.4517531 given in the same caption."
     },
     {
+      "id": "r2",
       "benchmark_id": "shastry-sutherland-square-6x6-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 6 × 6 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -54,6 +56,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 4 layers. Above the exact energy -0.4517531 given in the same caption."
     },
     {
+      "id": "r3",
       "benchmark_id": "shastry-sutherland-square-6x6-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 6 × 6 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -75,6 +78,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 8 layers. Above the exact energy -0.4517531 given in the same caption."
     },
     {
+      "id": "r4",
       "benchmark_id": "shastry-sutherland-square-8x8-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 8 × 8 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -96,6 +100,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 2 layers."
     },
     {
+      "id": "r5",
       "benchmark_id": "shastry-sutherland-square-8x8-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 8 × 8 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -117,6 +122,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 4 layers."
     },
     {
+      "id": "r6",
       "benchmark_id": "shastry-sutherland-square-8x8-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 8 × 8 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -138,6 +144,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 8 layers."
     },
     {
+      "id": "r7",
       "benchmark_id": "shastry-sutherland-square-10x10-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 10 × 10 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -159,6 +166,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 2 layers."
     },
     {
+      "id": "r8",
       "benchmark_id": "shastry-sutherland-square-10x10-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 10 × 10 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -180,6 +188,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 4 layers."
     },
     {
+      "id": "r9",
       "benchmark_id": "shastry-sutherland-square-10x10-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 10 × 10 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -201,6 +210,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 8 layers. Quoted as -0.449329(1) in the comparison row of arXiv:2505.03466v2 (tab:benchmark)."
     },
     {
+      "id": "r10",
       "benchmark_id": "shastry-sutherland-square-12x12-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 12 × 12 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -222,6 +232,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 2 layers."
     },
     {
+      "id": "r11",
       "benchmark_id": "shastry-sutherland-square-12x12-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 12 × 12 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -243,6 +254,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 4 layers."
     },
     {
+      "id": "r12",
       "benchmark_id": "shastry-sutherland-square-12x12-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 12 × 12 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -264,6 +276,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 8 layers."
     },
     {
+      "id": "r13",
       "benchmark_id": "shastry-sutherland-square-14x14-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 14 × 14 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -285,6 +298,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 2 layers."
     },
     {
+      "id": "r14",
       "benchmark_id": "shastry-sutherland-square-14x14-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 14 × 14 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -306,6 +320,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 4 layers."
     },
     {
+      "id": "r15",
       "benchmark_id": "shastry-sutherland-square-14x14-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 14 × 14 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -327,6 +342,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. Factored multi-head attention with h = 12 heads and embedding dimension d = 72 (Sec. Benchmarks), n_l = 8 layers."
     },
     {
+      "id": "r16",
       "benchmark_id": "shastry-sutherland-square-16x16-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 16 × 16 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -348,6 +364,7 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. For L = 16 and 18 the attention is local, with a window of 5 x 5 patches, h = 12, d = 72 and n_l = 8 (appendix 'Study of large lattice sizes')."
     },
     {
+      "id": "r17",
       "benchmark_id": "shastry-sutherland-square-18x18-pbc-j0p8-sz0",
       "system_description": "Shastry–Sutherland, 18 × 18 · J/J′ = 0.8 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j + J' sum_dimers S_i · S_j; spin-1/2 operators S = sigma/2; J' = 1; J = 0.8; no constant shift",
       "method": "Vision transformer",
@@ -369,5 +386,6 @@
       "notes": "The caption of table:energies states: 'The Monte Carlo error due to finite sampling effects is on the last digit.' Recorded as one unit in the last printed digit, with its meaning unspecified (decision P1 of 2026-11-02). S = 1/2 operators on the L x L square lattice with periodic boundaries (Eq. SS_hamiltonian); all ground-state calculations are at Sz = 0 (Sec. Results). The ViT state is summed over the point group of the empty plaquette, C4 rotations and the diagonal reflection (Eq. symm_psi, appendix 'Lattice and symmetries'). The paper puts an empty plaquette at the origin; its dimer pattern is that of the instance translated by one lattice spacing. For L = 16 and 18 the attention is local, with a window of 5 x 5 patches, h = 12, d = 72 and n_l = 8 (appendix 'Study of large lattice sizes')."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

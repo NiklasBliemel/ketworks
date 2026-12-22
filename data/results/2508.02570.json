@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2508.02570v2",
     "title": "Neural Scaling Laws Surpass Chemical Accuracy for the Many-Electron Schrödinger Equation",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-cyclobutadiene-rectangle-s0",
       "system_description": "Cyclobutadiene, rectangular (D2h) minimum of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "LapNet",
@@ -34,6 +35,7 @@
       "notes": "Network (4, 256, 4, 32): 4 layers, 256 hidden dimensions, 4 attention heads, 32 determinants. Geometry not printed; the paper compares its barrier with the PauliNet and FermiNet values (Supplementary Table 8), which were computed at the Bhaskaran-Nair et al. (2008) geometries, and the LapNet code used here ships the same coordinates as the FermiNet repository, which is an inference. Printed with thin spaces, e.g. '−154.686 06(3)'. The larger networks of Supplementary Table 7 have no error bars and 'LAVA-SE' is a scaling-law extrapolation; neither is recorded."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-cyclobutadiene-rectangle-s0",
       "system_description": "Cyclobutadiene, rectangular (D2h) minimum of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "LapNet",
@@ -55,6 +57,7 @@
       "notes": "Network (4, 256, 4, 32): 4 layers, 256 hidden dimensions, 4 attention heads, 32 determinants. Geometry not printed; the paper compares its barrier with the PauliNet and FermiNet values (Supplementary Table 8), which were computed at the Bhaskaran-Nair et al. (2008) geometries, and the LapNet code used here ships the same coordinates as the FermiNet repository, which is an inference. Printed with thin spaces, e.g. '−154.686 06(3)'. The larger networks of Supplementary Table 7 have no error bars and 'LAVA-SE' is a scaling-law extrapolation; neither is recorded."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-cyclobutadiene-square-s0",
       "system_description": "Cyclobutadiene, square (D4h) transition state of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "LapNet",
@@ -76,6 +79,7 @@
       "notes": "Network (4, 256, 4, 32): 4 layers, 256 hidden dimensions, 4 attention heads, 32 determinants. Geometry not printed; the paper compares its barrier with the PauliNet and FermiNet values (Supplementary Table 8), which were computed at the Bhaskaran-Nair et al. (2008) geometries, and the LapNet code used here ships the same coordinates as the FermiNet repository, which is an inference. Printed with thin spaces, e.g. '−154.686 06(3)'. The larger networks of Supplementary Table 7 have no error bars and 'LAVA-SE' is a scaling-law extrapolation; neither is recorded."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-cyclobutadiene-square-s0",
       "system_description": "Cyclobutadiene, square (D4h) transition state of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "LapNet",
@@ -97,6 +101,7 @@
       "notes": "Network (4, 256, 4, 32): 4 layers, 256 hidden dimensions, 4 attention heads, 32 determinants. Geometry not printed; the paper compares its barrier with the PauliNet and FermiNet values (Supplementary Table 8), which were computed at the Bhaskaran-Nair et al. (2008) geometries, and the LapNet code used here ships the same coordinates as the FermiNet repository, which is an inference. Printed with thin spaces, e.g. '−154.686 06(3)'. The larger networks of Supplementary Table 7 have no error bars and 'LAVA-SE' is a scaling-law extrapolation; neither is recorded."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-ne-isolated-atom-s0",
       "system_description": "Ne atom, all electrons, clamped point nucleus, 5 up and 5 down electrons",
       "method": "LapNet",
@@ -118,6 +123,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 5, N_down = 5: not printed, but the 1S ground term of Ne lies only in this sector (up to the mirror N_up <-> N_down). Printed with a thin space, '−128.937 943(7)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-na-isolated-atom-s1",
       "system_description": "Na atom, all electrons, clamped point nucleus, 6 up and 5 down electrons",
       "method": "LapNet",
@@ -139,6 +145,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 6, N_down = 5: not printed, but the 2S ground term of Na lies only in this sector (up to the mirror N_up <-> N_down). Printed with a thin space, '−162.255 09(9)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-mg-isolated-atom-s0",
       "system_description": "Mg atom, all electrons, clamped point nucleus, 6 up and 6 down electrons",
       "method": "LapNet",
@@ -160,6 +167,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 6, N_down = 6: not printed, but the 1S ground term of Mg lies only in this sector (up to the mirror N_up <-> N_down). Printed with a thin space, '−200.053 59(1)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-al-isolated-atom-s1",
       "system_description": "Al atom, all electrons, clamped point nucleus, 7 up and 6 down electrons",
       "method": "LapNet",
@@ -181,6 +189,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 7, N_down = 6: not printed, but the 2P ground term of Al lies only in this sector (up to the mirror N_up <-> N_down). Printed with a thin space, '−242.346 87(2)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-si-isolated-atom-s2",
       "system_description": "Si atom, all electrons, clamped point nucleus, 8 up and 6 down electrons",
       "method": "LapNet",
@@ -202,6 +211,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 8, N_down = 6 (M_S = S of the 3P ground term of Si): not printed; inferred as the high-spin sector that the FermiNet-family code assigns (Hund's rule). A calculation in a lower M_S sector has the same exact energy but is another instance. Printed with a thin space, '−289.359 43(2)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-p-isolated-atom-s3",
       "system_description": "P atom, all electrons, clamped point nucleus, 9 up and 6 down electrons",
       "method": "LapNet",
@@ -223,6 +233,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 9, N_down = 6 (M_S = S of the 4S ground term of P): not printed; inferred as the high-spin sector that the FermiNet-family code assigns (Hund's rule). A calculation in a lower M_S sector has the same exact energy but is another instance. Printed with a thin space, '−341.259 25(2)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-s-isolated-atom-s2",
       "system_description": "S atom, all electrons, clamped point nucleus, 9 up and 7 down electrons",
       "method": "LapNet",
@@ -244,6 +255,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 9, N_down = 7 (M_S = S of the 3P ground term of S): not printed; inferred as the high-spin sector that the FermiNet-family code assigns (Hund's rule). A calculation in a lower M_S sector has the same exact energy but is another instance. Printed with a thin space, '−398.110 87(3)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-cl-isolated-atom-s1",
       "system_description": "Cl atom, all electrons, clamped point nucleus, 9 up and 8 down electrons",
       "method": "LapNet",
@@ -265,6 +277,7 @@
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 9, N_down = 8: not printed, but the 2P ground term of Cl lies only in this sector (up to the mirror N_up <-> N_down). Printed with a thin space, '−460.150 45(4)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-ar-isolated-atom-s0",
       "system_description": "Ar atom, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "LapNet",
@@ -285,5 +298,6 @@
       "parameter_count": null,
       "notes": "Network (4, 512, 8, 128): 4 layers, 512 hidden dimensions, 8 attention heads, 128 determinants (Supplementary Sec. on period-3 atoms). N_up = 9, N_down = 9: not printed, but the 1S ground term of Ar lies only in this sector (up to the mirror N_up <-> N_down). Printed with a thin space, '−527.544 07(5)'. The 'Expt. Derived' column is the Chakravorty et al. estimate."
     }
-  ]
+  ],
+  "data": []
 }

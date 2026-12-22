@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2010.05316v2",
     "title": "Convergence to the fixed-node limit in deep variational Monte Carlo",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-h2-r-1p4-bohr-s0",
       "system_description": "H₂ at R = 1.4 bohr, all electrons, singlet (1 up, 1 down), clamped nuclei",
       "method": "PauliNet",
@@ -34,6 +35,7 @@
       "notes": "H2 at d = 1.4 (bohr: the exact energy -1.1744748 of Kolos and Wolniewicz printed in the same row is for 1.4 bohr). Singlet, N_up = N_down = 1. The He row of the same table, printed without its minus sign, is recorded with the sign restored (decision P8, 2026-11-02)."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-h2o-r-0p9572-a-angle-104p5-s0",
       "system_description": "H₂O at r = 0.9572 Å, angle 104.5°, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "PauliNet",
@@ -55,6 +57,7 @@
       "notes": "Geometry: Table 'Geometries of test systems' (angstrom): O (0, 0, 0), H (+-0.75695, 0.58588, 0), i.e. r = 0.9572 angstrom and angle 104.5 degrees. Singlet, N_up = N_down = 5. The other rows of Table III and IV are other methods."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-h2o-r-0p9572-a-angle-104p5-s0",
       "system_description": "H₂O at r = 0.9572 Å, angle 104.5°, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "PauliNet",
@@ -76,6 +79,7 @@
       "notes": "Geometry: Table 'Geometries of test systems' (angstrom): O (0, 0, 0), H (+-0.75695, 0.58588, 0), i.e. r = 0.9572 angstrom and angle 104.5 degrees. Singlet, N_up = N_down = 5. The other rows of Table III and IV are other methods."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-h2o-r-0p9572-a-angle-104p5-s0",
       "system_description": "H₂O at r = 0.9572 Å, angle 104.5°, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "PauliNet",
@@ -97,6 +101,7 @@
       "notes": "Geometry: Table 'Geometries of test systems' (angstrom): O (0, 0, 0), H (+-0.75695, 0.58588, 0), i.e. r = 0.9572 angstrom and angle 104.5 degrees. Singlet, N_up = N_down = 5. The other rows of Table III and IV are other methods."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-h2o-r-0p9572-a-angle-104p5-s0",
       "system_description": "H₂O at r = 0.9572 Å, angle 104.5°, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "PauliNet",
@@ -118,6 +123,7 @@
       "notes": "Geometry: Table 'Geometries of test systems' (angstrom): O (0, 0, 0), H (+-0.75695, 0.58588, 0), i.e. r = 0.9572 angstrom and angle 104.5 degrees. Singlet, N_up = N_down = 5. The other rows of Table III and IV are other methods."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-h2o-r-0p9572-a-angle-104p5-s0",
       "system_description": "H₂O at r = 0.9572 Å, angle 104.5°, all electrons, singlet (5 up, 5 down), clamped nuclei",
       "method": "PauliNet",
@@ -139,6 +145,7 @@
       "notes": "Geometry: Table 'Geometries of test systems' (angstrom): O (0, 0, 0), H (+-0.75695, 0.58588, 0), i.e. r = 0.9572 angstrom and angle 104.5 degrees. Singlet, N_up = N_down = 5. The other rows of Table III and IV are other methods."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-he-isolated-atom-s0",
       "system_description": "He atom, all electrons, clamped point nucleus, 1 up and 1 down electrons",
       "method": "PauliNet",
@@ -159,5 +166,6 @@
       "parameter_count": null,
       "notes": "Printed as '2.90372(1)', without the minus sign, which is restored (decision P8, 2026-11-02): the bound atom's total energy is negative, the exact energy in the same row is -2.9037247 and the row gives 99.98(2)% of the correlation energy. Singlet, N_up = N_down = 1 (two-electron closed-shell, node-less ground state; Results)."
     }
-  ]
+  ],
+  "data": []
 }

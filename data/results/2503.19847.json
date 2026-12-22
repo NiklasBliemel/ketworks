@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2503.19847v2",
     "title": "Ab-initio simulation of excited-state potential energy surfaces with transferable deep quantum Monte Carlo",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-ethene-barbatti-torsion-0-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 0 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -34,6 +35,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-ethene-barbatti-torsion-15-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 15 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -55,6 +57,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-ethene-barbatti-torsion-30-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 30 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -76,6 +79,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-ethene-barbatti-torsion-45-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 45 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -97,6 +101,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-ethene-barbatti-torsion-60-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 60 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -118,6 +123,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-ethene-barbatti-torsion-70-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 70 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -139,6 +145,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-ethene-barbatti-torsion-80-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 80 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -160,6 +167,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-ethene-barbatti-torsion-85-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 85 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -181,6 +189,7 @@
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-ethene-barbatti-torsion-90-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 90 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "DeepQMC",
@@ -201,5 +210,6 @@
       "parameter_count": null,
       "notes": "The paper takes the torsion geometries from Barbatti et al. 2004 ('torsion (9 geometries) ... of ethylene [barbatti2004]') and prints them as a parametrized table (tab:ethylen_geom), with the planar C at +-0.6750, H at x = +-1.2429 and z = +-0.9303 angstrom: the same structure as the instance (Barbatti planar geometry, H z = 0.93037 in arXiv:2203.09472v3 Supp. Table I and in the NES-VMC code release) to the 4 decimals printed, the H z coordinate differing by 7e-5 angstrom. Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The singlet states are targeted with a spin penalty. The error bar's meaning is not stated."
     }
-  ]
+  ],
+  "data": []
 }

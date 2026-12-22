@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2305.07240v3",
     "title": "Message-Passing Neural Quantum States for the Homogeneous Electron Gas",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg3d-sc-n14-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -33,6 +34,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r2",
       "benchmark_id": "heg3d-sc-n14-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -54,6 +56,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r3",
       "benchmark_id": "heg3d-sc-n14-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -75,6 +78,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r4",
       "benchmark_id": "heg3d-sc-n14-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -96,6 +100,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r5",
       "benchmark_id": "heg3d-sc-n14-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -117,6 +122,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r6",
       "benchmark_id": "heg3d-sc-n14-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -138,6 +144,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r7",
       "benchmark_id": "heg3d-sc-n14-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 14 (7 up, 7 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -159,6 +166,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r8",
       "benchmark_id": "heg3d-sc-n54-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -180,6 +188,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r9",
       "benchmark_id": "heg3d-sc-n54-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -201,6 +210,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r10",
       "benchmark_id": "heg3d-sc-n54-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -222,6 +232,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r11",
       "benchmark_id": "heg3d-sc-n54-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -243,6 +254,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r12",
       "benchmark_id": "heg3d-sc-n54-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -264,6 +276,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r13",
       "benchmark_id": "heg3d-sc-n54-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -285,6 +298,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r14",
       "benchmark_id": "heg3d-sc-n54-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -306,6 +320,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r15",
       "benchmark_id": "heg3d-sc-n54-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -327,6 +342,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r16",
       "benchmark_id": "heg3d-sc-n54-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -348,6 +364,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r17",
       "benchmark_id": "heg3d-sc-n54-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -369,6 +386,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r18",
       "benchmark_id": "heg3d-sc-n54-unpol-rs50",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -390,6 +408,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r19",
       "benchmark_id": "heg3d-sc-n54-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -411,6 +430,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r20",
       "benchmark_id": "heg3d-sc-n54-unpol-rs100",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -432,6 +452,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r21",
       "benchmark_id": "heg3d-sc-n128-unpol-rs110",
       "system_description": "3D homogeneous electron gas, N = 128 (64 up, 64 down), r_s = 110, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -453,6 +474,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist). The paper prints this value as -0.0070203(1)(1), with two error brackets; the first is used."
     },
     {
+      "id": "r22",
       "benchmark_id": "heg3d-sc-n128-unpol-rs110",
       "system_description": "3D homogeneous electron gas, N = 128 (64 up, 64 down), r_s = 110, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -474,6 +496,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r23",
       "benchmark_id": "heg3d-sc-n128-unpol-rs200",
       "system_description": "3D homogeneous electron gas, N = 128 (64 up, 64 down), r_s = 200, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -495,6 +518,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r24",
       "benchmark_id": "heg3d-sc-n128-unpol-rs200",
       "system_description": "3D homogeneous electron gas, N = 128 (64 up, 64 down), r_s = 200, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -516,6 +540,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r25",
       "benchmark_id": "heg3d-sc-n19-pol-rs1",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -537,6 +562,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r26",
       "benchmark_id": "heg3d-sc-n19-pol-rs2",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -558,6 +584,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r27",
       "benchmark_id": "heg3d-sc-n19-pol-rs5",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -579,6 +606,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r28",
       "benchmark_id": "heg3d-sc-n19-pol-rs10",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -600,6 +628,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r29",
       "benchmark_id": "heg3d-sc-n19-pol-rs20",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -621,6 +650,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r30",
       "benchmark_id": "heg3d-sc-n19-pol-rs50",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -642,6 +672,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r31",
       "benchmark_id": "heg3d-sc-n19-pol-rs100",
       "system_description": "3D homogeneous electron gas, N = 19 (19 up, 0 down), r_s = 100, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -663,6 +694,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r32",
       "benchmark_id": "heg3d-sc-n27-pol-rs1",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -684,6 +716,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r33",
       "benchmark_id": "heg3d-sc-n27-pol-rs2",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -705,6 +738,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r34",
       "benchmark_id": "heg3d-sc-n27-pol-rs5",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -726,6 +760,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r35",
       "benchmark_id": "heg3d-sc-n27-pol-rs10",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -747,6 +782,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r36",
       "benchmark_id": "heg3d-sc-n27-pol-rs30",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 30, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -768,6 +804,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r37",
       "benchmark_id": "heg3d-sc-n27-pol-rs50",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 50, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -789,6 +826,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r38",
       "benchmark_id": "heg3d-sc-n27-pol-rs70",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 70, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -810,6 +848,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: \"const.\" from electron-background interaction + Ewald; consistent with Wilson (Madelung included) as WAP values agree after Ry->Ha. Boundary: periodic, Gamma (k=2pi n/L, fixed total momentum; no twist)."
     },
     {
+      "id": "r39",
       "benchmark_id": "heg3d-sc-n27-pol-rs90",
       "system_description": "3D homogeneous electron gas, N = 27 (27 up, 0 down), r_s = 90, simple cubic cell, Gamma point",
       "method": "Message-passing NQS",
@@ -833,5 +872,6 @@
   ],
   "issues": [
     "Columns quoting WAP-net, FermiNet and DeepSolid values from other papers are not entries; those papers' own values are recorded from them."
-  ]
+  ],
+  "data": []
 }

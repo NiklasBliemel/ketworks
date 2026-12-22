@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "title": "NucleoNet: A Nuclear-Aware Determinant Ansatz for Multi-Geometry Neural Variational Monte Carlo",
     "authors": "Qiao Gao, Yang Huang, Enze Hou, Yuzhi Liu, Jingrun Chen, Han Wang",
@@ -16,6 +16,7 @@
   ],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=2, N_down=2, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=3 at (0, 0, -1.5075); Z=1 at (0, 0, 1.5075). Total energy in Ha.",
       "method": "NucleoNet",
@@ -37,6 +38,7 @@
       "notes": "Geometry and spin counts from config/LiH/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 00e346982e228e2d29d8fbf17a09159342d93e7b9b2a78de0eab4034fffb3596.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-li2-r-5p051-bohr-s0",
       "system_description": "Li2: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=3, N_down=3, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=3 at (0, 0, -2.5255); Z=3 at (0, 0, 2.5255). Total energy in Ha.",
       "method": "NucleoNet",
@@ -58,6 +60,7 @@
       "notes": "Geometry and spin counts from config/Li2/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 754ad303f77e724950ea1ed49e5dbc0b1e6eb4ce819b8443af68d0f770f0241d.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH3: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=5, N_down=5, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.22013); Z=1 at (0, 1.77583, -0.51364); Z=1 at (1.53791, -0.88791, -0.51364); Z=1 at (-1.53791, -0.88791, -0.51364). Total energy in Ha.",
       "method": "NucleoNet",
@@ -79,6 +82,7 @@
       "notes": "Geometry and spin counts from config/NH3/single/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 89ba7bde5d603f8e87a574d324f624d528616f81968aafe9f382d3238ca8b545.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH4: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=5, N_down=5, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=6 at (0, 0, 0); Z=1 at (1.18886, 1.18886, 1.18886); Z=1 at (-1.18886, -1.18886, 1.18886); Z=1 at (1.18886, -1.18886, -1.18886); Z=1 at (-1.18886, 1.18886, -1.18886). Total energy in Ha.",
       "method": "NucleoNet",
@@ -100,6 +104,7 @@
       "notes": "Geometry and spin counts from config/CH4/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 a83fba4b231ee2ad625bbaf95a52f9f57fbcce283c2edc0c09bdb635d5661cf5.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-co-r-2p173-bohr-s0",
       "system_description": "CO: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=6 at (0, 0, -1.0865); Z=8 at (0, 0, 1.0865). Total energy in Ha.",
       "method": "NucleoNet",
@@ -121,6 +126,7 @@
       "notes": "Geometry and spin counts from config/CO/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 6d156340bee23da47350ee499b5e52f7605efc5550ebc9730cc62bf5a23a0956.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 1.034); Z=7 at (0, 0, -1.034). Total energy in Ha.",
       "method": "NucleoNet",
@@ -142,6 +148,7 @@
       "notes": "Geometry and spin counts from config/N2/single/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 ccd6116eeb52014240b27b096e8c24559946a7b7dc7efe309a808c029133c035.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-ethene-g3-s0",
       "system_description": "C2H4: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=8, N_down=8, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=6 at (0, 0, 1.26135); Z=6 at (0, 0, -1.26135); Z=1 at (0, 1.7439, 2.33889); Z=1 at (0, -1.7439, 2.33889); Z=1 at (0, 1.7439, -2.33889); Z=1 at (0, -1.7439, -2.33889). Total energy in Ha.",
       "method": "NucleoNet",
@@ -163,6 +170,7 @@
       "notes": "Geometry and spin counts from config/C2H4/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 c918802257ab73f93b71dd8c35e8e8e07b7367bd051e8102fab9e43db6cd138a.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-n2-r-1p6-bohr-s0",
       "system_description": "N2, full-geometry grid R printed 1.6000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.8); Z=7 at (0, 0, -0.8). Total energy in Ha.",
       "method": "NucleoNet",
@@ -184,6 +192,7 @@
       "notes": "Geometry and spin counts from config/N2/multi_32/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The table rounds bond lengths to four decimals; actual six-decimal input coordinates are retained.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-n2-r-6p4-bohr-s0",
       "system_description": "N2, full-geometry grid R printed 6.4000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 3.2); Z=7 at (0, 0, -3.2). Total energy in Ha.",
       "method": "NucleoNet",
@@ -205,6 +214,7 @@
       "notes": "Geometry and spin counts from config/N2/multi_32/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The table rounds bond lengths to four decimals; actual six-decimal input coordinates are retained.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH3: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=5, N_down=5, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.22013); Z=1 at (0, 1.77583, -0.51364); Z=1 at (1.53791, -0.88791, -0.51364); Z=1 at (-1.53791, -0.88791, -0.51364). Total energy in Ha.",
       "method": "NucleoNet",
@@ -226,6 +236,7 @@
       "notes": "Geometry and spin counts from config/NH3/ablation/NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 161255aabf476fe6ecb7b4ebe72b2c473f6fa39b0876b78e2a49135c199cc6fb. v2 names are used: NS=nucleus-specific envelope, EB=electron-only backbone; v1 FE labels are not carried forward.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH3: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=5, N_down=5, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.22013); Z=1 at (0, 1.77583, -0.51364); Z=1 at (1.53791, -0.88791, -0.51364); Z=1 at (-1.53791, -0.88791, -0.51364). Total energy in Ha.",
       "method": "NucleoNet",
@@ -247,6 +258,7 @@
       "notes": "Geometry and spin counts from config/NH3/ablation/EB/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 debecb25eb2b31cbed1ef22d42dd8e7967bbec567b83aa618966af641f90b7bd. v2 names are used: NS=nucleus-specific envelope, EB=electron-only backbone; v1 FE labels are not carried forward.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH3: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=5, N_down=5, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.22013); Z=1 at (0, 1.77583, -0.51364); Z=1 at (1.53791, -0.88791, -0.51364); Z=1 at (-1.53791, -0.88791, -0.51364). Total energy in Ha.",
       "method": "NucleoNet",
@@ -268,6 +280,7 @@
       "notes": "Geometry and spin counts from config/NH3/ablation/EB-NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 5d5f98de29d472d1faf24abd4040d401592ef23323eff034ac0a7f4fb4bd0ba9. v2 names are used: NS=nucleus-specific envelope, EB=electron-only backbone; v1 FE labels are not carried forward.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 1.034); Z=7 at (0, 0, -1.034). Total energy in Ha.",
       "method": "NucleoNet",
@@ -289,6 +302,7 @@
       "notes": "Geometry and spin counts from config/N2/single_ablation/NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 f25104a0bcc7f933bb50b86cfc567ff9ce14b9112fae5048f6aa22307ceec369. v2 names are used: NS=nucleus-specific envelope, EB=electron-only backbone; v1 FE labels are not carried forward.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 1.034); Z=7 at (0, 0, -1.034). Total energy in Ha.",
       "method": "NucleoNet",
@@ -310,6 +324,7 @@
       "notes": "Geometry and spin counts from config/N2/single_ablation/EB/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 3d9f194edb09aed676e7d8aca9243d9b5512afe7a978f0edb5efdc9c838e5536. v2 names are used: NS=nucleus-specific envelope, EB=electron-only backbone; v1 FE labels are not carried forward.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-n2-r-2p068-bohr-s0",
       "system_description": "N2: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 1.034); Z=7 at (0, 0, -1.034). Total energy in Ha.",
       "method": "NucleoNet",
@@ -331,6 +346,7 @@
       "notes": "Geometry and spin counts from config/N2/single_ablation/EB-NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 39ff8b7e01b0f4e5385e07992a5f5ec7e0f513902e3d1be28f0c67ac74468d65. v2 names are used: NS=nucleus-specific envelope, EB=electron-only backbone; v1 FE labels are not carried forward.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r16",
       "benchmark_id": "mol-n2-r-1p6-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 1.6000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.8); Z=7 at (0, 0, -0.8). Total energy in Ha.",
       "method": "NucleoNet",
@@ -352,6 +368,7 @@
       "notes": "Geometry and spin counts from config/N2/sparse_6/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 180c03e6e4d88f03712bc88bfbaf4535ce05dc3b1dd67e8672daea97072bf38a. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r17",
       "benchmark_id": "mol-n2-r-1p6-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 1.6000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.8); Z=7 at (0, 0, -0.8). Total energy in Ha.",
       "method": "NucleoNet",
@@ -373,6 +390,7 @@
       "notes": "Geometry and spin counts from config/N2/sparse_6_ablation/NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 a34b470dd1a2e0ea26b9cbf7c92a6cea3f118bf1840e590b13480f52785d8c88. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r18",
       "benchmark_id": "mol-n2-r-1p6-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 1.6000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.8); Z=7 at (0, 0, -0.8). Total energy in Ha.",
       "method": "NucleoNet",
@@ -394,6 +412,7 @@
       "notes": "Geometry and spin counts from config/N2/sparse_6_ablation/EB/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 a43a4358dc2ec9053aa4e803f441e8aa4d0619407d507f4fe85ea40e562d3c42. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r19",
       "benchmark_id": "mol-n2-r-1p6-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 1.6000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 0.8); Z=7 at (0, 0, -0.8). Total energy in Ha.",
       "method": "NucleoNet",
@@ -415,6 +434,7 @@
       "notes": "Geometry and spin counts from config/N2/sparse_6_ablation/EB-NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 8b6281589350b89db9d57a2f81e2a5570b4449ff8d8c109c6aa47639d74e0965. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r20",
       "benchmark_id": "mol-n2-r-6p4-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 6.4000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 3.2); Z=7 at (0, 0, -3.2). Total energy in Ha.",
       "method": "NucleoNet",
@@ -436,6 +456,7 @@
       "notes": "Geometry and spin counts from config/N2/sparse_6/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 180c03e6e4d88f03712bc88bfbaf4535ce05dc3b1dd67e8672daea97072bf38a. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r21",
       "benchmark_id": "mol-n2-r-6p4-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 6.4000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 3.2); Z=7 at (0, 0, -3.2). Total energy in Ha.",
       "method": "NucleoNet",
@@ -457,6 +478,7 @@
       "notes": "Geometry and spin counts from config/N2/sparse_6_ablation/NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 a34b470dd1a2e0ea26b9cbf7c92a6cea3f118bf1840e590b13480f52785d8c88. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r22",
       "benchmark_id": "mol-n2-r-6p4-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 6.4000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 3.2); Z=7 at (0, 0, -3.2). Total energy in Ha.",
       "method": "NucleoNet",
@@ -478,6 +500,7 @@
       "notes": "Geometry and spin counts from config/N2/sparse_6_ablation/EB/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 a43a4358dc2ec9053aa4e803f441e8aa4d0619407d507f4fe85ea40e562d3c42. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     },
     {
+      "id": "r23",
       "benchmark_id": "mol-n2-r-6p4-bohr-s0",
       "system_description": "N2 sparse-training grid R printed 6.4000: 3D isolated all-electron Born-Oppenheimer Coulomb Hamiltonian with clamped nuclei, kinetic -1/2 sum laplacian, electron-electron and electron-nucleus Coulomb terms and nuclear repulsion, atomic units; N_up=7, N_down=7, charge=0; no pseudopotential, no relativistic terms. Nuclei in bohr: Z=7 at (0, 0, 3.2); Z=7 at (0, 0, -3.2). Total energy in Ha.",
       "method": "NucleoNet",
@@ -498,5 +521,6 @@
       "parameter_count": null,
       "notes": "Geometry and spin counts from config/N2/sparse_6_ablation/EB-NS/config.json at Qiao395369/NucleoNet commit 5040d6b9f3147b9bb9cabeaac5969d523417c7bf; SHA256 8b6281589350b89db9d57a2f81e2a5570b4449ff8d8c109c6aa47639d74e0965. Evaluation-grid coordinates from config/N2/multi_32/config.json at the same pinned commit, SHA256 95d0e213612abfcbf92bf6048c2d1a750ebd4492c3028404832a14c5bfe34b9d. The paper explicitly specifies the same 32-point grid for all four models. S10/S11 duplicate S15/S16 and are not added separately. At R=1.6, S16 is retained in preference to the separate S15 estimate of the same model and geometry.  Evaluation is fixed-parameter and unclipped: Supplement II.5 and released _setup_eval / construct_eval_update_param_fn; eval.nan_safe=false. Quoted literature columns and energy differences/MAEs are excluded."
     }
-  ]
+  ],
+  "data": []
 }

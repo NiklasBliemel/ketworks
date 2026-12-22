@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2512.17703v3",
     "title": "Revisiting the Broken Symmetry Phase of Solid Hydrogen: A Neural Network Variational Monte Carlo Study",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "solid-hydrogen-bcc-rs-1p31-3x3x3-conventional-cells-gamma-quantum-nuclei",
       "system_description": "54 hydrogen atoms in a BCC lattice at r_s = 1.31, electrons and protons both quantum (proton mass M = 1836), fixed volume, periodic boundary conditions, no proton exchange",
       "method": "NNVMC (DeepSolid-based)",
@@ -33,5 +34,6 @@
       "parameter_count": null,
       "notes": "Energy per atom, Hartree. Table I and its caption are the same in v1, v2 and v3. The printed error is the standard error over saved records without autocorrelation; Supplemental Sec. IV gives 6.9e-6 Ha/atom after correction. Proton exchange neglected."
     }
-  ]
+  ],
+  "data": []
 }

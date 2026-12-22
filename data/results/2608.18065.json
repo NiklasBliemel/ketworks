@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2608.18065v1",
     "title": "Quantum Geometric Tensor Preconditioning for Stable Training of Recurrent Neural Quantum States",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "tfim-chain-200-obc-h1",
       "system_description": "Transverse-field Ising, 200 sites · h/J = 1 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 1; no constant shift",
       "method": "Positive recurrent neural network (pRNN)",
@@ -33,6 +34,7 @@
       "notes": "H = -J sum_{i=1}^{N-1} sigma^z_i sigma^z_{i+1} - h sum_i sigma^x_i with Pauli matrices, open chain of N = 200 spins, J = h = 1 (Sec. 1D Transverse-Field Ising Model, Fig. 2 caption). GRU cells with d_h = 32 hidden units and 100 samples per step (hyperparameter table)."
     },
     {
+      "id": "r2",
       "benchmark_id": "tfim-chain-200-obc-h1",
       "system_description": "Transverse-field Ising, 200 sites · h/J = 1 · open. H = -J sum_<ij> sigma^z_i sigma^z_j - h sum_i sigma^x_i; Pauli matrices; J = 1; h = 1; no constant shift",
       "method": "Positive recurrent neural network (pRNN)",
@@ -54,5 +56,6 @@
       "notes": "H = -J sum_{i=1}^{N-1} sigma^z_i sigma^z_{i+1} - h sum_i sigma^x_i with Pauli matrices, open chain of N = 200 spins, J = h = 1 (Sec. 1D Transverse-Field Ising Model, Fig. 2 caption). GRU cells with d_h = 32 hidden units and 100 samples per step (hyperparameter table)."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2607.25872v1",
     "title": "Scaling universal Fermi network toward ground states: A diffusion-Monte-Carlo assessment",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg2d-rhombus-n16-pol-rs30",
       "system_description": "2D homogeneous electron gas, N = 16 (16 up, 0 down), r_s = 30, 60-degree rhombic (triangular-lattice) cell, Gamma point",
       "method": "Fermi Sets",
@@ -33,6 +34,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: included: \"const\" = Madelung energy of the periodic cell; 2D Ewald. Boundary: periodic, Gamma (twist averaging named as future work)."
     },
     {
+      "id": "r2",
       "benchmark_id": "heg2d-rhombus-n16-pol-rs30",
       "system_description": "2D homogeneous electron gas, N = 16 (16 up, 0 down), r_s = 30, 60-degree rhombic (triangular-lattice) cell, Gamma point",
       "method": "Fermi Sets",
@@ -54,6 +56,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: included: \"const\" = Madelung energy of the periodic cell; 2D Ewald. Boundary: periodic, Gamma (twist averaging named as future work)."
     },
     {
+      "id": "r3",
       "benchmark_id": "heg2d-rhombus-n16-pol-rs30",
       "system_description": "2D homogeneous electron gas, N = 16 (16 up, 0 down), r_s = 30, 60-degree rhombic (triangular-lattice) cell, Gamma point",
       "method": "Fermi Sets",
@@ -75,5 +78,6 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: included: \"const\" = Madelung energy of the periodic cell; 2D Ewald. Boundary: periodic, Gamma (twist averaging named as future work)."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

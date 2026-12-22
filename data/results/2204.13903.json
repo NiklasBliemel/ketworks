@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2204.13903v2",
     "title": "Towards the ground state of molecules via diffusion Monte Carlo on neural networks",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-cyclobutadiene-rectangle-s0",
       "system_description": "Cyclobutadiene, rectangular (D2h) minimum of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "Geometry not printed. Supplementary Note 9 uses 'the default network structure in the open-source FermiNet repository for cyclobutadiene'; that repository's configs/organic.py gives the Bhaskaran-Nair et al. (2008) geometries recorded in this instance, which is an inference. The DMC columns are projector energies and the VMC* column is quoted from Spencer et al.; neither is recorded."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-cyclobutadiene-rectangle-s0",
       "system_description": "Cyclobutadiene, rectangular (D2h) minimum of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "Geometry not printed. Supplementary Note 9 uses 'the default network structure in the open-source FermiNet repository for cyclobutadiene'; that repository's configs/organic.py gives the Bhaskaran-Nair et al. (2008) geometries recorded in this instance, which is an inference. The DMC columns are projector energies and the VMC* column is quoted from Spencer et al.; neither is recorded."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-cyclobutadiene-square-s0",
       "system_description": "Cyclobutadiene, square (D4h) transition state of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "FermiNet",
@@ -76,6 +79,7 @@
       "notes": "Geometry not printed. Supplementary Note 9 uses 'the default network structure in the open-source FermiNet repository for cyclobutadiene'; that repository's configs/organic.py gives the Bhaskaran-Nair et al. (2008) geometries recorded in this instance, which is an inference. The DMC columns are projector energies and the VMC* column is quoted from Spencer et al.; neither is recorded."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-cyclobutadiene-square-s0",
       "system_description": "Cyclobutadiene, square (D4h) transition state of Bhaskaran-Nair et al. (2008), all electrons, singlet (14 up, 14 down)",
       "method": "FermiNet",
@@ -96,5 +100,6 @@
       "parameter_count": null,
       "notes": "Geometry not printed. Supplementary Note 9 uses 'the default network structure in the open-source FermiNet repository for cyclobutadiene'; that repository's configs/organic.py gives the Bhaskaran-Nair et al. (2008) geometries recorded in this instance, which is an inference. The DMC columns are projector energies and the VMC* column is quoted from Spencer et al.; neither is recorded."
     }
-  ]
+  ],
+  "data": []
 }

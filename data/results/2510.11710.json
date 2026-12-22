@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2510.11710v2",
     "title": "Comparing Symmetrized Determinant Neural Quantum States for the Hubbard Model",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-n56-sz0",
       "system_description": "8x8 square lattice, periodic; U/t = 8, t' = 0; 56 electrons (28 up, 28 down)",
       "method": "Hidden-fermion determinant state",
@@ -33,6 +34,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-n56-sz0",
       "system_description": "8x8 square lattice, periodic; U/t = 8, t' = 0; 56 electrons (28 up, 28 down)",
       "method": "Jastrow-backflow determinant state",
@@ -54,6 +56,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-n56-sz0",
       "system_description": "8x8 square lattice, periodic; U/t = 8, t' = 0; 56 electrons (28 up, 28 down)",
       "method": "Hidden-fermion determinant state",
@@ -75,6 +78,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-n56-sz0",
       "system_description": "8x8 square lattice, periodic; U/t = 8, t' = 0; 56 electrons (28 up, 28 down)",
       "method": "Hidden-fermion determinant state",
@@ -96,6 +100,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-n56-sz0",
       "system_description": "8x8 square lattice, periodic; U/t = 8, t' = 0; 56 electrons (28 up, 28 down)",
       "method": "Jastrow-backflow determinant state",
@@ -117,6 +122,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-8x8-pbc-u8-n56-sz0",
       "system_description": "8x8 square lattice, periodic; U/t = 8, t' = 0; 56 electrons (28 up, 28 down)",
       "method": "Jastrow-backflow determinant state",
@@ -138,6 +144,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. Electron numbers inferred from n_h = 1/8 on 64 sites (56 electrons); the paper reports the lowest-energy momentum sector k = (pi/2, pi/2). Curator should confirm Nup = Ndown = 28. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-rectangular-4x8-cyl-u8-n28-sz0",
       "system_description": "4x8 lattice, periodic along the 4-site direction and open along the 8-site direction; U/t = 8, t' = 0; 28 electrons (14 up, 14 down), 1/8 hole doping",
       "method": "Hidden-fermion determinant state",
@@ -159,6 +166,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. The paper defines the 8 × 4 cylinder as open along the long side and periodic along the short side (Sec. \"8 x 4 cylinder (OBC-PBC)\"), the instance's geometry. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-rectangular-4x8-cyl-u8-n28-sz0",
       "system_description": "4x8 lattice, periodic along the 4-site direction and open along the 8-site direction; U/t = 8, t' = 0; 28 electrons (14 up, 14 down), 1/8 hole doping",
       "method": "Jastrow-backflow determinant state",
@@ -180,6 +188,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. The paper defines the 8 × 4 cylinder as open along the long side and periodic along the short side (Sec. \"8 x 4 cylinder (OBC-PBC)\"), the instance's geometry. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-8x8-cyl-u8-n56-sz0",
       "system_description": "8x8 lattice, open along one direction and periodic along the other; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Jastrow-backflow determinant state",
@@ -201,6 +210,7 @@
       "notes": "Variance per site from the same Table I (Appendix E), column sigma^2/M. The 8 × 8 cylinder is not defined further in the text; it is taken to be open along one direction and periodic along the other, like the 8 × 4 cylinder. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-square-8x8-cyl-u8-n56-sz0",
       "system_description": "8x8 lattice, open along one direction and periodic along the other; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Hidden-fermion determinant state",
@@ -222,5 +232,6 @@
       "notes": "The printed error bar is \"(0)\": the error rounds to zero in the last printed digit, so it is recorded as an upper bound of one unit in that digit. Variance per site from the same Table I (Appendix E), column sigma^2/M. The 8 × 8 cylinder is not defined further in the text; like the 8 × 4 cylinder (OBC-PBC, open along the first extent and periodic along the second), it is open along one direction and periodic along the other, which on a square cluster is the instance's geometry whichever axis is open. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

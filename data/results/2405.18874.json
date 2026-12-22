@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2405.18874v2",
     "title": "Are queries and keys always relevant? A case study on Transformer wave functions",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Vision transformer",
@@ -33,6 +34,7 @@
       "notes": "Spin-1/2 J1-J2 model (Eq. J1J2_ham), L x L lattice with periodic boundaries; the Monte Carlo moves keep the total Sz = 0 (appendix on sampling). Architecture h = 10 heads, d = 60, patch b = 2, n_l = 4 layers."
     },
     {
+      "id": "r2",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Vision transformer",
@@ -54,6 +56,7 @@
       "notes": "Spin-1/2 J1-J2 model (Eq. J1J2_ham), L x L lattice with periodic boundaries; the Monte Carlo moves keep the total Sz = 0 (appendix on sampling). Architecture h = 10 heads, d = 60, patch b = 2, n_l = 4 layers."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Vision transformer",
@@ -75,6 +78,7 @@
       "notes": "Spin-1/2 J1-J2 model (Eq. J1J2_ham), L x L lattice with periodic boundaries; the Monte Carlo moves keep the total Sz = 0 (appendix on sampling). Architecture h = 10 heads, d = 60, patch b = 2, n_l = 4 layers."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Vision transformer",
@@ -96,6 +100,7 @@
       "notes": "Spin-1/2 J1-J2 model (Eq. J1J2_ham), L x L lattice with periodic boundaries; the Monte Carlo moves keep the total Sz = 0 (appendix on sampling). Architecture h = 10 heads, d = 60, patch b = 2, n_l = 4 layers."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Vision transformer",
@@ -117,6 +122,7 @@
       "notes": "Spin-1/2 J1-J2 model (Eq. J1J2_ham), L x L lattice with periodic boundaries; the Monte Carlo moves keep the total Sz = 0 (appendix on sampling). Architecture h = 10 heads, d = 60, patch b = 2, n_l = 4 layers."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Vision transformer",
@@ -138,5 +144,6 @@
       "notes": "Spin-1/2 J1-J2 model (Eq. J1J2_ham), L x L lattice with periodic boundaries; the Monte Carlo moves keep the total Sz = 0 (appendix on sampling). Architecture h = 10 heads, d = 60, patch b = 2, n_l = 4 layers."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

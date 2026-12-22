@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2310.05607v3",
     "title": "Neural network variational Monte Carlo for positronic chemistry",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-lih-r-2p815-bohr-s0",
       "system_description": "LiH at R = 2.815 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "Printed as '-8.069021' with sigma_Bare = 0.000004 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-lih-r-2p882-bohr-s0",
       "system_description": "LiH at R = 2.882 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "Printed as '-8.069882' with sigma_Bare = 0.000005 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-lih-r-2p948-bohr-s0",
       "system_description": "LiH at R = 2.948 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -76,6 +79,7 @@
       "notes": "Printed as '-8.070345' with sigma_Bare = 0.000003 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH at R = 3.015 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -97,6 +101,7 @@
       "notes": "Printed as '-8.070507' with sigma_Bare = 0.000004 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-lih-r-3p082-bohr-s0",
       "system_description": "LiH at R = 3.082 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -118,6 +123,7 @@
       "notes": "Printed as '-8.070371' with sigma_Bare = 0.000007 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-lih-r-3p148-bohr-s0",
       "system_description": "LiH at R = 3.148 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -139,6 +145,7 @@
       "notes": "Printed as '-8.069958' with sigma_Bare = 0.000003 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-lih-r-3p215-bohr-s0",
       "system_description": "LiH at R = 3.215 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -160,6 +167,7 @@
       "notes": "Printed as '-8.069331' with sigma_Bare = 0.000004 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-lih-r-3p281-bohr-s0",
       "system_description": "LiH at R = 3.281 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -181,6 +189,7 @@
       "notes": "Printed as '-8.068203' with sigma_Bare = 0.000278 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-lih-r-3p348-bohr-s0",
       "system_description": "LiH at R = 3.348 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -202,6 +211,7 @@
       "notes": "Printed as '-8.067207' with sigma_Bare = 0.000287 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-lih-r-3p415-bohr-s0",
       "system_description": "LiH at R = 3.415 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -223,6 +233,7 @@
       "notes": "Printed as '-8.066352' with sigma_Bare = 0.000007 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-lih-r-3p481-bohr-s0",
       "system_description": "LiH at R = 3.481 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -244,6 +255,7 @@
       "notes": "Printed as '-8.065065' with sigma_Bare = 0.000005 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-lih-r-3p548-bohr-s0",
       "system_description": "LiH at R = 3.548 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -265,6 +277,7 @@
       "notes": "Printed as '-8.063663' with sigma_Bare = 0.000005 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-lih-r-3p615-bohr-s0",
       "system_description": "LiH at R = 3.615 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -286,6 +299,7 @@
       "notes": "Printed as '-8.062156' with sigma_Bare = 0.000004 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-lih-r-3p682-bohr-s0",
       "system_description": "LiH at R = 3.682 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -307,6 +321,7 @@
       "notes": "Printed as '-8.060571' with sigma_Bare = 0.000004 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-lih-r-3p749-bohr-s0",
       "system_description": "LiH at R = 3.749 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -328,6 +343,7 @@
       "notes": "Printed as '-8.058894' with sigma_Bare = 0.000008 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r16",
       "benchmark_id": "mol-lih-r-3p816-bohr-s0",
       "system_description": "LiH at R = 3.816 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -349,6 +365,7 @@
       "notes": "Printed as '-8.057171' with sigma_Bare = 0.000005 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r17",
       "benchmark_id": "mol-lih-r-3p883-bohr-s0",
       "system_description": "LiH at R = 3.883 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -370,6 +387,7 @@
       "notes": "Printed as '-8.055407' with sigma_Bare = 0.000007 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r18",
       "benchmark_id": "mol-lih-r-3p950-bohr-s0",
       "system_description": "LiH at R = 3.950 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -391,6 +409,7 @@
       "notes": "Printed as '-8.053575' with sigma_Bare = 0.000007 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r19",
       "benchmark_id": "mol-lih-r-4p017-bohr-s0",
       "system_description": "LiH at R = 4.017 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -412,6 +431,7 @@
       "notes": "Printed as '-8.051748' with sigma_Bare = 0.000008 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r20",
       "benchmark_id": "mol-lih-r-4p084-bohr-s0",
       "system_description": "LiH at R = 4.084 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -433,6 +453,7 @@
       "notes": "Printed as '-8.049849' with sigma_Bare = 0.000008 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r21",
       "benchmark_id": "mol-lih-r-4p151-bohr-s0",
       "system_description": "LiH at R = 4.151 bohr, all electrons, singlet (2 up, 2 down), clamped nuclei",
       "method": "FermiNet",
@@ -454,6 +475,7 @@
       "notes": "Printed as '-8.047965' with sigma_Bare = 0.000005 in a separate column. N_up = N_down = 2. The positronic energies of the same table are for another system (with a positron)."
     },
     {
+      "id": "r22",
       "benchmark_id": "mol-beo-r-2p115-bohr-s0",
       "system_description": "BeO at R = 2.115 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -475,6 +497,7 @@
       "notes": "Singlet BeO. Printed as '-89.845004' with sigma_Bare = 0.000024 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r23",
       "benchmark_id": "mol-beo-r-2p215-bohr-s0",
       "system_description": "BeO at R = 2.215 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -496,6 +519,7 @@
       "notes": "Singlet BeO. Printed as '-89.875412' with sigma_Bare = 0.000024 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r24",
       "benchmark_id": "mol-beo-r-2p315-bohr-s0",
       "system_description": "BeO at R = 2.315 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -517,6 +541,7 @@
       "notes": "Singlet BeO. Printed as '-89.893706' with sigma_Bare = 0.000014 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r25",
       "benchmark_id": "mol-beo-r-2p415-bohr-s0",
       "system_description": "BeO at R = 2.415 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -538,6 +563,7 @@
       "notes": "Singlet BeO. Printed as '-89.903115' with sigma_Bare = 0.000042 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r26",
       "benchmark_id": "mol-beo-r-2p515-bohr-s0",
       "system_description": "BeO at R = 2.515 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -559,6 +585,7 @@
       "notes": "Singlet BeO. Printed as '-89.905721' with sigma_Bare = 0.000014 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r27",
       "benchmark_id": "mol-beo-r-2p615-bohr-s0",
       "system_description": "BeO at R = 2.615 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -580,6 +607,7 @@
       "notes": "Singlet BeO. Printed as '-89.903574' with sigma_Bare = 0.000075 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r28",
       "benchmark_id": "mol-beo-r-2p715-bohr-s0",
       "system_description": "BeO at R = 2.715 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -601,6 +629,7 @@
       "notes": "Singlet BeO. Printed as '-89.897711' with sigma_Bare = 0.000070 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r29",
       "benchmark_id": "mol-beo-r-2p815-bohr-s0",
       "system_description": "BeO at R = 2.815 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -622,6 +651,7 @@
       "notes": "Singlet BeO. Printed as '-89.889610' with sigma_Bare = 0.000022 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r30",
       "benchmark_id": "mol-beo-r-2p915-bohr-s0",
       "system_description": "BeO at R = 2.915 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -643,6 +673,7 @@
       "notes": "Singlet BeO. Printed as '-89.879387' with sigma_Bare = 0.000073 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r31",
       "benchmark_id": "mol-beo-r-3p015-bohr-s0",
       "system_description": "BeO at R = 3.015 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -664,6 +695,7 @@
       "notes": "Singlet BeO. Printed as '-89.869008' with sigma_Bare = 0.000073 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r32",
       "benchmark_id": "mol-beo-r-3p115-bohr-s0",
       "system_description": "BeO at R = 3.115 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -685,6 +717,7 @@
       "notes": "Singlet BeO. Printed as '-89.857212' with sigma_Bare = 0.000018 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r33",
       "benchmark_id": "mol-beo-r-3p215-bohr-s0",
       "system_description": "BeO at R = 3.215 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -706,6 +739,7 @@
       "notes": "Singlet BeO. Printed as '-89.846269' with sigma_Bare = 0.000021 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r34",
       "benchmark_id": "mol-beo-r-3p315-bohr-s0",
       "system_description": "BeO at R = 3.315 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -727,6 +761,7 @@
       "notes": "Singlet BeO. Printed as '-89.838491' with sigma_Bare = 0.000082 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r35",
       "benchmark_id": "mol-beo-r-3p415-bohr-s0",
       "system_description": "BeO at R = 3.415 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -748,6 +783,7 @@
       "notes": "Singlet BeO. Printed as '-89.830544' with sigma_Bare = 0.000024 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r36",
       "benchmark_id": "mol-beo-r-3p515-bohr-s0",
       "system_description": "BeO at R = 3.515 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -769,6 +805,7 @@
       "notes": "Singlet BeO. Printed as '-89.820883' with sigma_Bare = 0.000027 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r37",
       "benchmark_id": "mol-beo-r-3p615-bohr-s0",
       "system_description": "BeO at R = 3.615 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -790,6 +827,7 @@
       "notes": "Singlet BeO. Printed as '-89.812532' with sigma_Bare = 0.000032 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r38",
       "benchmark_id": "mol-beo-r-3p715-bohr-s0",
       "system_description": "BeO at R = 3.715 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -811,6 +849,7 @@
       "notes": "Singlet BeO. Printed as '-89.805062' with sigma_Bare = 0.000019 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r39",
       "benchmark_id": "mol-beo-r-3p815-bohr-s0",
       "system_description": "BeO at R = 3.815 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -832,6 +871,7 @@
       "notes": "Singlet BeO. Printed as '-89.798934' with sigma_Bare = 0.000097 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r40",
       "benchmark_id": "mol-beo-r-3p915-bohr-s0",
       "system_description": "BeO at R = 3.915 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -853,6 +893,7 @@
       "notes": "Singlet BeO. Printed as '-89.786483' with sigma_Bare = 0.000030 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r41",
       "benchmark_id": "mol-beo-r-4p015-bohr-s0",
       "system_description": "BeO at R = 4.015 bohr, all electrons, the singlet calculation of the paper (6 up, 6 down), clamped nuclei",
       "method": "FermiNet",
@@ -874,6 +915,7 @@
       "notes": "Singlet BeO. Printed as '-89.794044' with sigma_Bare = 0.000051 in a separate column. N_up = N_down = 6. The instance is the sector N_up = N_down = 6: where the triplet lies lower (at 3.515 bohr the triplet row of the same table is below the singlet one), its lowest state is the M_S = 0 component of the triplet, to which the singlet energy is an upper bound. The positronic energies of the same table are for another system."
     },
     {
+      "id": "r42",
       "benchmark_id": "mol-beo-r-3p515-bohr-s2",
       "system_description": "BeO at R = 3.515 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -895,6 +937,7 @@
       "notes": "Triplet BeO. Printed as '-89.824472' with sigma_Bare = 0.000018 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r43",
       "benchmark_id": "mol-beo-r-4p015-bohr-s2",
       "system_description": "BeO at R = 4.015 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -916,6 +959,7 @@
       "notes": "Triplet BeO. Printed as '-89.784895' with sigma_Bare = 0.000023 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r44",
       "benchmark_id": "mol-beo-r-4p515-bohr-s2",
       "system_description": "BeO at R = 4.515 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -937,6 +981,7 @@
       "notes": "Triplet BeO. Printed as '-89.754943' with sigma_Bare = 0.000024 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r45",
       "benchmark_id": "mol-beo-r-5p015-bohr-s2",
       "system_description": "BeO at R = 5.015 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -958,6 +1003,7 @@
       "notes": "Triplet BeO. Printed as '-89.738802' with sigma_Bare = 0.000023 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r46",
       "benchmark_id": "mol-beo-r-5p515-bohr-s2",
       "system_description": "BeO at R = 5.515 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -979,6 +1025,7 @@
       "notes": "Triplet BeO. Printed as '-89.732889' with sigma_Bare = 0.000022 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r47",
       "benchmark_id": "mol-beo-r-6p015-bohr-s2",
       "system_description": "BeO at R = 6.015 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -1000,6 +1047,7 @@
       "notes": "Triplet BeO. Printed as '-89.731046' with sigma_Bare = 0.000022 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r48",
       "benchmark_id": "mol-beo-r-6p515-bohr-s2",
       "system_description": "BeO at R = 6.515 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -1021,6 +1069,7 @@
       "notes": "Triplet BeO. Printed as '-89.730538' with sigma_Bare = 0.000023 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r49",
       "benchmark_id": "mol-beo-r-7p015-bohr-s2",
       "system_description": "BeO at R = 7.015 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -1042,6 +1091,7 @@
       "notes": "Triplet BeO. Printed as '-89.730307' with sigma_Bare = 0.000022 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r50",
       "benchmark_id": "mol-beo-r-7p515-bohr-s2",
       "system_description": "BeO at R = 7.515 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -1063,6 +1113,7 @@
       "notes": "Triplet BeO. Printed as '-89.730150' with sigma_Bare = 0.000021 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r51",
       "benchmark_id": "mol-beo-r-8p015-bohr-s2",
       "system_description": "BeO at R = 8.015 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -1084,6 +1135,7 @@
       "notes": "Triplet BeO. Printed as '-89.730040' with sigma_Bare = 0.000021 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r52",
       "benchmark_id": "mol-beo-r-8p515-bohr-s2",
       "system_description": "BeO at R = 8.515 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -1105,6 +1157,7 @@
       "notes": "Triplet BeO. Printed as '-89.730035' with sigma_Bare = 0.000025 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     },
     {
+      "id": "r53",
       "benchmark_id": "mol-beo-r-9p015-bohr-s2",
       "system_description": "BeO at R = 9.015 bohr, all electrons, 7 up, 5 down, clamped nuclei",
       "method": "FermiNet",
@@ -1125,5 +1178,6 @@
       "parameter_count": null,
       "notes": "Triplet BeO. Printed as '-89.729969' with sigma_Bare = 0.000022 in a separate column. N_up = 7, N_down = 5 (M_S = 1 of the triplet, not printed: the high-spin sector of FermiNet-family codes). The positronic energies of the same table are for another system."
     }
-  ]
+  ],
+  "data": []
 }

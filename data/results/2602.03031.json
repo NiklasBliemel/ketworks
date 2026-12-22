@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2602.03031v1",
     "title": "Physics-inspired transformer quantum states via latent imaginary-time evolution",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -33,6 +34,7 @@
       "notes": "Spin-1/2 operators, 10 x 10 lattice with periodic boundaries, J2/J1 = 0.5 (Numerical Results). The magnetization sector is not stated. Printed with \"≈\"; 10,000 iterations with 8,192 samples per iteration."
     },
     {
+      "id": "r2",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -54,6 +56,7 @@
       "notes": "Spin-1/2 operators, 10 x 10 lattice with periodic boundaries, J2/J1 = 0.5 (Numerical Results). The magnetization sector is not stated."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -75,6 +78,7 @@
       "notes": "Spin-1/2 operators, 10 x 10 lattice with periodic boundaries, J2/J1 = 0.5 (Numerical Results). The magnetization sector is not stated."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -96,6 +100,7 @@
       "notes": "Spin-1/2 operators, 10 x 10 lattice with periodic boundaries, J2/J1 = 0.5 (Numerical Results). The magnetization sector is not stated."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -117,6 +122,7 @@
       "notes": "Spin-1/2 operators, 10 x 10 lattice with periodic boundaries, J2/J1 = 0.5 (Numerical Results). The magnetization sector is not stated."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Transformer quantum state (TQS)",
@@ -138,6 +144,7 @@
       "notes": "Spin-1/2 operators, 10 x 10 lattice with periodic boundaries, J2/J1 = 0.5 (Numerical Results). The magnetization sector is not stated."
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -159,6 +166,7 @@
       "notes": "Spin-1/2 operators, 10 x 10 lattice with periodic boundaries, J2/J1 = 0.5 (Numerical Results). The magnetization sector is not stated."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-4x4-pbc-u4-n16-sz0",
       "system_description": "Hubbard, 4 × 4 · U/t = 4 · periodic · half filling (16 electrons). H = -t sum_<ij>,s (c†_is c_js + h.c.) + U sum_i n_iup n_idown; t = 1",
       "method": "Transformer quantum state (TQS)",
@@ -180,6 +188,7 @@
       "notes": "4 x 4 lattice at half filling with periodic boundary conditions (Table tab:hubbard caption and Eq. eq:hubbard). The spin sector is not stated; the ground state is a singlet (Nup = Ndown = 8). Above the exact-diagonalization energy printed in the same table."
     },
     {
+      "id": "r9",
       "benchmark_id": "hubbard-square-4x4-pbc-u4-n16-sz0",
       "system_description": "Hubbard, 4 × 4 · U/t = 4 · periodic · half filling (16 electrons). H = -t sum_<ij>,s (c†_is c_js + h.c.) + U sum_i n_iup n_idown; t = 1",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -201,6 +210,7 @@
       "notes": "4 x 4 lattice at half filling with periodic boundary conditions (Table tab:hubbard caption and Eq. eq:hubbard). The spin sector is not stated; the ground state is a singlet (Nup = Ndown = 8). Above the exact-diagonalization energy printed in the same table."
     },
     {
+      "id": "r10",
       "benchmark_id": "hubbard-square-4x4-pbc-u8-n16-sz0",
       "system_description": "Hubbard, 4 × 4 · U/t = 8 · periodic · half filling (16 electrons). H = -t sum_<ij>,s (c†_is c_js + h.c.) + U sum_i n_iup n_idown; t = 1",
       "method": "Transformer quantum state (TQS)",
@@ -222,6 +232,7 @@
       "notes": "4 x 4 lattice at half filling with periodic boundary conditions (Table tab:hubbard caption and Eq. eq:hubbard). The spin sector is not stated; the ground state is a singlet (Nup = Ndown = 8). Above the exact-diagonalization energy printed in the same table."
     },
     {
+      "id": "r11",
       "benchmark_id": "hubbard-square-4x4-pbc-u8-n16-sz0",
       "system_description": "Hubbard, 4 × 4 · U/t = 8 · periodic · half filling (16 electrons). H = -t sum_<ij>,s (c†_is c_js + h.c.) + U sum_i n_iup n_idown; t = 1",
       "method": "Physics-inspired transformer quantum state (PITQS)",
@@ -243,5 +254,6 @@
       "notes": "4 x 4 lattice at half filling with periodic boundary conditions (Table tab:hubbard caption and Eq. eq:hubbard). The spin sector is not stated; the ground state is a singlet (Nup = Ndown = 8). Above the exact-diagonalization energy printed in the same table."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

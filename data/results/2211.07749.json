@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2211.07749v2",
     "title": "High-accuracy variational Monte Carlo for frustrated magnets with deep neural networks",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "10x10 square lattice, periodic; J1 = 1, J2 = 0.5; S = sigma/2; total Sz = 0",
       "method": "Group-convolutional neural network",
@@ -33,6 +34,7 @@
       "notes": "Also tabulated in arXiv:2310.05715v2 Table 1 with 67548 parameters. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-triangular-6x6-pbc-sz0",
       "system_description": "6x6 triangular lattice, periodic along both primitive vectors; J = 1; S = sigma/2; total Sz = 0",
       "method": "Group-convolutional neural network",
@@ -54,6 +56,7 @@
       "notes": "varbench triangular_36_P lists the exact diagonalization value -80.6937689612426 in the Pauli convention, i.e. -0.5603734 per site in the spin convention. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "Group-convolutional neural network",
@@ -75,6 +78,7 @@
       "notes": "Spin-1/2 J1-J2 model, periodic clusters. The square-lattice GCNNs have L layers of six feature maps (Sec. Ground-state energies)."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-12x12-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Group-convolutional neural network",
@@ -96,6 +100,7 @@
       "notes": "Spin-1/2 J1-J2 model, periodic clusters. The square-lattice GCNNs have L layers of six feature maps (Sec. Ground-state energies)."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-12x12-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 12 × 12 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "Group-convolutional neural network",
@@ -117,6 +122,7 @@
       "notes": "Spin-1/2 J1-J2 model, periodic clusters. The square-lattice GCNNs have L layers of six feature maps (Sec. Ground-state energies)."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-16x16-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 16 × 16 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Group-convolutional neural network",
@@ -138,6 +144,7 @@
       "notes": "Spin-1/2 J1-J2 model, periodic clusters. The square-lattice GCNNs have L layers of six feature maps (Sec. Ground-state energies)."
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-square-16x16-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 16 × 16 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "Group-convolutional neural network",
@@ -159,6 +166,7 @@
       "notes": "Spin-1/2 J1-J2 model, periodic clusters. The square-lattice GCNNs have L layers of six feature maps (Sec. Ground-state energies)."
     },
     {
+      "id": "r8",
       "benchmark_id": "j1j2-triangular-6x6-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Group-convolutional neural network",
@@ -180,6 +188,7 @@
       "notes": "Spin-1/2 J1-J2 model, periodic clusters. The square-lattice GCNNs have L layers of six feature maps (Sec. Ground-state energies). The 36-site cluster is the 6 x 6 rhombus of the J2 = 0 entry; the exact energy -0.515564 is in the same row."
     },
     {
+      "id": "r9",
       "benchmark_id": "heisenberg-triangular-108-pbc-sz0",
       "system_description": "Heisenberg, 6√3 × 6√3 (tilted) · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Group-convolutional neural network",
@@ -201,6 +210,7 @@
       "notes": "Spin-1/2 J1-J2 model, energies in units of J1 per spin (table caption). The paper does not describe the 108-site cluster. The script dimerdimer3L2.py in the arXiv source of this version builds the 3L^2 = 108-site cluster with L = 6 as nk.graph.Lattice(basis_vectors = [[1,0],[3/2,3**0.5/2]], extent = [3*L, L], max_neighbor_order = 2), i.e. periodic along (18, 0) and (9, 3 sqrt(3)). These span the same superlattice as the instance's T1 = (9, 3 sqrt(3)) and T2 = (9, -3 sqrt(3)) of Kochkov et al., since (18, 0) = T1 + T2, and its first and second neighbors are the instance's. The script loads the saved 108-site GCNN in the Hilbert space of total Sz = 0 (nk.hilbert.Spin(total_sz = 0)) with exchange sampling. Plain GCNN with 8 layers of 6 feature maps, trained with 4096 samples for about 2000 steps (Sec. Triangular-lattice J1-J2 model). <S^2> = 0.131(4) in the same row."
     },
     {
+      "id": "r10",
       "benchmark_id": "j1j2-triangular-108-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6√3 × 6√3 (tilted) · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Group-convolutional neural network",
@@ -222,6 +232,7 @@
       "notes": "Spin-1/2 J1-J2 model, energies in units of J1 per spin (table caption). The paper does not describe the 108-site cluster. The script dimerdimer3L2.py in the arXiv source of this version builds the 3L^2 = 108-site cluster with L = 6 as nk.graph.Lattice(basis_vectors = [[1,0],[3/2,3**0.5/2]], extent = [3*L, L], max_neighbor_order = 2), i.e. periodic along (18, 0) and (9, 3 sqrt(3)). These span the same superlattice as the instance's T1 = (9, 3 sqrt(3)) and T2 = (9, -3 sqrt(3)) of Kochkov et al., since (18, 0) = T1 + T2, and its first and second neighbors are the instance's. The script loads the saved 108-site GCNN in the Hilbert space of total Sz = 0 (nk.hilbert.Spin(total_sz = 0)) with exchange sampling. Residual GCNN with 12 blocks of six feature maps, trained with LayerSR on 4096 and then 16384 samples (Sec. Triangular-lattice J1-J2 model). <S^2> = 0.208(7) in the same row."
     },
     {
+      "id": "r11",
       "benchmark_id": "j1j2-triangular-108-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6√3 × 6√3 (tilted) · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Group-convolutional neural network",
@@ -243,5 +254,6 @@
       "notes": "Spin-1/2 J1-J2 model, energies in units of J1 per spin (table caption). The paper does not describe the 108-site cluster. The script dimerdimer3L2.py in the arXiv source of this version builds the 3L^2 = 108-site cluster with L = 6 as nk.graph.Lattice(basis_vectors = [[1,0],[3/2,3**0.5/2]], extent = [3*L, L], max_neighbor_order = 2), i.e. periodic along (18, 0) and (9, 3 sqrt(3)). These span the same superlattice as the instance's T1 = (9, 3 sqrt(3)) and T2 = (9, -3 sqrt(3)) of Kochkov et al., since (18, 0) = T1 + T2, and its first and second neighbors are the instance's. The script loads the saved 108-site GCNN in the Hilbert space of total Sz = 0 (nk.hilbert.Spin(total_sz = 0)) with exchange sampling. One Lanczos step applied to the residual GCNN of the GCNN column (Sec. Triangular-lattice J1-J2 model and appendix 'Implementation of the Lanczos step')."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

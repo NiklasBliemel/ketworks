@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "title": "Gapless Nature of Spin Liquid in the $S=1/2$ Kagome Heisenberg Antiferromagnet with Neural-Network Quantum States",
     "authors": "Andreas Raikos, Alessandro Sinibaldi, Riccardo Rende, Giuseppe Carleo, Federico Becca, Luciano Loris Viteritti",
@@ -15,6 +15,7 @@
   ],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-kagome-4x4-pbc-sz0",
       "system_description": "Spin-1/2 nearest-neighbor kagome Heisenberg H = J sum_<ij> S_i dot S_j, S = sigma/2, J = 1, no offset; 4 x 4 three-site cells (48 spins), rhombic periodic torus along both triangular Bravais vectors, each undirected bond once; total Sz = 0, momentum Gamma, even spin-inversion parity. C6v A1 projection.",
       "method": "Time-reversal-symmetric vision transformer",
@@ -36,6 +37,7 @@
       "notes": "Printed variance per site 0.00139(1); its central value is recorded. Parenthesized energy uncertainty is printed, but its precise statistical definition is not stated, hence unspecified. Closed-form classical q=0 phase prior (phi=0,+/-2pi/3 by sublattice), not an ED sign. Sz=0 is explicitly enforced by sampling. Source code train_kagome.py at tachys-dev/kagome_vit commit 9be57ce9c34fee73d0c88f0792556eb31241bf3a, SHA256 a8030ba1c8c7fcea2a50481fa64e962daa3ccf619711b5c2fc7e1517aef1261d, confirms the three-site primitive cell and six undirected bonds per cell. Its basis equals the registered basis up to inversion and translation. Architecture/sampling evidence is from this paper, not another paper."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz0",
       "system_description": "Spin-1/2 nearest-neighbor kagome Heisenberg H = J sum_<ij> S_i dot S_j, S = sigma/2, J = 1, no offset; 6 x 6 three-site cells (108 spins), rhombic periodic torus along both triangular Bravais vectors, each undirected bond once; total Sz = 0, momentum Gamma, even spin-inversion parity. C6v A1 projection.",
       "method": "Time-reversal-symmetric vision transformer",
@@ -57,6 +59,7 @@
       "notes": "Printed variance per site 0.00268(4); its central value is recorded. Parenthesized energy uncertainty is printed, but its precise statistical definition is not stated, hence unspecified. Closed-form classical q=0 phase prior (phi=0,+/-2pi/3 by sublattice), not an ED sign. Sz=0 is explicitly enforced by sampling. Source code train_kagome.py at tachys-dev/kagome_vit commit 9be57ce9c34fee73d0c88f0792556eb31241bf3a, SHA256 a8030ba1c8c7fcea2a50481fa64e962daa3ccf619711b5c2fc7e1517aef1261d, confirms the three-site primitive cell and six undirected bonds per cell. Its basis equals the registered basis up to inversion and translation. Architecture/sampling evidence is from this paper, not another paper."
     },
     {
+      "id": "r3",
       "benchmark_id": "heisenberg-kagome-8x8-pbc-sz0",
       "system_description": "Spin-1/2 nearest-neighbor kagome Heisenberg H = J sum_<ij> S_i dot S_j, S = sigma/2, J = 1, no offset; 8 x 8 three-site cells (192 spins), rhombic periodic torus along both triangular Bravais vectors, each undirected bond once; total Sz = 0, momentum Gamma, even spin-inversion parity. C6v A1 projection.",
       "method": "Time-reversal-symmetric vision transformer",
@@ -78,6 +81,7 @@
       "notes": "Printed variance per site 0.00404(2); its central value is recorded. Parenthesized energy uncertainty is printed, but its precise statistical definition is not stated, hence unspecified. Closed-form classical q=0 phase prior (phi=0,+/-2pi/3 by sublattice), not an ED sign. Sz=0 is explicitly enforced by sampling. Source code train_kagome.py at tachys-dev/kagome_vit commit 9be57ce9c34fee73d0c88f0792556eb31241bf3a, SHA256 a8030ba1c8c7fcea2a50481fa64e962daa3ccf619711b5c2fc7e1517aef1261d, confirms the three-site primitive cell and six undirected bonds per cell. Its basis equals the registered basis up to inversion and translation. Architecture/sampling evidence is from this paper, not another paper."
     },
     {
+      "id": "r4",
       "benchmark_id": "heisenberg-kagome-10x10-pbc-sz0",
       "system_description": "Spin-1/2 nearest-neighbor kagome Heisenberg H = J sum_<ij> S_i dot S_j, S = sigma/2, J = 1, no offset; 10 x 10 three-site cells (300 spins), rhombic periodic torus along both triangular Bravais vectors, each undirected bond once; total Sz = 0, momentum Gamma, even spin-inversion parity. C6v A1 projection.",
       "method": "Time-reversal-symmetric vision transformer",
@@ -98,5 +102,6 @@
       "parameter_count": null,
       "notes": "Printed variance per site 0.00400(2); its central value is recorded. Parenthesized energy uncertainty is printed, but its precise statistical definition is not stated, hence unspecified. Closed-form classical q=0 phase prior (phi=0,+/-2pi/3 by sublattice), not an ED sign. Sz=0 is explicitly enforced by sampling. Source code train_kagome.py at tachys-dev/kagome_vit commit 9be57ce9c34fee73d0c88f0792556eb31241bf3a, SHA256 a8030ba1c8c7fcea2a50481fa64e962daa3ccf619711b5c2fc7e1517aef1261d, confirms the three-site primitive cell and six undirected bonds per cell. Its basis equals the registered basis up to inversion and translation. Architecture/sampling evidence is from this paper, not another paper."
     }
-  ]
+  ],
+  "data": []
 }

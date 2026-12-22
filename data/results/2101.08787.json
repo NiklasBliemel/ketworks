@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2101.08787v2",
     "title": "Broken-Symmetry Ground States of the Heisenberg model on the Pyrochlore Lattice",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-pyrochlore-2x2x2-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg model on the pyrochlore lattice, Eq. (1) at lambda = 1, j2 = 0 (H = j1 sum S_i · S_j with spin operators), j1 = 1, periodic 4 x 2^3 cluster.",
       "method": "NQS CNN",
@@ -33,6 +34,7 @@
       "notes": "Energy per site in spin units (S = sigma/2), as printed. The paper states that the mVMC error bars are statistical; the meaning of the NQS error bar is not stated."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-pyrochlore-3x3x3-pbc-sz0",
       "system_description": "Spin-1/2 Heisenberg model on the pyrochlore lattice, Eq. (1) at lambda = 1, j2 = 0 (H = j1 sum S_i · S_j with spin operators), j1 = 1, periodic 4 x 3^3 cluster.",
       "method": "NQS CNN",
@@ -54,6 +56,7 @@
       "notes": "Energy per site in spin units (S = sigma/2), as printed. The paper states that the mVMC error bars are statistical; the meaning of the NQS error bar is not stated. Varbench lists the same energy (pyrochlore-3x3x3_108_P, -208.48(4) in the Pauli convention)."
     },
     {
+      "id": "r3",
       "benchmark_id": "heisenberg-pyrochlore-2x2x4-pbc-sz0",
       "system_description": "Heisenberg, 2 × 2 × 4 primitive cells · 64 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "NQS CNN",
@@ -75,6 +78,7 @@
       "notes": "Energy per site in spin units (S = sigma/2), as printed. The meaning of the NQS error bar is not stated."
     },
     {
+      "id": "r4",
       "benchmark_id": "heisenberg-pyrochlore-2x2x6-pbc-sz0",
       "system_description": "Heisenberg, 2 × 2 × 6 primitive cells · 96 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "NQS CNN",
@@ -96,5 +100,6 @@
       "notes": "Energy per site in spin units (S = sigma/2), as printed. The meaning of the NQS error bar is not stated."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

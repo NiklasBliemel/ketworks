@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2110.06390v1",
     "title": "Learning ground states of quantum Hamiltonians with graph networks",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Graph neural network",
@@ -33,6 +34,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r2",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Graph neural network",
@@ -54,6 +56,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Residual convolutional network",
@@ -75,6 +78,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Graph neural network",
@@ -96,6 +100,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Graph neural network",
@@ -117,6 +122,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Residual convolutional network",
@@ -138,6 +144,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r7",
       "benchmark_id": "heisenberg-square-10x10-pbc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Graph neural network",
@@ -159,6 +166,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. The error is printed as (0): it rounds to zero in the last printed digit, and is recorded as an upper bound of one unit in that digit, 0.0001 (decision P9 of 2026-11-02). The GNN-2 entry of the same row, -0.5023(5), repeats the 36-site J2 = 0.5 value; it is a misprint and is not recorded."
     },
     {
+      "id": "r8",
       "benchmark_id": "heisenberg-square-10x10-pbc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Residual convolutional network",
@@ -180,6 +188,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. The GNN entry of this row, -0.6708(0), is recorded as an upper bound; the GNN-2 entry, -0.5023(5), repeats the 36-site J2 = 0.5 value and is not recorded."
     },
     {
+      "id": "r9",
       "benchmark_id": "j1j2-honeycomb-7x7-pbc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 7 × 7 cells · J₂/J₁ = 0.2 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Graph neural network",
@@ -201,6 +210,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 98: periodic vectors 7 a1 and 7 a2 with a1,2 = (sqrt(3)/2, +-3/2) (table:lattices_apx), the 7 x 7 honeycomb torus."
     },
     {
+      "id": "r10",
       "benchmark_id": "j1j2-honeycomb-7x7-pbc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 7 × 7 cells · J₂/J₁ = 0.2 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Graph neural network",
@@ -222,6 +232,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 98: periodic vectors 7 a1 and 7 a2 with a1,2 = (sqrt(3)/2, +-3/2) (table:lattices_apx), the 7 x 7 honeycomb torus."
     },
     {
+      "id": "r11",
       "benchmark_id": "j1j2-honeycomb-7x7-pbc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 7 × 7 cells · J₂/J₁ = 0.2 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Residual convolutional network",
@@ -243,6 +254,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 98: periodic vectors 7 a1 and 7 a2 with a1,2 = (sqrt(3)/2, +-3/2) (table:lattices_apx), the 7 x 7 honeycomb torus."
     },
     {
+      "id": "r12",
       "benchmark_id": "heisenberg-triangular-108-pbc-sz0",
       "system_description": "Heisenberg, 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Graph neural network",
@@ -264,6 +276,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r13",
       "benchmark_id": "heisenberg-triangular-108-pbc-sz0",
       "system_description": "Heisenberg, 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Graph neural network",
@@ -285,6 +298,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r14",
       "benchmark_id": "heisenberg-triangular-108-pbc-sz0",
       "system_description": "Heisenberg, 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Residual convolutional network",
@@ -306,6 +320,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r15",
       "benchmark_id": "j1j2-triangular-6x6-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Graph neural network",
@@ -327,6 +342,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 36: periodic vectors (6, 0) and (3, 3 sqrt(3)), the 6 x 6 rhombus (table:lattices_apx)."
     },
     {
+      "id": "r16",
       "benchmark_id": "j1j2-triangular-6x6-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Graph neural network",
@@ -348,6 +364,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 36: periodic vectors (6, 0) and (3, 3 sqrt(3)), the 6 x 6 rhombus (table:lattices_apx)."
     },
     {
+      "id": "r17",
       "benchmark_id": "j1j2-triangular-6x6-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Residual convolutional network",
@@ -369,6 +386,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 36: periodic vectors (6, 0) and (3, 3 sqrt(3)), the 6 x 6 rhombus (table:lattices_apx)."
     },
     {
+      "id": "r18",
       "benchmark_id": "j1j2-triangular-108-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 108 sites · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Graph neural network",
@@ -390,6 +408,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r19",
       "benchmark_id": "j1j2-triangular-108-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 108 sites · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Graph neural network",
@@ -411,6 +430,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r20",
       "benchmark_id": "j1j2-triangular-108-pbc-j2-0p125-sz0",
       "system_description": "J₁–J₂ Heisenberg, 108 sites · J₂/J₁ = 0.125 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.125; no constant shift",
       "method": "Residual convolutional network",
@@ -432,6 +452,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy."
     },
     {
+      "id": "r21",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz0",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Graph neural network",
@@ -453,6 +474,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 108: periodic vectors (6, 0) and (3, 3 sqrt(3)), i.e. 6 a1 and 6 a2 with a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (table:lattices_apx)."
     },
     {
+      "id": "r22",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz0",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Graph neural network",
@@ -474,6 +496,7 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 108: periodic vectors (6, 0) and (3, 3 sqrt(3)), i.e. 6 a1 and 6 a2 with a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (table:lattices_apx)."
     },
     {
+      "id": "r23",
       "benchmark_id": "heisenberg-kagome-6x6-pbc-sz0",
       "system_description": "Heisenberg, 6 × 6 cells · 108 sites · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Residual convolutional network",
@@ -495,5 +518,6 @@
       "notes": "Hamiltonian H = sum_<ij> S_i S_j + J2 sum_<<ij>> S_i S_j with spin-1/2 operators and J1 = 1 (Sec. Methods); periodic clusters of the appendix table of cluster vectors (table:lattices_apx). Sampling uses spin-exchange moves, which conserve the total Sz; the Sz of the initial configurations is not stated. Optimized by imaginary-time supervised wave-function optimization (IT-SWO); the recorded value is a directly evaluated variational energy. Cluster N = 108: periodic vectors (6, 0) and (3, 3 sqrt(3)), i.e. 6 a1 and 6 a2 with a1 = (1, 0), a2 = (1/2, sqrt(3)/2) (table:lattices_apx)."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

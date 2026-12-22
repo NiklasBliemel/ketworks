@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "1903.06713v1",
     "title": "Study of the Two-Dimensional Frustrated J1-J2 Model with Neural Network Quantum States",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p5-sz0",
       "system_description": "10x10 square lattice, periodic; J1 = 1, J2 = 0.5; S = sigma/2; total Sz = 0",
       "method": "Convolutional neural network",
@@ -33,6 +34,7 @@
       "notes": "Also tabulated in arXiv:2005.14142v6 Table II and arXiv:2310.05715v2 Table 1. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-square-6x6-pbc-sz0",
       "system_description": "Heisenberg, 6 × 6 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Convolutional neural network",
@@ -54,6 +56,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r3",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.2 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Convolutional neural network",
@@ -75,6 +78,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r4",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.4 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "Convolutional neural network",
@@ -96,6 +100,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r5",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p45-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.45 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.45; no constant shift",
       "method": "Convolutional neural network",
@@ -117,6 +122,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r6",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p5-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.5 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.5; no constant shift",
       "method": "Convolutional neural network",
@@ -138,6 +144,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r7",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "Convolutional neural network",
@@ -159,6 +166,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r8",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.6 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "Convolutional neural network",
@@ -180,6 +188,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r9",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 0.8 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Convolutional neural network",
@@ -201,6 +210,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r10",
       "benchmark_id": "j1j2-square-6x6-pbc-j2-1-sz0",
       "system_description": "J₁–J₂ Heisenberg, 6 × 6 · J₂/J₁ = 1 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 1; no constant shift",
       "method": "Convolutional neural network",
@@ -222,6 +232,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r11",
       "benchmark_id": "heisenberg-square-10x10-pbc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Convolutional neural network",
@@ -243,6 +254,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r12",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p2-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.2 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.2; no constant shift",
       "method": "Convolutional neural network",
@@ -264,6 +276,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r13",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p4-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.4 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.4; no constant shift",
       "method": "Convolutional neural network",
@@ -285,6 +298,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r14",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p45-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.45 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.45; no constant shift",
       "method": "Convolutional neural network",
@@ -306,6 +320,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r15",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p55-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.55 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.55; no constant shift",
       "method": "Convolutional neural network",
@@ -327,6 +342,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r16",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p6-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.6 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.6; no constant shift",
       "method": "Convolutional neural network",
@@ -348,6 +364,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r17",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-0p8-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 0.8 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 0.8; no constant shift",
       "method": "Convolutional neural network",
@@ -369,6 +386,7 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     },
     {
+      "id": "r18",
       "benchmark_id": "j1j2-square-10x10-pbc-j2-1-sz0",
       "system_description": "J₁–J₂ Heisenberg, 10 × 10 · J₂/J₁ = 1 · periodic · Sz = 0. H = J1 sum_<ij> S_i · S_j + J2 sum_<<ij>> S_i · S_j; spin-1/2 operators S = sigma/2; J1 = 1; J2 = 1; no constant shift",
       "method": "Convolutional neural network",
@@ -390,5 +408,6 @@
       "notes": "Spin operators, square lattice with periodic boundaries, restricted to the zero-magnetization sector (Sec. Model). The parenthesized error is the one printed in the appendix table."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

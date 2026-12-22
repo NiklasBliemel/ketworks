@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2203.09472v3",
     "title": "Electronic excited states in deep variational Monte Carlo",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-li-isolated-atom-s1",
       "system_description": "Li atom, all electrons, clamped point nucleus, 2 up and 1 down electrons",
       "method": "PauliNet",
@@ -34,6 +35,7 @@
       "notes": "N_up = 2, N_down = 1: the CASSCF baseline of Supplementary Table VIII has M = 1 for this atom ('M = (N_up - N_down)/2' in the text, but M = 1 for Li and B can only be N_up - N_down), and PauliNet keeps the S_z of its baseline. The C, N and O rows of the same table are in the sectors with M = 0, 1 and 0 (low M_S), other instances than the high-spin sectors, and are recorded on those (decision P6, 2026-11-02)."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom, all electrons, clamped point nucleus, 2 up and 2 down electrons",
       "method": "PauliNet",
@@ -55,6 +57,7 @@
       "notes": "N_up = 2, N_down = 2: the CASSCF baseline of Supplementary Table VIII has M = 0 for this atom ('M = (N_up - N_down)/2' in the text, but M = 1 for Li and B can only be N_up - N_down), and PauliNet keeps the S_z of its baseline. The C, N and O rows of the same table are in the sectors with M = 0, 1 and 0 (low M_S), other instances than the high-spin sectors, and are recorded on those (decision P6, 2026-11-02)."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom, all electrons, clamped point nucleus, 3 up and 2 down electrons",
       "method": "PauliNet",
@@ -76,6 +79,7 @@
       "notes": "N_up = 3, N_down = 2: the CASSCF baseline of Supplementary Table VIII has M = 1 for this atom ('M = (N_up - N_down)/2' in the text, but M = 1 for Li and B can only be N_up - N_down), and PauliNet keeps the S_z of its baseline. The C, N and O rows of the same table are in the sectors with M = 0, 1 and 0 (low M_S), other instances than the high-spin sectors, and are recorded on those (decision P6, 2026-11-02)."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-c-isolated-atom-s0",
       "system_description": "C atom, all electrons, clamped point nucleus, 3 up and 3 down electrons",
       "method": "PauliNet",
@@ -97,6 +101,7 @@
       "notes": "N_up = 3, N_down = 3: the CASSCF baseline of Supplementary Table VIII has M = 0 for C, and PauliNet keeps the S_z of its baseline ('Spin treatment', Methods). This is the M_S = 0 sector of the 3P ground term, below its maximal M_S = 1 (decision P6, 2026-11-02): the exact energy is that of the ground term, the variational problem is another instance than mol-c-isolated-atom-s2."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-n-isolated-atom-s1",
       "system_description": "N atom, all electrons, clamped point nucleus, 4 up and 3 down electrons",
       "method": "PauliNet",
@@ -118,6 +123,7 @@
       "notes": "N_up = 4, N_down = 3: the CASSCF baseline of Supplementary Table VIII has M = 1 for N, which for an odd number of electrons can only be N_up - N_down = 1, as for Li and B; PauliNet keeps the S_z of its baseline ('Spin treatment', Methods). This is the M_S = 1/2 sector of the 4S ground term, below its maximal M_S = 3/2 (decision P6, 2026-11-02); another instance than mol-n-isolated-atom-s3."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-o-isolated-atom-s0",
       "system_description": "O atom, all electrons, clamped point nucleus, 4 up and 4 down electrons",
       "method": "PauliNet",
@@ -139,6 +145,7 @@
       "notes": "N_up = 4, N_down = 4: the CASSCF baseline of Supplementary Table VIII has M = 0 for O, and PauliNet keeps the S_z of its baseline ('Spin treatment', Methods). This is the M_S = 0 sector of the 3P ground term, below its maximal M_S = 1 (decision P6, 2026-11-02); another instance than mol-o-isolated-atom-s2."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-ethene-barbatti-torsion-0-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 0 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -160,6 +167,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-ethene-barbatti-torsion-15-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 15 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -181,6 +189,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-ethene-barbatti-torsion-30-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 30 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -202,6 +211,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-ethene-barbatti-torsion-45-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 45 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -223,6 +233,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-ethene-barbatti-torsion-60-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 60 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -244,6 +255,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-ethene-barbatti-torsion-70-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 70 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -265,6 +277,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-ethene-barbatti-torsion-80-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 80 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -286,6 +299,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-ethene-barbatti-torsion-85-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 85 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -307,6 +321,7 @@
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-ethene-barbatti-torsion-90-deg-s0",
       "system_description": "Ethene at the geometry 'Barbatti torsion 90 deg', all electrons, 8 up and 8 down electrons, clamped nuclei",
       "method": "PauliNet",
@@ -327,5 +342,6 @@
       "parameter_count": null,
       "notes": "Geometry: the planar ethylene of Barbatti, Paier and Lischka (2004), printed in arXiv:2203.09472v3 Supplementary Table I, with the torsion angle tau varied 'while keeping all other geometric parameters fixed' (2203.09472v3, Results): the CH2 group on the +x carbon is rotated rigidly about the C-C axis, as in the code release of Pfau et al. (google-deepmind/ferminet, ferminet/configs/excited/twisted_ethylene.py) and the parametrized table of arXiv:2503.19847v2 (tab:ethylen_geom); coordinates rounded to 1e-6 angstrom. Singlet, N_up = N_down = 8. The CASSCF baseline is a singlet (Supplementary Table VIII, C2H4: M = 0), and for ethylene the spin state is held by the frozen determinant coefficients ('Spin treatment', Methods). The pyramidalization rows of the same table (phi at tau = 90 deg) are another geometry family and are not recorded."
     }
-  ]
+  ],
+  "data": []
 }

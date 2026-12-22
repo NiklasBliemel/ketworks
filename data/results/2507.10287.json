@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2507.10287v1",
     "title": "Grassmann Variational Monte Carlo with neural wave functions",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heisenberg-square-10x10-pbc-sz0",
       "system_description": "Heisenberg, 10 × 10 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Grassmann VMC, ConvNeXt CNN backflow with RBM heads",
@@ -34,6 +35,7 @@
       "notes": "Printed V-score 1e-4; the paper's QMC reference for this state is shown in Fig. 10x10. The ansatz is the span of several neural wave functions phi_i(s) = f_theta_i(CNN_Theta(s)): a shared real-valued ConvNeXt-style CNN acting as a common backflow of the spin configuration, followed by one complex-valued RBM head per state, with the Marshall sign rule applied, translation and spin-flip symmetry enforced, and sampling restricted to zero total S^z (Sec. on the Heisenberg model). The states are optimized jointly with Grassmann VMC, and the printed E_0 is the lowest eigenvalue of the Hamiltonian projected on the optimized subspace, a Ritz upper bound on the ground-state energy. Ground states of jointly optimized multi-state models are eligible by the maintainer's decision of 2026-10-26. The (q_x, q_y, q_sf) = (0, 0, 0) sector holds the ground state for this even-L lattice (Marshall sign, N/2 even). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified."
     },
     {
+      "id": "r2",
       "benchmark_id": "heisenberg-square-6x6-pbc-sz0",
       "system_description": "Heisenberg, 6 × 6 · J = 1 · periodic · Sz = 0. H = J sum_<ij> S_i · S_j; spin-1/2 operators S = sigma/2; J = 1; no constant shift",
       "method": "Grassmann VMC, ConvNeXt CNN backflow with RBM heads",
@@ -54,5 +56,6 @@
       "parameter_count": null,
       "notes": "The same row prints the ED value -0.67887215, which this energy lies above. The ansatz is the span of several neural wave functions phi_i(s) = f_theta_i(CNN_Theta(s)): a shared real-valued ConvNeXt-style CNN acting as a common backflow of the spin configuration, followed by one complex-valued RBM head per state, with the Marshall sign rule applied, translation and spin-flip symmetry enforced, and sampling restricted to zero total S^z (Sec. on the Heisenberg model). The states are optimized jointly with Grassmann VMC, and the printed E_0 is the lowest eigenvalue of the Hamiltonian projected on the optimized subspace, a Ritz upper bound on the ground-state energy. Ground states of jointly optimized multi-state models are eligible by the maintainer's decision of 2026-10-26. The (q_x, q_y, q_sf) = (0, 0, 0) sector holds the ground state for this even-L lattice (Marshall sign, N/2 even). The paper does not state the meaning of the parenthesized error, so it is recorded as unspecified."
     }
-  ]
+  ],
+  "data": []
 }

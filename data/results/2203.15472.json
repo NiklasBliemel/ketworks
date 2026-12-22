@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2203.15472v2",
     "title": "Ab initio calculation of real solids via neural network ansatz",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "heg3d-sc-n54-unpol-rs0p5",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 0.5, simple cubic cell, Gamma point",
       "method": "DeepSolid",
@@ -33,6 +34,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald summation for lattice sums (text); Madelung inclusion not stated explicitly, but BF-DMC column equals Lopez Rios 2006 values and Pescia et al. compare directly -> consistent convention. Boundary: periodic; HEG at a single (Gamma) point - closed-shell configuration, TABC used only for graphene (Gamma not stated explicitly for HEG)."
     },
     {
+      "id": "r2",
       "benchmark_id": "heg3d-sc-n54-unpol-rs1",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 1, simple cubic cell, Gamma point",
       "method": "DeepSolid",
@@ -54,6 +56,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald summation for lattice sums (text); Madelung inclusion not stated explicitly, but BF-DMC column equals Lopez Rios 2006 values and Pescia et al. compare directly -> consistent convention. Boundary: periodic; HEG at a single (Gamma) point - closed-shell configuration, TABC used only for graphene (Gamma not stated explicitly for HEG)."
     },
     {
+      "id": "r3",
       "benchmark_id": "heg3d-sc-n54-unpol-rs2",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 2, simple cubic cell, Gamma point",
       "method": "DeepSolid",
@@ -75,6 +78,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald summation for lattice sums (text); Madelung inclusion not stated explicitly, but BF-DMC column equals Lopez Rios 2006 values and Pescia et al. compare directly -> consistent convention. Boundary: periodic; HEG at a single (Gamma) point - closed-shell configuration, TABC used only for graphene (Gamma not stated explicitly for HEG)."
     },
     {
+      "id": "r4",
       "benchmark_id": "heg3d-sc-n54-unpol-rs5",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 5, simple cubic cell, Gamma point",
       "method": "DeepSolid",
@@ -96,6 +100,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald summation for lattice sums (text); Madelung inclusion not stated explicitly, but BF-DMC column equals Lopez Rios 2006 values and Pescia et al. compare directly -> consistent convention. Boundary: periodic; HEG at a single (Gamma) point - closed-shell configuration, TABC used only for graphene (Gamma not stated explicitly for HEG)."
     },
     {
+      "id": "r5",
       "benchmark_id": "heg3d-sc-n54-unpol-rs10",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 10, simple cubic cell, Gamma point",
       "method": "DeepSolid",
@@ -117,6 +122,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald summation for lattice sums (text); Madelung inclusion not stated explicitly, but BF-DMC column equals Lopez Rios 2006 values and Pescia et al. compare directly -> consistent convention. Boundary: periodic; HEG at a single (Gamma) point - closed-shell configuration, TABC used only for graphene (Gamma not stated explicitly for HEG)."
     },
     {
+      "id": "r6",
       "benchmark_id": "heg3d-sc-n54-unpol-rs20",
       "system_description": "3D homogeneous electron gas, N = 54 (27 up, 27 down), r_s = 20, simple cubic cell, Gamma point",
       "method": "DeepSolid",
@@ -138,6 +144,7 @@
       "notes": "As printed (energy per electron, in Hartree). Madelung term: Ewald summation for lattice sums (text); Madelung inclusion not stated explicitly, but BF-DMC column equals Lopez Rios 2006 values and Pescia et al. compare directly -> consistent convention. Boundary: periodic; HEG at a single (Gamma) point - closed-shell configuration, TABC used only for graphene (Gamma not stated explicitly for HEG)."
     },
     {
+      "id": "r7",
       "benchmark_id": "solid-graphene-honeycomb-c-c-1p421-a-2x2x1-primitive-cells-gamma",
       "system_description": "Graphene, 2x2 supercell of the primitive cell of Supplementary Table 5 (C-C 1.421 angstrom, 52.9177 angstrom vacuum), 8 C, 48 electrons, all-electron, twist k1 = 0 in units of the supercell reciprocal vectors",
       "method": "DeepSolid",
@@ -159,6 +166,7 @@
       "notes": "Energy per primitive cell (2 C atoms), Hartree, as printed. Twists defined in Supplementary Note on TABC: k1 = 0, k2 = (1/3) b1^S + (1/3) b2^S, k3 = (2/3) b1^S + (1/3) b2^S."
     },
     {
+      "id": "r8",
       "benchmark_id": "solid-graphene-honeycomb-c-c-1p421-a-2x2x1-primitive-cells-k1o3-1o3-0",
       "system_description": "Graphene, 2x2 supercell of the primitive cell of Supplementary Table 5 (C-C 1.421 angstrom, 52.9177 angstrom vacuum), 8 C, 48 electrons, all-electron, twist k2 = (1/3) b1 + (1/3) b2 in units of the supercell reciprocal vectors",
       "method": "DeepSolid",
@@ -180,6 +188,7 @@
       "notes": "Energy per primitive cell (2 C atoms), Hartree, as printed. Twists defined in Supplementary Note on TABC: k1 = 0, k2 = (1/3) b1^S + (1/3) b2^S, k3 = (2/3) b1^S + (1/3) b2^S."
     },
     {
+      "id": "r9",
       "benchmark_id": "solid-graphene-honeycomb-c-c-1p421-a-2x2x1-primitive-cells-k2o3-1o3-0",
       "system_description": "Graphene, 2x2 supercell of the primitive cell of Supplementary Table 5 (C-C 1.421 angstrom, 52.9177 angstrom vacuum), 8 C, 48 electrons, all-electron, twist k3 = (2/3) b1 + (1/3) b2 in units of the supercell reciprocal vectors",
       "method": "DeepSolid",
@@ -201,6 +210,7 @@
       "notes": "Energy per primitive cell (2 C atoms), Hartree, as printed. Twists defined in Supplementary Note on TABC: k1 = 0, k2 = (1/3) b1^S + (1/3) b2^S, k3 = (2/3) b1^S + (1/3) b2^S."
     },
     {
+      "id": "r10",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-3p4-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 3.4 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -222,6 +232,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (-0.0099) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r11",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-3p6-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 3.6 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -243,6 +254,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (-0.0067) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r12",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-3p8-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 3.8 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -264,6 +276,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (-0.0042) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r13",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-4p0-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 4.0 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -285,6 +298,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (-0.0021) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r14",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-4p2-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 4.2 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -306,6 +320,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (-0.0004) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r15",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-4p4-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 4.4 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -327,6 +342,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (0.0009) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r16",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-4p6-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 4.6 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -348,6 +364,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (0.0020) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r17",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-4p8-a-2x2x2-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 4.8 angstrom (Supplementary Table 7 geometry), 2x2x2 supercell of the primitive cell, 32 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -369,6 +386,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction in the next column (0.0030) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point, and Gerard et al. (arXiv:2405.07599) state that this calculation used the Gamma point only."
     },
     {
+      "id": "r18",
       "benchmark_id": "solid-lithium-hydride-rock-salt-l-4p061-a-3x3x3-primitive-cells-gamma",
       "system_description": "LiH rock salt, L = 4.061 angstrom, 3x3x3 supercell of the primitive cell, 108 electrons, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -390,6 +408,7 @@
       "notes": "Energy per primitive cell (one LiH), Hartree, as printed; the Hartree-Fock correction (0.0069) is not included. The twist is not stated in the paper; DeepSolid's code defaults to the Gamma point."
     },
     {
+      "id": "r19",
       "benchmark_id": "solid-hydrogen-linear-chain-r-1p8-bohr-10x1x1-primitive-cells-gamma",
       "system_description": "Periodic hydrogen chain, 10 atoms, bond length 1.8 bohr, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -411,6 +430,7 @@
       "notes": "Energy per atom, Hartree, as printed. Bond length 1.8 bohr (caption). The paper does not state the twist or the transverse cell; DeepSolid's config/hydrogen_chain.py uses the Gamma point and a 100-bohr square cross-section, which the instance takes."
     },
     {
+      "id": "r20",
       "benchmark_id": "solid-hydrogen-linear-chain-r-1p8-bohr-18x1x1-primitive-cells-gamma",
       "system_description": "Periodic hydrogen chain, 18 atoms, bond length 1.8 bohr, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -432,6 +452,7 @@
       "notes": "Energy per atom, Hartree, as printed. Bond length 1.8 bohr (caption). The paper does not state the twist or the transverse cell; DeepSolid's config/hydrogen_chain.py uses the Gamma point and a 100-bohr square cross-section, which the instance takes."
     },
     {
+      "id": "r21",
       "benchmark_id": "solid-hydrogen-linear-chain-r-1p8-bohr-30x1x1-primitive-cells-gamma",
       "system_description": "Periodic hydrogen chain, 30 atoms, bond length 1.8 bohr, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -453,6 +474,7 @@
       "notes": "Energy per atom, Hartree, as printed. Bond length 1.8 bohr (caption). The paper does not state the twist or the transverse cell; DeepSolid's config/hydrogen_chain.py uses the Gamma point and a 100-bohr square cross-section, which the instance takes."
     },
     {
+      "id": "r22",
       "benchmark_id": "solid-hydrogen-linear-chain-r-1p8-bohr-50x1x1-primitive-cells-gamma",
       "system_description": "Periodic hydrogen chain, 50 atoms, bond length 1.8 bohr, all-electron, Gamma point",
       "method": "DeepSolid",
@@ -474,5 +496,6 @@
       "notes": "Energy per atom, Hartree, as printed. Bond length 1.8 bohr (caption). The paper does not state the twist or the transverse cell; DeepSolid's config/hydrogen_chain.py uses the Gamma point and a 100-bohr square cross-section, which the instance takes."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

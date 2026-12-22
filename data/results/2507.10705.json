@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2507.10705v1",
     "title": "Neural Network-Augmented Pfaffian Wave-functions for Scalable Simulations of Interacting Fermions",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "hubbard-rectangular-16x4-pbc-u8-n56-sz0",
       "system_description": "16x4 rectangular lattice (Lx = 16, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 56 electrons (28 up, 28 down), 1/8 hole doping",
       "method": "Hidden-fermion Pfaffian state",
@@ -33,6 +34,7 @@
       "notes": "Variance per site from the same Table IV, column sigma^2/Nsite. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r2",
       "benchmark_id": "hubbard-rectangular-8x4-pbc-u8-n28-sz0",
       "system_description": "8x4 rectangular lattice (Lx = 8, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 28 electrons (14 up, 14 down), 1/8 hole doping",
       "method": "Hidden-fermion Pfaffian state",
@@ -54,6 +56,7 @@
       "notes": "Variance per site from the same Table IV, column sigma^2/Nsite. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r3",
       "benchmark_id": "hubbard-rectangular-12x4-pbc-u8-n42-sz0",
       "system_description": "12x4 rectangular lattice (Lx = 12, Ly = 4), periodic in both directions; U/t = 8, t' = 0; 42 electrons (21 up, 21 down), 1/8 hole doping",
       "method": "Hidden-fermion Pfaffian state",
@@ -75,6 +78,7 @@
       "notes": "Variance per site from the same Table IV, column sigma^2/Nsite. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r4",
       "benchmark_id": "hubbard-square-4x4-pbc-u4-n10-sz0",
       "system_description": "4x4 square lattice, periodic in both directions; U/t = 4, t' = 0; 10 electrons (5 up, 5 down), n = 5/8",
       "method": "Hidden-fermion Pfaffian state",
@@ -96,6 +100,7 @@
       "notes": "Variance per site from the same Table II, column sigma^2/Nsite. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r5",
       "benchmark_id": "hubbard-square-4x4-pbc-u6-n10-sz0",
       "system_description": "4x4 square lattice, periodic in both directions; U/t = 6, t' = 0; 10 electrons (5 up, 5 down), n = 5/8",
       "method": "Hidden-fermion Pfaffian state",
@@ -117,6 +122,7 @@
       "notes": "Variance per site from the same Table II, column sigma^2/Nsite. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r6",
       "benchmark_id": "hubbard-square-4x4-pbc-u8-n10-sz0",
       "system_description": "4x4 square lattice, periodic in both directions; U/t = 8, t' = 0; 10 electrons (5 up, 5 down), n = 5/8",
       "method": "Hidden-fermion Pfaffian state",
@@ -138,6 +144,7 @@
       "notes": "Variance per site from the same Table II, column sigma^2/Nsite. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r7",
       "benchmark_id": "hubbard-square-4x4-pbc-u10-n10-sz0",
       "system_description": "4x4 square lattice, periodic in both directions; U/t = 10, t' = 0; 10 electrons (5 up, 5 down), n = 5/8",
       "method": "Hidden-fermion Pfaffian state",
@@ -159,6 +166,7 @@
       "notes": "Variance per site from the same Table II, column sigma^2/Nsite. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     },
     {
+      "id": "r8",
       "benchmark_id": "hubbard-square-4x4-pbc-u8-n14-sz0",
       "system_description": "4x4 square lattice, periodic in both directions; U/t = 8, t' = 0; 14 electrons (7 up, 7 down), 1/8 hole doping",
       "method": "Hidden-fermion Pfaffian state",
@@ -180,5 +188,6 @@
       "notes": "No variance is printed for this row. Transcribed from the cited location of the versioned arXiv source and checked against the printed token; curator review pending. Parenthesized uncertainties are recorded as reported, with their meaning left unspecified unless the paper states it."
     }
   ],
-  "issues": []
+  "issues": [],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2011.07125v1",
     "title": "Better, Faster Fermionic Neural Networks",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-p-isolated-atom-s3",
       "system_description": "P atom, all electrons, clamped point nucleus, 9 up and 6 down electrons",
       "method": "FermiNet",
@@ -34,6 +35,7 @@
       "notes": "N_up = 9, N_down = 6 (M_S = S of the 4S ground term of P): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-p-isolated-atom-s3",
       "system_description": "P atom, all electrons, clamped point nucleus, 9 up and 6 down electrons",
       "method": "FermiNet",
@@ -55,6 +57,7 @@
       "notes": "N_up = 9, N_down = 6 (M_S = S of the 4S ground term of P): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-p-isolated-atom-s3",
       "system_description": "P atom, all electrons, clamped point nucleus, 9 up and 6 down electrons",
       "method": "FermiNet",
@@ -76,6 +79,7 @@
       "notes": "N_up = 9, N_down = 6 (M_S = S of the 4S ground term of P): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-p-isolated-atom-s3",
       "system_description": "P atom, all electrons, clamped point nucleus, 9 up and 6 down electrons",
       "method": "FermiNet",
@@ -97,6 +101,7 @@
       "notes": "N_up = 9, N_down = 6 (M_S = S of the 4S ground term of P): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-s-isolated-atom-s2",
       "system_description": "S atom, all electrons, clamped point nucleus, 9 up and 7 down electrons",
       "method": "FermiNet",
@@ -118,6 +123,7 @@
       "notes": "N_up = 9, N_down = 7 (M_S = S of the 3P ground term of S): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-s-isolated-atom-s2",
       "system_description": "S atom, all electrons, clamped point nucleus, 9 up and 7 down electrons",
       "method": "FermiNet",
@@ -139,6 +145,7 @@
       "notes": "N_up = 9, N_down = 7 (M_S = S of the 3P ground term of S): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-s-isolated-atom-s2",
       "system_description": "S atom, all electrons, clamped point nucleus, 9 up and 7 down electrons",
       "method": "FermiNet",
@@ -160,6 +167,7 @@
       "notes": "N_up = 9, N_down = 7 (M_S = S of the 3P ground term of S): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-s-isolated-atom-s2",
       "system_description": "S atom, all electrons, clamped point nucleus, 9 up and 7 down electrons",
       "method": "FermiNet",
@@ -181,6 +189,7 @@
       "notes": "N_up = 9, N_down = 7 (M_S = S of the 3P ground term of S): not printed; inferred as the high-spin sector that FermiNet-family codes assign (Hund's rule, `spin_config` in the FermiNet code). A calculation in a lower M_S sector has the same exact energy but is another instance. Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-cl-isolated-atom-s1",
       "system_description": "Cl atom, all electrons, clamped point nucleus, 9 up and 8 down electrons",
       "method": "FermiNet",
@@ -202,6 +211,7 @@
       "notes": "N_up = 9, N_down = 8: not printed, but the 2P ground term of Cl lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-cl-isolated-atom-s1",
       "system_description": "Cl atom, all electrons, clamped point nucleus, 9 up and 8 down electrons",
       "method": "FermiNet",
@@ -223,6 +233,7 @@
       "notes": "N_up = 9, N_down = 8: not printed, but the 2P ground term of Cl lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-cl-isolated-atom-s1",
       "system_description": "Cl atom, all electrons, clamped point nucleus, 9 up and 8 down electrons",
       "method": "FermiNet",
@@ -244,6 +255,7 @@
       "notes": "N_up = 9, N_down = 8: not printed, but the 2P ground term of Cl lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-cl-isolated-atom-s1",
       "system_description": "Cl atom, all electrons, clamped point nucleus, 9 up and 8 down electrons",
       "method": "FermiNet",
@@ -265,6 +277,7 @@
       "notes": "N_up = 9, N_down = 8: not printed, but the 2P ground term of Cl lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-ar-isolated-atom-s0",
       "system_description": "Ar atom, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet",
@@ -286,6 +299,7 @@
       "notes": "N_up = 9, N_down = 9: not printed, but the 1S ground term of Ar lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r14",
       "benchmark_id": "mol-ar-isolated-atom-s0",
       "system_description": "Ar atom, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet",
@@ -307,6 +321,7 @@
       "notes": "N_up = 9, N_down = 9: not printed, but the 1S ground term of Ar lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r15",
       "benchmark_id": "mol-ar-isolated-atom-s0",
       "system_description": "Ar atom, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet",
@@ -328,6 +343,7 @@
       "notes": "N_up = 9, N_down = 9: not printed, but the 1S ground term of Ar lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     },
     {
+      "id": "r16",
       "benchmark_id": "mol-ar-isolated-atom-s0",
       "system_description": "Ar atom, all electrons, clamped point nucleus, 9 up and 9 down electrons",
       "method": "FermiNet",
@@ -348,5 +364,6 @@
       "parameter_count": null,
       "notes": "N_up = 9, N_down = 9: not printed, but the 1S ground term of Ar lies only in this sector (up to the mirror N_up <-> N_down). Width of the one-electron stream and number of determinants as in the table header."
     }
-  ]
+  ],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2603.02346v2",
     "title": "Large Electron Model: A Universal Ground State Predictor",
@@ -13,6 +13,7 @@
   "issues": [],
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "trap2d-electrons-n6-pol-w0p015625",
       "system_description": "2D quantum dot: 6 electrons (6 up, 0 down) in a harmonic trap, omega = 0.015625 (Hartree units), Coulomb repulsion",
       "method": "Fermi Sets",
@@ -35,6 +36,7 @@
       "convention_factor": "0.015625"
     },
     {
+      "id": "r2",
       "benchmark_id": "trap2d-electrons-n6-pol-w0p01",
       "system_description": "2D quantum dot: 6 electrons (6 up, 0 down) in a harmonic trap, omega = 0.01 (Hartree units), Coulomb repulsion",
       "method": "Fermi Sets",
@@ -57,6 +59,7 @@
       "convention_factor": "0.01"
     },
     {
+      "id": "r3",
       "benchmark_id": "trap2d-electrons-n7-pol-w0p015625",
       "system_description": "2D quantum dot: 7 electrons (7 up, 0 down) in a harmonic trap, omega = 0.015625 (Hartree units), Coulomb repulsion",
       "method": "Fermi Sets",
@@ -79,6 +82,7 @@
       "convention_factor": "0.015625"
     },
     {
+      "id": "r4",
       "benchmark_id": "trap2d-electrons-n8-pol-w0p015625",
       "system_description": "2D quantum dot: 8 electrons (8 up, 0 down) in a harmonic trap, omega = 0.015625 (Hartree units), Coulomb repulsion",
       "method": "Fermi Sets",
@@ -101,6 +105,7 @@
       "convention_factor": "0.015625"
     },
     {
+      "id": "r5",
       "benchmark_id": "trap2d-electrons-n6-pol-w0p015625",
       "system_description": "2D quantum dot: 6 electrons (6 up, 0 down) in a harmonic trap, omega = 0.015625 (Hartree units), Coulomb repulsion",
       "method": "Large Electron Model (Fermi Sets)",
@@ -123,6 +128,7 @@
       "convention_factor": "0.015625"
     },
     {
+      "id": "r6",
       "benchmark_id": "trap2d-electrons-n6-pol-w0p01",
       "system_description": "2D quantum dot: 6 electrons (6 up, 0 down) in a harmonic trap, omega = 0.01 (Hartree units), Coulomb repulsion",
       "method": "Large Electron Model (Fermi Sets)",
@@ -145,6 +151,7 @@
       "convention_factor": "0.01"
     },
     {
+      "id": "r7",
       "benchmark_id": "trap2d-electrons-n7-pol-w0p015625",
       "system_description": "2D quantum dot: 7 electrons (7 up, 0 down) in a harmonic trap, omega = 0.015625 (Hartree units), Coulomb repulsion",
       "method": "Large Electron Model (Fermi Sets)",
@@ -167,6 +174,7 @@
       "convention_factor": "0.015625"
     },
     {
+      "id": "r8",
       "benchmark_id": "trap2d-electrons-n8-pol-w0p015625",
       "system_description": "2D quantum dot: 8 electrons (8 up, 0 down) in a harmonic trap, omega = 0.015625 (Hartree units), Coulomb repulsion",
       "method": "Large Electron Model (Fermi Sets)",
@@ -188,5 +196,6 @@
       "notes": "Spin-polarized 2D dot in oscillator units, H = -1/2 sum nabla^2 + 1/2 sum r^2 + lambda sum 1/r_ij with lambda = 8 (Sec. Physical system). Scaling lengths by 1/sqrt(w) maps the Hartree-unit dot at w = 1/lambda^2 = 0.015625 onto it, with E(Hartree) = w E; the convention_factor converts the printed energy. 'The parentheses around the final digit denote the standard error' (caption). The single-task Fermi Sets column is recorded separately; the DMC and FermiNet columns are quoted and not recorded.",
       "convention_factor": "0.015625"
     }
-  ]
+  ],
+  "data": []
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "paper": {
     "id": "2612.06763v1",
     "title": "ArcPsi: A Parameter-Efficient Pfaffian Neural Wavefunction with Many-Body Backflow",
@@ -12,6 +12,7 @@
   "extraction_model": "human",
   "results": [
     {
+      "id": "r1",
       "benchmark_id": "mol-li-isolated-atom-s1",
       "system_description": "Li atom; all-electron, clamped nuclei; N_up = 2, N_down = 1; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -33,6 +34,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. The spin configurations are said to be in the Supplementary Information, which is not in the arXiv source; N_up and N_down are inferred as the M_S = S sector of the ground term, as for the FermiNet entries of this instance. The same row prints the Chakravorty et al. estimate -7.47806032 (quoted, not an entry); this value lies above it."
     },
     {
+      "id": "r2",
       "benchmark_id": "mol-be-isolated-atom-s0",
       "system_description": "Be atom; all-electron, clamped nuclei; N_up = 2, N_down = 2; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -54,6 +56,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. The spin configurations are said to be in the Supplementary Information, which is not in the arXiv source; N_up and N_down are inferred as the M_S = S sector of the ground term, as for the FermiNet entries of this instance. The same row prints the Chakravorty et al. estimate -14.66736 (quoted, not an entry); this value lies above it."
     },
     {
+      "id": "r3",
       "benchmark_id": "mol-b-isolated-atom-s1",
       "system_description": "B atom; all-electron, clamped nuclei; N_up = 3, N_down = 2; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -75,6 +78,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. The spin configurations are said to be in the Supplementary Information, which is not in the arXiv source; N_up and N_down are inferred as the M_S = S sector of the ground term, as for the FermiNet entries of this instance. The same row prints the Chakravorty et al. estimate -24.65391 (quoted, not an entry); this value lies above it."
     },
     {
+      "id": "r4",
       "benchmark_id": "mol-c-isolated-atom-s2",
       "system_description": "C atom; all-electron, clamped nuclei; N_up = 4, N_down = 2; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -96,6 +100,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. The spin configurations are said to be in the Supplementary Information, which is not in the arXiv source; N_up and N_down are inferred as the M_S = S sector of the ground term, as for the FermiNet entries of this instance. The same row prints the Chakravorty et al. estimate -37.8450 (quoted, not an entry); this value lies above it."
     },
     {
+      "id": "r5",
       "benchmark_id": "mol-n-isolated-atom-s3",
       "system_description": "N atom; all-electron, clamped nuclei; N_up = 5, N_down = 2; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -117,6 +122,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. The spin configurations are said to be in the Supplementary Information, which is not in the arXiv source; N_up and N_down are inferred as the M_S = S sector of the ground term, as for the FermiNet entries of this instance. The same row prints the Chakravorty et al. estimate -54.5892 (quoted, not an entry); this value lies above it."
     },
     {
+      "id": "r6",
       "benchmark_id": "mol-o-isolated-atom-s2",
       "system_description": "O atom; all-electron, clamped nuclei; N_up = 5, N_down = 3; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -138,6 +144,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. The spin configurations are said to be in the Supplementary Information, which is not in the arXiv source; N_up and N_down are inferred as the M_S = S sector of the ground term, as for the FermiNet entries of this instance. The same row prints the Chakravorty et al. estimate -75.0673 (quoted, not an entry); this value lies above it."
     },
     {
+      "id": "r7",
       "benchmark_id": "mol-f-isolated-atom-s1",
       "system_description": "F atom; all-electron, clamped nuclei; N_up = 5, N_down = 4; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -159,6 +166,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. The spin configurations are said to be in the Supplementary Information, which is not in the arXiv source; N_up and N_down are inferred as the M_S = S sector of the ground term, as for the FermiNet entries of this instance. The same row prints the Chakravorty et al. estimate -99.7339 (quoted, not an entry); this value lies above it."
     },
     {
+      "id": "r8",
       "benchmark_id": "mol-h3-d3h-r-1p9711-bohr-s1",
       "system_description": "H3 molecule, D_{3h}, R=1.9711 a_0; all-electron, clamped nuclei; N_up = 2, N_down = 1; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -180,6 +188,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. Geometry D3h equilateral triangle with side R = 1.9711 bohr (the D3h minimum-energy conical intersection, per the caption); the instance places the nuclei in the xy plane. N_up = 2, N_down = 1 (doublet) inferred for three electrons. The printed reference -1.57433 is an approximate BKMP2 surface value, not an exact energy, so the 1 mHa lower VMC energy is no conflict."
     },
     {
+      "id": "r9",
       "benchmark_id": "mol-lih-r-3p015-bohr-s0",
       "system_description": "LiH molecule, R=3.015 a_0; all-electron, clamped nuclei; N_up = 2, N_down = 2; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -201,6 +210,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. R = 3.015 bohr (Table tab:molecule_accuracy), closed-shell singlet. Above the exact -8.070548 quoted in the same row."
     },
     {
+      "id": "r10",
       "benchmark_id": "mol-li2-r-5p051-bohr-s0",
       "system_description": "Li2 molecule, R=5.051 a_0; all-electron, clamped nuclei; N_up = 3, N_down = 3; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -222,6 +232,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. R = 5.051 bohr, closed-shell singlet. Above the reference -14.995400 quoted in the same row."
     },
     {
+      "id": "r11",
       "benchmark_id": "mol-hf-r-1p733-bohr-s0",
       "system_description": "HF molecule, R=1.733 a_0; all-electron, clamped nuclei; N_up = 5, N_down = 5; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -243,6 +254,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. R = 1.733 bohr (Table tab:molecule_accuracy), closed-shell singlet inferred. The reference -100.458 in the same row is quoted."
     },
     {
+      "id": "r12",
       "benchmark_id": "mol-nh3-g3-s0",
       "system_description": "NH3 molecule, Equilibrium; all-electron, clamped nuclei; N_up = 5, N_down = 5; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -264,6 +276,7 @@
       "notes": "All-electron, nonrelativistic, clamped nuclei (Born-Oppenheimer), total energy in Hartree. ArcPsi: Pfaffian pairing wavefunction with Jastrow factor, STO-inspired radial pairing functions and message-passing radial and angular backflow features (neural network), optimized by blockwise dual-space SR. Local-energy clipping is used only in the optimization updates; the reported energies come from independent Monte Carlo evaluations after optimization (Sec. \"Ground-State Energy Benchmarks\"), and the parenthesized errors are standard errors of those evaluations. G3 geometry taken from Pfau et al. (FermiNet), per the caption: the geometry of this instance. Closed-shell singlet."
     },
     {
+      "id": "r13",
       "benchmark_id": "mol-ch4-g3-s0",
       "system_description": "CH4 molecule, Equilibrium; all-electron, clamped nuclei; N_up = 5, N_down = 5; total energy in Ha",
       "method": "ArcPsi (Pfaffian neural wavefunction with many-body backflow)",
@@ -287,5 +300,6 @@
   ],
   "issues": [
     "Not entered: H2O \"Equilibrium\" -76.43544(32), whose coordinates are only in the Supplementary Information, which is not in the arXiv source."
-  ]
+  ],
+  "data": []
 }
