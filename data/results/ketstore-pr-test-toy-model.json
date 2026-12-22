@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "paper": null,
+  "source_url": null,
+  "source_sha256": null,
+  "extraction_model": "human",
+  "results": [],
+  "issues": [],
+  "data": [
+    {
+      "id": "pr-test-toy-model",
+      "version": "1",
+      "results": [],
+      "architecture": {
+        "id": null,
+        "config": {
+          "alpha": 1
+        }
+      },
+      "system": {
+        "input_values": [
+          -1.0,
+          1.0
+        ],
+        "basis": "Spin ±1",
+        "kind": "ising-chain-v1",
+        "n_sites": 4,
+        "note": "test entry, not a model"
+      },
+      "storage": {
+        "host": "huggingface",
+        "url": "https://huggingface.co/example-placeholder/pr-test-toy-model",
+        "revision": "0123456789abcdef0123456789abcdef01234567",
+        "doi": null
+      },
+      "files": {
+        "weights": {
+          "filename": "weights.safetensors",
+          "sha256": "7fbf92250c5634411693a34f9263d5e5154fd14d246ef94476382bc6a591127c",
+          "size_bytes": 12,
+          "format": "safetensors-tree-v1",
+          "parameter_count": 1,
+          "dtype": "complex128"
+        },
+        "stablehlo": {
+          "filename": "logpsi.stablehlo",
+          "sha256": "955a7ee016ac15247e5ff482cdf205243f66eb2be280f74c079e45342ee63011",
+          "size_bytes": 17,
+          "jax_version": "0.12.0",
+          "platforms": [
+            "cpu",
+            "cuda"
+          ],
+          "vjp_order": 1,
+          "input": {
+            "shape": [
+              "b",
+              4
+            ],
+            "dtype": "int8"
+          },
+          "output_dtype": "complex128"
+        },
+        "source": {
+          "filename": "source.zip",
+          "sha256": "39a0989f9439a36d2a760392f7711f7a9c74ae5d88173d70eb31ddccdbbf2157",
+          "size_bytes": 138
+        },
+        "model_card": {
+          "filename": "MODEL_CARD.md",
+          "sha256": "73eafff6ca6c8532d45f75be6fd57da21f817bba812b5446740e94e03323c8ac",
+          "size_bytes": 39
+        }
+      },
+      "provenance": {
+        "license": "MIT",
+        "conversion": null
+      },
+      "attribution": {
+        "original_model_provider": {
+          "name": "A. Author, B. Author",
+          "url": null
+        }
+      },
+      "description": {
+        "text": "Test entry for the pull request step. The storage location is a placeholder; do not merge.",
+        "source": "author",
+        "reviewed": false,
+        "model": null,
+        "paper_input": null,
+        "inputs_sha256": null,
+        "generated_at": null
+      }
+    }
+  ]
+}
