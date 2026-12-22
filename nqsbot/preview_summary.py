@@ -11,6 +11,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+from .models import model_key
 from .schema import ROOT, row_key
 
 
@@ -53,14 +54,22 @@ def describe(paths, before, after):
                     lines += [f"- {names} changed: {link(bid)}" for bid in bids]
             lines += [f"- removed: `{bid}`" for bid in removed]
             lines.append("")
-    entries = {}
+    # Version 2 of the records only gave the rows an id; that is not a change of an entry.
+    strip = lambda row: {k: v for k, v in row.items() if k != "id"}
+    entries, models = {}, []
     for path in paths:
         if not (path.startswith("data/results/") and path.endswith(".json")):
             continue
-        old = {row_key(r): r for r in (load(before.get(path)) or {}).get("results", [])}
-        record = load(after.get(path)) or {}
-        new = {row_key(r): r for r in record.get("results", [])}
-        paper = (record.get("paper") or load(before.get(path)).get("paper"))["id"]
+        previous, record = load(before.get(path)) or {}, load(after.get(path)) or {}
+        old = {row_key(r): strip(r) for r in previous.get("results", [])}
+        new = {row_key(r): strip(r) for r in record.get("results", [])}
+        paper = (record.get("paper") or previous.get("paper") or {}).get("id")
+        old_models = {model_key(m): m for m in previous.get("data", [])}
+        new_models = {model_key(m): m for m in record.get("data", [])}
+        for key in sorted(old_models.keys() | new_models.keys()):
+            kind = "added" if key not in old_models else "removed" if key not in new_models else "changed" if old_models[key] != new_models[key] else None
+            if kind:
+                models.append(f"- {kind}: `{key[0]}` version {key[1]}" + (f" (arXiv:{paper})" if paper else ""))
         for key, row in new.items():
             kind = "added" if key not in old else ("changed" if old[key] != row else None)
             if kind:
@@ -76,6 +85,8 @@ def describe(paths, before, after):
             papers = ", ".join(sorted({f"arXiv:{p}" for _, p in items}))
             lines.append(f"- {link(bid)}: {text} ({papers})")
         lines.append("")
+    if models:
+        lines += ["**Ketstore models**", *models, ""]
     pages = [p for p in paths if p.startswith("wiki/") and p.endswith(".md")]
     if pages:
         lines.append("**Ketbook pages**")

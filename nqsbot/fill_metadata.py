@@ -39,7 +39,7 @@ def fill(root=ROOT, session=None, folders=("results", "proposals"), pause=3.0):
         for path in sorted((root / "data" / folder).glob("*.json")):
             record = json.loads(path.read_text())
             paper = record["paper"]
-            if all(paper.get(key) for key in ("title", "authors", "published", "updated")):
+            if paper is None or all(paper.get(key) for key in ("title", "authors", "published", "updated")):
                 continue
             meta = lookup(paper["id"], session)
             if meta is None:

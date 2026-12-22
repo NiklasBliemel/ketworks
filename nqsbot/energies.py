@@ -109,6 +109,8 @@ class Tables:
         self.entries, self.references = {}, {}
         for path in sorted((root / "data/results").glob("*.json")):
             record = json.loads(path.read_text())
+            if not record["results"]:
+                continue
             source = f"{short_authors(record['paper']['authors'])}, arXiv:{record['paper']['id']}"
             for row in record["results"]:
                 energy, error = per_site(row, registry)

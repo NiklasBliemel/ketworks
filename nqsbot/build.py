@@ -183,8 +183,10 @@ def build(root=ROOT, destination=None):
     rows, papers, records = [], set(), {}
     for path in sorted((root / "data/results").glob("*.json")):
         record = json.loads(path.read_text())
-        papers.add(record["paper"]["id"])
-        records[path.stem] = {key: record[key] for key in ("schema_version", "paper", "source_url", "source_sha256", "extraction_model", "issues")}
+        # The submission form appends rows to a stored record, so it needs everything but the rows, including the models.
+        records[path.stem] = {key: record[key] for key in ("schema_version", "paper", "source_url", "source_sha256", "extraction_model", "issues", "data") if key in record}
+        if record["results"]:
+            papers.add(record["paper"]["id"])
         for row in record["results"]:
             energy, error = per_site(row, registry)
             rows.append({**row, "energy_per_site": energy, "uncertainty_per_site": error, "variance_per_site": variance_per_site(row, registry), "paper": record["paper"], "source_url": record["source_url"]})

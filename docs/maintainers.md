@@ -23,3 +23,5 @@ While there is a single maintainer, set the number of required approvals to 0 an
 ## The arXiv bot
 
 The bot that proposes results from new arXiv papers lives in its own repository, [ketworks-org/ketworks-bot](https://github.com/ketworks-org/ketworks-bot), with its model key and its token. It validates with `nqsbot/schema.py` from this repository and opens one pull request per paper version here; keep the functions it imports (`benchmarks`, `eligible`, `fingerprint`, `paper_parts`, `row_key`, `validate_row`, `validate_record`, `EXTRACTION`) stable, or update the bot in the same step. Its tests run against the current `main` of this repository.
+
+The bot writes version-1 records, which stay valid. For a paper that already has a version-2 record, its file would drop the row ids and the models; the checks reject a pull request that removes a model, so merge such a revision by hand.

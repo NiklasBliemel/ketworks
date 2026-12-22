@@ -8,9 +8,10 @@ import tempfile
 import unittest
 from unittest.mock import Mock, patch
 
-from nqsbot import schema
+from nqsbot import check_revisions, models, schema
 from nqsbot.build import build, mark_preview
 from nqsbot.fill_metadata import fill
+from nqsbot.migrate_v2 import upgrade
 from nqsbot.preview_summary import describe
 
 REGISTRY = schema.benchmarks()
@@ -319,6 +320,107 @@ class EligibilityTests(unittest.TestCase):
             (root / "data/references/fixture.json").write_text(json.dumps({"schema_version": 1, "references": [reference]}))
             build(root)
             self.assertNotIn("Fixture DMRG", (root / "dist/data.json").read_text())
+
+
+def model(**changes):
+    """A synthetic Ketstore entry; its checksums belong to no real file."""
+    stored = lambda name, **extra: {"filename": name, "sha256": "1" * 64, "size_bytes": 10, **extra}
+    return {
+        "id": "fixture-model", "version": "1", "results": ["r1"],
+        "architecture": {"id": None, "config": {"alpha": 2}}, "system": {"kind": "fixture-v1", "n_sites": 100},
+        "storage": {"host": "huggingface", "url": "https://huggingface.co/fixture/model", "revision": "a" * 40, "doi": None},
+        "files": {
+            "weights": stored("weights.safetensors", format="safetensors-flax-dot-v1", parameter_count=4, dtype="float64"),
+            "stablehlo": stored("logpsi.stablehlo", jax_version="0.12.0", platforms=["cpu", "cuda"], vjp_order=1, input={"shape": ["b", 100], "dtype": "int8"}, output_dtype="complex128"),
+            "source": stored("source.zip"), "model_card": stored("MODEL_CARD.md"),
+        },
+        "provenance": {"license": "MIT", "conversion": None}, "attribution": {"original_model_provider": {"name": "Test Author", "url": None}},
+        "description": {"text": "A fixture.", "source": "generated", "reviewed": True, "model": "test-model", "paper_input": "none", "inputs_sha256": "2" * 64, "generated_at": "2026-01-01T00:00:00+00:00"},
+        **changes,
+    }
+
+
+def record_v2(*data):
+    return {**upgrade(record()), "data": list(data)}
+
+
+def record_without_paper(*data):
+    return {**record_v2(*data), "paper": None, "source_url": None, "source_sha256": None, "results": []}
+
+
+class ModelRecordTests(unittest.TestCase):
+    def refuse(self, bad, message=""):
+        with self.assertRaisesRegex(Exception, message): schema.validate_record(bad, REGISTRY)
+
+    def test_upgrade_names_rows_and_changes_nothing_else(self):
+        old = dict(record(), results=[ROW, dict(ROW, variant="other")])
+        new = upgrade(old)
+        self.assertEqual([row["id"] for row in new["results"]], ["r1", "r2"])
+        self.assertEqual([{k: v for k, v in row.items() if k != "id"} for row in new["results"]], old["results"])
+        self.assertIs(upgrade(new), new)
+        self.assertEqual(schema.next_row_id([{"id": "r4"}, {"id": "vit-8l"}]), "r5")
+        schema.validate_record(old, REGISTRY); schema.validate_record(new, REGISTRY)
+
+    def test_models_reference_rows_of_their_record(self):
+        schema.validate_record(record_v2(model()), REGISTRY)
+        schema.validate_record(record_v2(model(), model(version="2")), REGISTRY)
+        schema.validate_record(dict(record_v2(model(results=[])), results=[]), REGISTRY)
+        self.refuse(record_v2(model(results=["r9"])), "no result row")
+        self.refuse(record_v2(model(), model()), "Duplicate model")
+        self.refuse(dict(record_v2(), results=[{"id": "r1", **ROW}, {"id": "r1", **ROW, "variant": "b"}]), "Duplicate row ids")
+        self.refuse(dict(record_v2(), results=[]), "Empty result")
+        self.refuse(dict(record(), data=[model()]))  # version 1 has no models
+        self.refuse(record_v2(model(token="secret")))  # unknown fields never enter a record
+
+    def test_storage_is_pinned(self):
+        zenodo = {"host": "zenodo", "url": "https://zenodo.org/records/123", "revision": None, "doi": "10.5281/zenodo.123"}
+        models.validate_storage(zenodo)
+        hub = model()["storage"]
+        for bad in (dict(zenodo, doi="10.5281/zenodo.122"), dict(zenodo, url="https://sandbox.zenodo.org/records/123"), dict(zenodo, revision="1"), dict(hub, revision="main"), dict(hub, revision=None), dict(hub, url="https://example.org/fixture/model")):
+            with self.subTest(bad=bad), self.assertRaises(ValueError): models.validate_storage(bad)
+
+    def test_record_without_a_paper_holds_one_model(self):
+        alone = model(results=[])
+        schema.validate_record(record_without_paper(alone, dict(alone, version="2")), REGISTRY)
+        self.assertEqual(schema.record_stem(record_without_paper(alone)), "ketstore-fixture-model")
+        self.refuse(record_without_paper(alone, dict(alone, id="another-model")), "one model")
+        self.refuse(dict(record_without_paper(alone), results=[{"id": "r1", **ROW}]), "no results")
+
+    def test_published_files_are_immutable_and_descriptions_reviewed(self):
+        old = record_v2(model())
+        check = lambda new, previous=old: check_revisions.check_models("fixture.json", new, previous)
+        check(old); check(record_v2(model(), model(version="2"))); check(record_v2(model(description=None)))
+        with self.assertRaisesRegex(ValueError, "removed"): check(record())
+        with self.assertRaisesRegex(ValueError, "new version"): check(record_v2(model(storage=dict(model()["storage"], revision="b" * 40))))
+        with self.assertRaisesRegex(ValueError, "reviewed"): check(record_v2(model(description=dict(model()["description"], reviewed=False))), None)
+
+    def test_tree_and_build_accept_models_with_and_without_a_paper(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for folder in ("site", "data/results"): (root / folder).mkdir(parents=True)
+            (root / "site/index.html").write_text("<html></html>")
+            (root / "data/benchmarks.json").write_text(json.dumps(list(REGISTRY.values())))
+            (root / "data/results/2601.00001.json").write_text(json.dumps(record_v2(model())))
+            alone = root / "data/results/ketstore-alone.json"
+            alone.write_text(json.dumps(record_without_paper(model(id="alone", results=[]))))
+            payload = build(root)
+            self.assertEqual((len(payload["results"]), payload["paper_count"]), (1, 1))
+            self.assertEqual(payload["papers"]["2601.00001"]["data"], [model()])
+            self.assertEqual(fill(root, Mock(), pause=0), [])
+            alone.rename(root / "data/results/ketstore-other.json")
+            with self.assertRaisesRegex(ValueError, "filename"): schema.validate_tree(root)
+            (root / "data/results/ketstore-other.json").unlink()
+            (root / "data/results/ketstore-fixture-model.json").write_text(json.dumps(record_without_paper(model(results=[]))))
+            with self.assertRaisesRegex(ValueError, "already in"): schema.validate_tree(root)
+
+    def test_preview_summary_ignores_row_ids_and_lists_models(self):
+        path = "data/results/2601.00001.json"
+        registry = {"data/benchmarks.json": json.dumps(list(REGISTRY.values()))}
+        text = lambda value: {**registry, path: json.dumps(value)}
+        self.assertNotIn("Ketboard entries", describe([path], text(record()), text(record_v2())))
+        self.assertIn("- added: `fixture-model` version 1 (arXiv:2601.00001v1)", describe([path], text(record()), text(record_v2(model()))))
+        alone = "data/results/ketstore-alone.json"
+        self.assertIn("- added: `alone` version 1", describe([alone], registry, {**registry, alone: json.dumps(record_without_paper(model(id="alone", results=[])))}))
 
 
 if __name__ == '__main__':

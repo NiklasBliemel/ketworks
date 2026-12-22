@@ -7,6 +7,8 @@ from pathlib import Path
 
 from jsonschema import validate
 
+from .models import validate_models
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -64,6 +66,15 @@ RECORD = obj({
     "source_url": string(), "source_sha256": string(nullable=True),
     "extraction_model": string(), "results": {"type": "array", "items": STORED_ROW},
     "issues": {"type": "array", "items": string()},
+})
+# Version 2 adds an id to every row and the Ketstore models of the paper in `data` (nqsbot/models.py). A record
+# without a paper holds one unpublished model: paper and source are null and it has no results. Version 1 is still
+# accepted, because the arXiv bot writes it.
+ROW_V2 = {**STORED_ROW, "properties": {"id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"}, **STORED_ROW["properties"]}, "required": ["id", *STORED_ROW["required"]]}
+PAPER_V2 = {**PAPER, "type": ["object", "null"], "properties": {**PAPER["properties"], "doi": string(nullable=True)}}
+RECORD_V2 = obj({
+    **RECORD["properties"], "schema_version": {"const": 2}, "paper": PAPER_V2, "source_url": string(nullable=True),
+    "results": {"type": "array", "items": ROW_V2}, "data": {"type": "array", "items": {"type": "object"}},
 })
 
 
@@ -189,6 +200,7 @@ def eligible(row):
 
 
 def validate_row(row, registry, source_text=None, allow_unmatched=False):
+    row = {key: value for key, value in row.items() if key != "id"}  # version-2 records name their rows
     validate(row, STORED_ROW)
     if "convention_factor" in row:
         factor = decimal(row["convention_factor"])
@@ -255,11 +267,38 @@ def row_key(row):
     return (row["benchmark_id"] or row["system_description"], row["method"].casefold(), row["variant"].casefold())
 
 
+def next_row_id(rows):
+    """Row ids are r1, r2, ... within a record; mirrored by nextRowId in site/submission.mjs."""
+    used = [int(row["id"][1:]) for row in rows if re.fullmatch(r"r\d+", row["id"])]
+    return f"r{max(used, default=0) + 1}"
+
+
+def record_stem(record):
+    """The file name of a record: its unversioned arXiv id, or ketstore-<model-id> without a paper."""
+    if record["paper"] is None:
+        return f"ketstore-{record['data'][0]['id']}"
+    return paper_parts(record["paper"]["id"])[0]
+
+
 def validate_record(record, registry, allow_unmatched=False):
-    validate(record, RECORD)
-    paper_parts(record["paper"]["id"])
-    if not record["results"]:
+    version = record.get("schema_version") if isinstance(record, dict) else None
+    validate(record, RECORD_V2 if version == 2 else RECORD)
+    if version == 2:
+        row_ids = [row["id"] for row in record["results"]]
+        if len(set(row_ids)) != len(row_ids):
+            raise ValueError("Duplicate row ids")
+        validate_models(record["data"], row_ids)
+        if allow_unmatched and record["data"]:
+            raise ValueError("Models are not part of a proposal; add them to the record in data/results")
+    if not record["results"] and not record.get("data"):
         raise ValueError("Empty result files are not published")
+    if record["paper"] is None:
+        if record["results"] or record["source_url"] is not None or record["source_sha256"] is not None:
+            raise ValueError("A record without a paper has no results and no source")
+        if len({model["id"] for model in record["data"]}) != 1:
+            raise ValueError("A record without a paper holds the versions of one model")
+        return
+    paper_parts(record["paper"]["id"])
     expected_urls = [f"https://arxiv.org/{kind}/{record['paper']['id']}" for kind in ("html", "pdf")]
     if record["source_url"] not in expected_urls:
         raise ValueError("Source must be the exact versioned arXiv HTML or PDF")
@@ -404,13 +443,16 @@ def validate_references(root, registry):
 def validate_tree(root=ROOT):
     registry = benchmarks(root)
     validate_references(root, registry)
+    owners = {}
     for folder, unmatched in (("results", False), ("proposals", True)):
         for path in sorted((root / "data" / folder).glob("*.json")):
             record = json.loads(path.read_text())
             validate_record(record, registry, allow_unmatched=unmatched)
-            base, _ = paper_parts(record["paper"]["id"])
-            if path.stem != base:
-                raise ValueError(f"{path}: filename must be the unversioned paper ID")
+            if path.stem != record_stem(record):
+                raise ValueError(f"{path}: filename must be the unversioned paper ID, or ketstore-<model-id> without a paper")
+            for model in record.get("data", []):
+                if owners.setdefault(model["id"], path) != path:
+                    raise ValueError(f"{path}: model {model['id']} is already in {owners[model['id']].name}")
     return registry
 
 

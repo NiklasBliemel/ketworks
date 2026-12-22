@@ -48,6 +48,8 @@ and the build replaces it with a table made from the current Ketboard entries an
 
 Results live in `data/results/<unversioned-arxiv-id>.json`. Each row names an architecture class in `method_class` (`rbm`, `feed_forward`, `convolutional`, `autoregressive`, `transformer`, `backflow`, `hybrid`, or `other`); Ketboard filters on it. The record itself pins the exact arXiv version. `energy` and `uncertainty` are decimal strings; `energy_token` preserves the original printed number including parenthesized uncertainty. Unreported uncertainty is `null`, never an invented zero. Leave unknown bibliographic dates empty rather than guessing them.
 
+Records have `schema_version` 2: every row has an `id` (`r1`, `r2`, …) that is unique in its file, and `data` lists the pretrained states of the paper that are published through Ketstore. The form assigns the ids; when you add a row by hand, take the next number and leave existing ids alone. Version 1, without ids and `data`, is still accepted. See [docs/ketstore-records.md](docs/ketstore-records.md) for the entries in `data`.
+
 Human submissions use `extraction_model: "human"`. A source checksum may be null for a human entry; the exact versioned source URL and location are still required. Bot records always include a source checksum. All result rows undergo the same scientific validation.
 
 A benchmark may name a wiki page in `wiki` (a slug from `wiki/index.json`); Ketboard then links the instance to that page, as for the J₁–J₂ square lattice.

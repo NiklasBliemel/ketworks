@@ -1,0 +1,21 @@
+name: Update the Ketstore search index
+# After a merge, ask the search service to re-read data/results. It runs no code from pull requests.
+# Skipped until the repository variable KETSTORE_SEARCH_URL is set; the service also updates itself daily.
+on:
+  push:
+    branches: [main]
+    paths: ['data/results/**']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  index:
+    if: vars.KETSTORE_SEARCH_URL != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Request the update
+        env:
+          URL: ${{ vars.KETSTORE_SEARCH_URL }}
+          TOKEN: ${{ secrets.KETSTORE_INDEX_TOKEN }}
+        run: |
+          curl --fail-with-body --silent --show-error --max-time 240 --retry 2 -X POST -H "Authorization: Bearer $TOKEN" "$URL/index"

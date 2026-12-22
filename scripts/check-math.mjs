@@ -67,6 +67,11 @@ assert.throws(()=>mergeSubmission(existing,makeSubmission({...fields,variant:'Ot
 assert.throws(()=>mergeSubmission({...existing,paper:{...existing.paper,id:'2601.00001v2'}},submission), /newer/);
 const upgraded=mergeSubmission(existing,makeSubmission({...fields,paper_id:'2601.00001v2'},benchmark));
 assert.equal(upgraded.paper.id,'2601.00001v2'); assert.equal(upgraded.source_sha256,null);
+// Records are version 2: rows have ids, and a stored version-1 record is upgraded when a row is appended.
+assert.equal(submission.schema_version,2); assert.equal(submission.results[0].id,'r1'); assert.deepEqual(submission.data,[]);
+assert.equal(merged.schema_version,2); assert.deepEqual(merged.results.map(r=>r.id),['r1','r2']); assert.deepEqual(merged.data,[]);
+const stored={...merged,results:[{...merged.results[0],id:'r4'}],data:[{id:'model'}]}, appended=mergeSubmission(stored,submission);
+assert.deepEqual(appended.results.map(r=>r.id),['r4','r5']); assert.deepEqual(appended.data,[{id:'model'}],'the models of a paper are kept');
 // Generated instance keys must reproduce the existing ones, so conventions stay uniform.
 const registry=JSON.parse(fs.readFileSync('data/benchmarks.json','utf8'));
 const generated=[

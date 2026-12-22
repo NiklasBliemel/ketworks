@@ -45,19 +45,30 @@ export function makeSubmission(values, benchmark) {
   if (variance && (!DECIMAL.test(variance) || Number(variance) < 0)) throw Error('The variance must be a non-negative number.');
   const count = v('parameter_count');
   if (count && !/^\d+$/.test(count)) throw Error('The parameter count must be a whole number.');
-  return {schema_version:1,paper:{id:v('paper_id'),title:v('title'),authors:v('authors'),published:'',updated:''},source_url:`https://arxiv.org/pdf/${v('paper_id')}`,source_sha256:null,extraction_model:'human',results:[{benchmark_id:benchmark.id,system_description:`${benchmark.geometry}; ${benchmark.sector}`,method:v('method'),variant:v('variant'),method_class:v('method_class'),method_type:'nqs',energy_type:'variational',reported_here:true,energy,energy_token:token,normalization:v('normalization'),unit:benchmark.unit,uncertainty,uncertainty_type:uncertaintyType,variance:variance||null,source_location:v('source_location'),eligibility_evidence:v('eligibility_evidence'),parameter_count:count?Number(count):null,notes:v('notes')}],issues:[]};
+  return {schema_version:2,paper:{id:v('paper_id'),title:v('title'),authors:v('authors'),published:'',updated:''},source_url:`https://arxiv.org/pdf/${v('paper_id')}`,source_sha256:null,extraction_model:'human',results:[{id:'r1',benchmark_id:benchmark.id,system_description:`${benchmark.geometry}; ${benchmark.sector}`,method:v('method'),variant:v('variant'),method_class:v('method_class'),method_type:'nqs',energy_type:'variational',reported_here:true,energy,energy_token:token,normalization:v('normalization'),unit:benchmark.unit,uncertainty,uncertainty_type:uncertaintyType,variance:variance||null,source_location:v('source_location'),eligibility_evidence:v('eligibility_evidence'),parameter_count:count?Number(count):null,notes:v('notes')}],issues:[],data:[]};
+}
+
+// Row ids are r1, r2, ... within a record; mirrors next_row_id in nqsbot/schema.py.
+export function nextRowId(rows) {
+  return `r${Math.max(0, ...rows.map(r => Number(/^r(\d+)$/.exec(r.id)?.[1] ?? 0))) + 1}`;
+}
+// A version-1 record (as the arXiv bot writes it) gains row ids and the empty list of Ketstore models.
+function upgrade(record) {
+  if (record.schema_version === 2) return record;
+  return {...record, schema_version: 2, results: record.results.map((row, i) => ({id: `r${i + 1}`, ...row})), data: []};
 }
 
 // Append the new row to the record that already holds this paper, keeping the stored paper metadata.
 // A newer arXiv version replaces the old one in the record; an older version is refused.
-export function mergeSubmission(existing, submission) {
+export function mergeSubmission(stored, submission) {
+  const existing = upgrade(stored);
   const version = id => Number(id.split('v')[1]);
   if (existing.paper.id.split('v')[0] !== submission.paper.id.split('v')[0]) throw Error('The existing record belongs to a different paper.');
   if (version(submission.paper.id) < version(existing.paper.id)) throw Error(`This paper is already recorded from ${existing.paper.id}; cite that version or a newer one.`);
   const row = submission.results[0], key = r => `${r.benchmark_id}|${r.method.toLowerCase()}|${r.variant.toLowerCase()}`;
   if (existing.results.some(r => key(r) === key(row))) throw Error('This benchmark, method and variant are already recorded for this paper; change the variant label.');
   const newer = version(submission.paper.id) > version(existing.paper.id);
-  return {...existing, paper: newer ? {...existing.paper, id: submission.paper.id} : existing.paper, source_url: newer ? submission.source_url : existing.source_url, source_sha256: newer ? null : existing.source_sha256, results: [...existing.results, row]};
+  return {...existing, paper: newer ? {...existing.paper, id: submission.paper.id} : existing.paper, source_url: newer ? submission.source_url : existing.source_url, source_sha256: newer ? null : existing.source_sha256, results: [...existing.results, {...row, id: nextRowId(existing.results)}]};
 }
 
 // ---------------------------------------------------------------------------------------------
